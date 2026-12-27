@@ -1,0 +1,5 @@
+# T41 · Can a shorter flight overwhelm the four-payload cap?
+
+The original 240-frame descent produced the same ten label histories under a four-tile cap as with synchronous full refinement. Keep its endpoints, error model, terrain, elevation tolerance and ten sites fixed. Shorten that descent to 60, 24 and 12 frames. Compare the original thresholds with and without the cap at all four durations. Three runs with empty client caches, alternating threshold order. Demand the same event log on each repeat. Use the original 240-frame log as a compatibility check. Count the sites that ever qualify, the number eligible on the final frame and how many frames each site qualifies. Compare total response bytes.
+
+If a smaller error threshold fails to improve the count for any of the three faster flights, reject a universal claim of improvement. Increasing the number of simulated positions does not define real time, and a quota measured in tiles cannot model a network with variable latency. This is an independent client experiment on one surface.

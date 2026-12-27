@@ -1,0 +1,41 @@
+{
+  "id": "DiffusionLight/ExposureLoRA",
+  "sha": "8c199e3ae697e05fd6ea5316c97d76ca97370eb4",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": null,
+  "author": "DiffusionLight",
+  "createdAt": "2025-06-07T07:02:26.000Z",
+  "lastModified": "2025-06-07T07:07:38.000Z",
+  "checked": "2026-12-27T14:34:22.178211+00:00",
+  "metadata": {
+    "base_model": [
+      "stabilityai/stable-diffusion-xl-base-1.0"
+    ],
+    "license": "mit",
+    "license_name": null,
+    "license_link": null,
+    "tags": null
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 378,
+      "object": "614567c6b638dd1aace74c06b22b7f5a9cd6b78e",
+      "sha256": null
+    },
+    {
+      "path": "pytorch_lora_weights.safetensors",
+      "size": 23390392,
+      "object": "252ab0ae4a0a7ce52e64b4d5b9ab9611830d08ea",
+      "sha256": "b9b3bdcaebb70ef9f9d8b57716f3a246d9ebc50c229483957626725ae853d836"
+    }
+  ]
+}

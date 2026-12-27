@@ -1,0 +1,59 @@
+{
+  "id": "stabilityai/TripoSR",
+  "sha": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": "image-to-3d",
+  "author": "stabilityai",
+  "createdAt": "2024-02-29T13:01:16.000Z",
+  "lastModified": "2024-08-09T08:52:03.000Z",
+  "checked": "2026-12-27T15:36:05.392117+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "mit",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "3d"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1583,
+      "object": "3217fd3833103daf6f13706bda7ffd0f686f0ef6",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 2488,
+      "object": "e1bcca137e14a0aebb951187ffd3b2e71936aa7b",
+      "sha256": null
+    },
+    {
+      "path": "config.yaml",
+      "size": 987,
+      "object": "fa3e59a701f02679bd1dca02fbaf97306174d291",
+      "sha256": null
+    },
+    {
+      "path": "figures/input800.mp4",
+      "size": 148042,
+      "object": "1f8946428cd19618dc034420fbbd2eb87bd67614",
+      "sha256": "b2da16c42c2e03139e297d6930bcff7a99c595cc100b545861519793c662500f"
+    },
+    {
+      "path": "figures/output_examples.mp4",
+      "size": 2425685,
+      "object": "16e69f7d4151efeca9e78fd267d98ecfc283f183",
+      "sha256": "c63a5fe7afea93549cc412fab612a1c2e5a46844fa75c5ff4eee892b9d3bbc4e"
+    },
+    {
+      "path": "model.ckpt",
+      "size": 1677246742,
+      "object": "f78322668f0723c948059fe36edd9d1d815b7071",
+      "sha256": "429e2c6b22a0923967459de24d67f05962b235f79cde6b032aa7ed2ffcd970ee"
+    }
+  ]
+}

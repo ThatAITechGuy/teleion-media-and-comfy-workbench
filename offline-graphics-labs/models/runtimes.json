@@ -1,0 +1,253 @@
+{
+  "runtime": [
+    {
+      "n": 0,
+      "repo": "cvlab-kaist/L3G-World",
+      "rev": "121e58948e458088c282168046aeddb88a36fbd1",
+      "readme_blob": "b0da3707289df587d184d3501ab7ef9d456d0fc7",
+      "url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 1,
+      "repo": "TencentARC/WorldCrafter",
+      "rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+      "readme_blob": "48e9583f5b8d0333c349616855a1c07b001294e7",
+      "url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "repo": "AlayaLab/AlayaWorld",
+      "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "readme_blob": "957c694eaaea5327443d20d604aba4bfd0c324a6",
+      "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "repo": "Robbyant/lingbot-world-v2",
+      "rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "readme_blob": "d800a288f6d0565074d22658e018cb557ecbfd2e",
+      "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 4,
+      "repo": "Tencent-Hunyuan/HY-World-2.0",
+      "rev": "df9988efb87bfc0f4947eb3889411cf957478b06",
+      "readme_blob": "ee3cc07f484d42a6deb811ba0758ad3c19f135b2",
+      "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 5,
+      "repo": "apple-aiml-research/ml-sharp",
+      "rev": "aed6527499ef91cba3b54c18d49a870f25947190",
+      "readme_blob": "59557530e111c9a4454323b3aba4dbefba87c494",
+      "url": "https://github.com/apple-aiml-research/ml-sharp/blob/aed6527499ef91cba3b54c18d49a870f25947190/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 6,
+      "repo": "OpenEnvision/WorldAtlas",
+      "rev": "4369cc0c39f9e3a2eb318d3248c9392c5688947f",
+      "readme_blob": "3128f2b4c4f56eb9dbb88c36373d264d7e1883c9",
+      "url": "https://github.com/OpenEnvision/WorldAtlas/blob/4369cc0c39f9e3a2eb318d3248c9392c5688947f/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 7,
+      "repo": "nvidia-cosmos/cosmos-predict2.5",
+      "rev": "102f0328d5269c12a177c557b72983e28ade8569",
+      "readme_blob": "1686690d7aef76d6c42d164d02002c739b35582b",
+      "url": "https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/102f0328d5269c12a177c557b72983e28ade8569/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 8,
+      "repo": "Wan-Video/Wan2.1",
+      "rev": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+      "readme_blob": "b7300c98605447b2d9f268fd36d033b7d105ceae",
+      "url": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 9,
+      "repo": "Lightricks/LTX-2",
+      "rev": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642",
+      "readme_blob": "de9c6d5b76e133a3973985b0ca41b473b441a597",
+      "url": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 10,
+      "repo": "QwenLM/Qwen3-VL",
+      "rev": "96588727e44c78b25ba03ea03b8e12f7e64fd0da",
+      "readme_blob": "ec5ca7603d9c88ce2d2480190fe57a1f463904ef",
+      "url": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 11,
+      "repo": "google-deepmind/gemma",
+      "rev": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+      "readme_blob": "21415fad49cd6af0db5e52261ed95caf102d7f7b",
+      "url": "https://github.com/google-deepmind/gemma/blob/5249d3f75a803586b8a8a676065ac8d4c5ccd53b/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 12,
+      "repo": "Supra-3D/SUPRA-Tex",
+      "rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+      "readme_blob": "7eeef2a80e845e7f128fdbb3b4dedcc43f58d04e",
+      "url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 13,
+      "repo": "chensjtu/SUPRA-Tex-Colab",
+      "rev": "964ce86df52423006defcf0015fd82b267983bf0",
+      "readme_blob": "07f965c5ab3b07dae6a4d9ddd80c73977da54e57",
+      "url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/README.md",
+      "checked": "2026-12-27"
+    }
+  ],
+  "files": [
+    {
+      "n": 1,
+      "repo": "TencentARC/WorldCrafter",
+      "rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+      "path": "LICENSE.txt",
+      "blob": "fa8706f40c6a6bc9b40fac87f529b2833b168faa",
+      "url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/LICENSE.txt",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 1,
+      "repo": "TencentARC/WorldCrafter",
+      "rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+      "path": "test/README.md",
+      "blob": "e3049219860086ba0769406f16223d52ed8943b2",
+      "url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/test/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 0,
+      "repo": "cvlab-kaist/L3G-World",
+      "rev": "121e58948e458088c282168046aeddb88a36fbd1",
+      "path": "scripts/download_checkpoints.py",
+      "blob": "aba8eb92261280f08d8a9e95d3af051e5dfd31a4",
+      "url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/scripts/download_checkpoints.py",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 0,
+      "repo": "cvlab-kaist/L3G-World",
+      "rev": "121e58948e458088c282168046aeddb88a36fbd1",
+      "path": "l3g_world/src/util/checkpoints.py",
+      "blob": "bffc4a897c6f691935581cbe170e8637f9f6ff5d",
+      "url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/l3g_world/src/util/checkpoints.py",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "repo": "AlayaLab/AlayaWorld",
+      "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "path": "configs/infer_i2v_camera.yaml",
+      "blob": "39179fd711aeab98571afad3e8d8fa4bd852c3da",
+      "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "repo": "AlayaLab/AlayaWorld",
+      "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "path": "configs/infer_i2v_camera_ar.yaml",
+      "blob": "4734530079a241021ae937c4322a2f270596f99a",
+      "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera_ar.yaml",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 2,
+      "repo": "AlayaLab/AlayaWorld",
+      "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "path": "configs/infer_i2v_bidir.yaml",
+      "blob": "4652e3984a916694732fc7752ab40c76b735a684",
+      "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_bidir.yaml",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "repo": "Robbyant/lingbot-world-v2",
+      "rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "path": "run_fast.sh",
+      "blob": "2e20dd8f6d91bad934eb91b80d3ac5578a2b7162",
+      "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/run_fast.sh",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 4,
+      "repo": "Tencent-Hunyuan/HY-World-2.0",
+      "rev": "df9988efb87bfc0f4947eb3889411cf957478b06",
+      "path": "hyworld2/worldgen/README.md",
+      "blob": "144746983193ece9256886a39aa6cb9dc546c8ad",
+      "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/hyworld2/worldgen/README.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 3,
+      "repo": "Robbyant/lingbot-world-v2",
+      "rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "path": "generate.py",
+      "blob": "26c417f6b95927c8b6fc67213a1e01acee2b3e25",
+      "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/generate.py",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 5,
+      "repo": "apple-aiml-research/ml-sharp",
+      "rev": "aed6527499ef91cba3b54c18d49a870f25947190",
+      "path": "pyproject.toml",
+      "blob": "3ddd63afc793dfad0a106abcbe69ca1b96afa805",
+      "url": "https://github.com/apple-aiml-research/ml-sharp/blob/aed6527499ef91cba3b54c18d49a870f25947190/pyproject.toml",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 12,
+      "repo": "Supra-3D/SUPRA-Tex",
+      "rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+      "path": "docs/weights.md",
+      "blob": "cf463f3106dfb372369c6009be39ac0f9b971ed9",
+      "url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/docs/weights.md",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 12,
+      "repo": "Supra-3D/SUPRA-Tex",
+      "rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+      "path": "configs/pipeline.json",
+      "blob": "6a1b9163c00413e037f684f4a866f5765824161d",
+      "url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/configs/pipeline.json",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 13,
+      "repo": "chensjtu/SUPRA-Tex-Colab",
+      "rev": "964ce86df52423006defcf0015fd82b267983bf0",
+      "path": "notebooks/SUPRA_Tex_Colab_T4.ipynb",
+      "blob": "fbb72900f7d0ec9f2b58556976adb020e4965aa6",
+      "url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/notebooks/SUPRA_Tex_Colab_T4.ipynb",
+      "checked": "2026-12-27"
+    },
+    {
+      "n": 13,
+      "repo": "chensjtu/SUPRA-Tex-Colab",
+      "rev": "964ce86df52423006defcf0015fd82b267983bf0",
+      "path": "notebooks/SUPRA_Tex_Colab.ipynb",
+      "blob": "c2f4b1639637faa2ef8f6f198a936d49b5dad79c",
+      "url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/notebooks/SUPRA_Tex_Colab.ipynb",
+      "checked": "2026-12-27"
+    }
+  ]
+}

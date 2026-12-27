@@ -1,0 +1,11 @@
+# T02 · Inspect a city without its payloads
+
+Use 20 synthetic districts in a 5 by 4 layout, each with 144 cubes. Each district authors its own position and extentsHint in the main USD layer above one separate payload. Compare Apple USD Tools 0.25.11 usdtree --flatten on this same input with and without --unloaded. Check for all 20 district prims, all 20 hint attributes, all 20 layer-level translations and presence or absence of the 2,880 cube prims. Validate the complete stage with usdchecker. Separately use usdcat on the fully composed stage to compare each authored bound to the actual cube extents. Negative control: move only each extentsHint inside its payload and recheck visibility before loading.
+
+Run one warm-up pair excluded from timings, then 12 paired fresh process launches for each policy, alternating which mode runs first. Record time to full tree listing, output bytes, maximum resident set size and peak memory footprint of the child. The listing cost includes process start and formatting, so it cannot isolate stage opening time, memory residency in an editor or GPU performance. Reject a faster listing claim if median elapsed time fails to fall, or any district, position or outer hint is absent from the unloaded listing. No untrusted scene input or user data is used.
+
+Documentation for load policy and extent hints is linked in the review. No box-cache query or editor viewport is implied by seeing the metadata. The separate checks record exact authored hints and fully composed geometry; rendering the same bounds in a specific editor would require that editor's reader to honor the hints.
+
+## Additional check before editing the public example
+
+With the original measurements closed, create a third intentionally stale fixture. Set only the height in District_07’s hint from 22 to 10 metres in the assembly. Leave the geometry unchanged. Compare usdchecker exit status with an independent numerical bound from the flattened cube corners. Count buildings whose roof exceeds the authored height. Fail this check unless exactly one district fails, the two good fixtures have no mismatches, and their geometry agrees with the control. This check is specific to axis-aligned positive-scale cubes with a common origin in metres.

@@ -1,0 +1,203 @@
+{
+  "schema_id": "comfyui_workflow_template.stage_d_s2v_talking_avatar_synthesis.v1",
+  "stage": "D_AUDIO_DRIVEN_S2V_AVATAR",
+  "description": "Headless ComfyUI API graph for audio-driven talking storyteller avatars (Wan 2.2-S2V-14B / InfiniteTalk + Wav2Vec2 + Kokoro narration WAV -> lip-synced emotive vertical video).",
+  "vram_min_gb": 24,
+  "recommended_targets": [
+    "colab_a100_40gb",
+    "colab_g4_blackwell_96gb",
+    "aws_g6_2xlarge_spot"
+  ],
+  "required_custom_nodes": [
+    "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+    "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
+  ],
+  "injectable_parameters": {
+    "reference_portrait": [
+      "1",
+      "inputs",
+      "image"
+    ],
+    "narration_audio_wav": [
+      "2",
+      "inputs",
+      "audio"
+    ],
+    "positive_prompt": [
+      "6",
+      "inputs",
+      "positive_prompt"
+    ],
+    "seed": [
+      "8",
+      "inputs",
+      "seed"
+    ]
+  },
+  "prompt": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "reference_narrator_portrait.jpg"
+      }
+    },
+    "2": {
+      "class_type": "VHS_LoadAudioUpload",
+      "inputs": {
+        "audio": "kokoro_story_narration.wav",
+        "start_time": 0,
+        "duration": 0
+      }
+    },
+    "3": {
+      "class_type": "DownloadAndLoadWav2VecModel",
+      "inputs": {
+        "model": "TencentGameMate/chinese-wav2vec2-base",
+        "base_precision": "fp16",
+        "load_device": "main_device"
+      }
+    },
+    "4": {
+      "class_type": "WanVideoModelLoader",
+      "inputs": {
+        "model": "Wan2_2-S2V-14B_fp8_e4m3fn.safetensors",
+        "base_precision": "bf16",
+        "quantization": "fp8_e4m3fn",
+        "load_device": "offload_device",
+        "attention_mode": "sdpa"
+      }
+    },
+    "5": {
+      "class_type": "WanVideoVAELoader",
+      "inputs": {
+        "model_name": "Wan2_1_VAE_bf16.safetensors",
+        "precision": "bf16"
+      }
+    },
+    "6": {
+      "class_type": "WanVideoTextEncode",
+      "inputs": {
+        "positive_prompt": "Natural expressive conversational storytelling at a dimly lit evening lounge, subtle head gestures and genuine eye contact, cinema 85mm depth of field",
+        "negative_prompt": "robotic, frozen face, distorted mouth, blurry, watermark, subtitles",
+        "t5": [
+          "51",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "MultiTalkWav2VecEmbeds",
+      "inputs": {
+        "wav2vec_model": [
+          "3",
+          0
+        ],
+        "audio_1": [
+          "2",
+          0
+        ],
+        "normalize_loudness": true,
+        "fps": 25,
+        "num_frames": 81,
+        "audio_scale": 1.0,
+        "audio_cfg_scale": 1.0,
+        "multi_audio_type": "para"
+      }
+    },
+    "8": {
+      "class_type": "WanVideoSampler",
+      "inputs": {
+        "model": [
+          "4",
+          0
+        ],
+        "text_embeds": [
+          "6",
+          0
+        ],
+        "multitalk_embeds": [
+          "7",
+          0
+        ],
+        "steps": 24,
+        "cfg": 4.5,
+        "shift": 5,
+        "seed": 9301,
+        "force_offload": true,
+        "riflex_freq_index": 0,
+        "scheduler": "unipc",
+        "image_embeds": [
+          "20",
+          0
+        ]
+      }
+    },
+    "9": {
+      "class_type": "WanVideoDecode",
+      "inputs": {
+        "vae": [
+          "5",
+          0
+        ],
+        "samples": [
+          "8",
+          0
+        ],
+        "enable_vae_tiling": true,
+        "tile_x": 272,
+        "tile_y": 272,
+        "tile_stride_x": 144,
+        "tile_stride_y": 128
+      }
+    },
+    "10": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "audio": [
+          "2",
+          0
+        ],
+        "frame_rate": 25,
+        "filename_prefix": "stage_d_s2v_avatar",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "save_output": true,
+        "loop_count": 0,
+        "pingpong": false
+      }
+    },
+    "51": {
+      "class_type": "LoadWanVideoT5TextEncoder",
+      "inputs": {
+        "model_name": "umt5-xxl-enc-bf16.safetensors",
+        "precision": "bf16",
+        "load_device": "offload_device"
+      }
+    },
+    "20": {
+      "class_type": "WanVideoImageToVideoEncode",
+      "inputs": {
+        "width": 512,
+        "height": 768,
+        "num_frames": 81,
+        "noise_aug_strength": 0.0,
+        "start_latent_strength": 1.0,
+        "end_latent_strength": 1.0,
+        "force_offload": true,
+        "vae": [
+          "5",
+          0
+        ],
+        "start_image": [
+          "1",
+          0
+        ]
+      }
+    }
+  }
+}

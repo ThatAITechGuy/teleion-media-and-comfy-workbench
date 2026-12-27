@@ -1,0 +1,41 @@
+{
+  "1": {
+    "class_type": "TLCalibration",
+    "inputs": {
+      "frames": 15,
+      "width": 320,
+      "height": 192
+    }
+  },
+  "2": {
+    "class_type": "TLFrameClock",
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "input_fps": "30",
+      "output_fps": "24",
+      "cuts": "8"
+    }
+  },
+  "3": {
+    "class_type": "TLContactSheet",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "columns": 4
+    }
+  },
+  "4": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "3",
+        0
+      ]
+    }
+  }
+}

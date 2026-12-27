@@ -1,0 +1,66 @@
+{
+  "checked": "2026-12-27",
+  "revision": "748284ce8a88a147e7369ac404963d561a80b44f",
+  "source": "https://github.com/KhronosGroup/glTF/tree/748284ce8a88a147e7369ac404963d561a80b44f/specification/2.0/schema/",
+  "blobs": {
+    "glTF.schema.json": "de05e41109a0e9f33291a07d204e9eaa9614c9b1",
+    "glTFProperty.schema.json": "5c14685ced58cafb554bd4bfe669e200fed33665",
+    "accessor.schema.json": "87badf9fcd99916d36dad6a4427a71d65bc5c1e1",
+    "animation.schema.json": "89661b2d2343213bc509702c9460d53ce89b62f4",
+    "asset.schema.json": "a22ec01820129f206dd78a8d53a13d8504e75102",
+    "bufferView.schema.json": "02b3d56ad47ff02defc1c1fd8becc605f8370a9c",
+    "buffer.schema.json": "bdb7e1995df19a6a356a781d79195ae265064f69",
+    "camera.schema.json": "2c9108c237538e16a306fd8806dbaa82096d3d1d",
+    "image.schema.json": "04d96a649b37872dd312a915ec3bc1e6f42be219",
+    "material.schema.json": "78550dab8b5952b3f47984c786a08cb3651bee22",
+    "mesh.schema.json": "8dd704f010f2bdb8d13039bde59cc31cc3c69bea",
+    "node.schema.json": "c6359cc6d43f532ba42d2b8c6535e7a58f918190",
+    "sampler.schema.json": "1964f68201d00b7ef7ef49e4764c2fd0d0f60c5d",
+    "glTFid.schema.json": "0ca10ddca359babbd65d97d5b55e67383b7e5889",
+    "scene.schema.json": "73ef83b58b232d38722fb3244becfcc250827961",
+    "skin.schema.json": "f094dc50a8b2265675a2bf42c80e7cbd0082f80b",
+    "texture.schema.json": "6a3f3b54b68164a713c0a913b08e9c014b51bc47",
+    "extensions.schema.json": "0e2bdc4224e25b51e06430dab3b3439eb2066981",
+    "extras.schema.json": "4b0367ad07375e6cb38750b9cbf8335af7966a0b",
+    "glTFChildOfRootProperty.schema.json": "e779569558618bb97c5d66755ca63d036199b687",
+    "accessor.sparse.schema.json": "41ba8c65ef5031e6fb808a079d2f5eaca8bc6d39",
+    "animation.channel.schema.json": "e041b969bb9ef1fe772eefb12fac743d3d9d5716",
+    "animation.sampler.schema.json": "3302cd20b521d25ce012461af3f082846fc34cf4",
+    "camera.orthographic.schema.json": "e09e3f533f25c09623a06e0b88eaa307747abbe0",
+    "camera.perspective.schema.json": "23d89bb3f446f0d6957c1b658c276f73b7f2877c",
+    "material.textureInfo.schema.json": "17718fb6cc0a80ef87e63ef9cdab3e0a3950a19f",
+    "material.normalTextureInfo.schema.json": "e836d8b86c0de0c2ff471f4dfc8c533508ad8a24",
+    "material.occlusionTextureInfo.schema.json": "7e00020b43a7603a756702dfbe58297298c05207",
+    "material.pbrMetallicRoughness.schema.json": "6e62e0fce52c3d708f67a01d64170f2f78a04f88",
+    "mesh.primitive.schema.json": "f587cd9181d30fe7f4a9fb70dc805a984837e7cf",
+    "accessor.sparse.indices.schema.json": "48da3483b6b9abe240f480f3941574159a012934",
+    "accessor.sparse.values.schema.json": "226915da85ec3c10b500f0a175c094344700824d",
+    "animation.channel.target.schema.json": "9cacb2f150c1ffbb726704468941db62ea38678d"
+  },
+  "results": {
+    "control-authored.gltf": {
+      "bytes": 18658,
+      "sha256": "0ea732d5cd36a1fdfa66b94a3df96a1347ff81a07d68270a76a20972d17efbcd",
+      "errors": 0,
+      "rejected_zero_count": true
+    },
+    "control-derive.gltf": {
+      "bytes": 18354,
+      "sha256": "60ed44bfb7b1f609a3d95ca90af54d582a247c43138ed02c18232fb36c43a038",
+      "errors": 0,
+      "rejected_zero_count": true
+    },
+    "mirrored-authored.gltf": {
+      "bytes": 18658,
+      "sha256": "8ce40288bb49b1d6e68db6a107b015052da9c83d3fda80e186edccaaeb6ee6c7",
+      "errors": 0,
+      "rejected_zero_count": true
+    },
+    "mirrored-derive.gltf": {
+      "bytes": 18354,
+      "sha256": "c1035480a92eefda01f11b16a6700dd921097bb281279d751a85e917380aeab6",
+      "errors": 0,
+      "rejected_zero_count": true
+    }
+  }
+}

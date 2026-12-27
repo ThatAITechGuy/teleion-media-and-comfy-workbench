@@ -1,0 +1,5 @@
+# Cut at frame 37
+
+Source is the original silent Terrain-A.mp4, 24 fps, no B frames. Use zero-based decoded frame numbers. A two-second window starting at frame 37 should display frames 37 through 84, 48 frames total. A second control starts on frame 48, an observed keyframe. Keep duration, input and video stream unchanged across workflows. Compare native MP4 stream copy, the same copy shifting negative timestamps to zero, and an explicitly decoded trim to a lossless video. Inspect first rendered frame, packet count, negative timestamps, first and last decoded frame, and decoded pixel hashes. A workflow that retains additional packets can display the right frames but is insufficient when the source section must be absent from the file. Never use sensitive footage for this test.
+
+This tests local FFmpeg settings. No third-party editor is installed or judged from these results. Movie player handling can differ. Stop a mode as inaccurate for this fixture if any displayed frame differs from the intended window or its count differs. Also check whether any leading packets were retained.

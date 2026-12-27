@@ -1,0 +1,7 @@
+# Can the same ray see different colors?
+
+The pinned Rattle ray-tracer example lists a scene condition for differently colored coincident exposed faces. We test the idea on our own C++ gallery. No Rattle toolchain is present here and no upstream compiler, scene or executable is run. This is an empirical cross-check, not a formal proof.
+
+Sample four doorways from the central camera at height 1.56 m. On each threshold, take 69 horizontal positions spaced 25 mm from −0.85 m to +0.85 m, crossed with 17 offsets spaced 1 mm from −8 to +8 mm. Use two more offsets at −180 and +180 mm as unaffected controls. Compare material and color for the same rays in brute-force forward and reverse object order, then in the compiled BVH with a reference construction and 16 deterministic reshuffles. Count differences in a ray’s material and any change in ray distance exceeding one micrometre. The contact area of different floor finishes is a candidate for ambiguity.
+
+The single intervention is a 104 mm wide wooden threshold, 8 mm high, across each opening. It should cover the shared slab edge. Report whether the new geometry changes off-seam controls. Fail the proposed fix if it leaves an order-dependent result or changes either control. The intended raised trim changes the distance to the surface at the seam. Keep this separate from a distance change due to ordering. This checks the sampled camera and small strips only.

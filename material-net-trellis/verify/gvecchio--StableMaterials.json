@@ -1,0 +1,183 @@
+{
+  "id": "gvecchio/StableMaterials",
+  "sha": "4d452731535bd5c74261d6645623a573326f6f36",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusers",
+  "pipeline_tag": "text-to-image",
+  "author": "gvecchio",
+  "createdAt": "2024-06-12T09:27:42.000Z",
+  "lastModified": "2025-04-05T15:12:31.000Z",
+  "checked": "2026-12-27T14:34:06.126604+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "openrail",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "material",
+      "pbr",
+      "svbrdf",
+      "3d",
+      "texture"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 6360,
+      "object": "0c4a8b5e90a4f7c442fd8e53eec27d39be01bca1",
+      "sha256": null
+    },
+    {
+      "path": "model_index.json",
+      "size": 590,
+      "object": "41c4d4ce49d40bbf900e3ddb2dc4c7ea554b6960",
+      "sha256": null
+    },
+    {
+      "path": "pipeline.py",
+      "size": 36317,
+      "object": "16fbe4fba8b4bba16537cd56c510c170c05b0d34",
+      "sha256": null
+    },
+    {
+      "path": "processor/merges.txt",
+      "size": 524619,
+      "object": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+      "sha256": null
+    },
+    {
+      "path": "processor/preprocessor_config.json",
+      "size": 863,
+      "object": "289cb9cffaf880eb4157ee397f31f4a148fc9bdd",
+      "sha256": null
+    },
+    {
+      "path": "processor/special_tokens_map.json",
+      "size": 618,
+      "object": "c074126a08fde65cd540c5f1bf2f036f1623d58d",
+      "sha256": null
+    },
+    {
+      "path": "processor/tokenizer.json",
+      "size": 2224109,
+      "object": "f0fc991d73065d5a9784b42f57b36c724933ae04",
+      "sha256": null
+    },
+    {
+      "path": "processor/tokenizer_config.json",
+      "size": 774,
+      "object": "3a32d002a987f5a8e7328e4e08e0e36cc0af37fa",
+      "sha256": null
+    },
+    {
+      "path": "processor/vocab.json",
+      "size": 862328,
+      "object": "182766ce89b439768edadda342519f33802f5364",
+      "sha256": null
+    },
+    {
+      "path": "scheduler/scheduler_config.json",
+      "size": 583,
+      "object": "0018516f039b9468d254534ce77fbd2add24e713",
+      "sha256": null
+    },
+    {
+      "path": "text_encoder/config.json",
+      "size": 651,
+      "object": "3497f5d26c97d7ecad3af7338d9bff58b6f66680",
+      "sha256": null
+    },
+    {
+      "path": "text_encoder/model.safetensors",
+      "size": 494624560,
+      "object": "32423e6ae0851862c5f08b1f4b50d5293b7de419",
+      "sha256": "dae0eabbb1fd83756ed9dd893c17ff2f6825c98555a1e1b96154e2df0739b9e2"
+    },
+    {
+      "path": "tokenizer/merges.txt",
+      "size": 524619,
+      "object": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+      "sha256": null
+    },
+    {
+      "path": "tokenizer/special_tokens_map.json",
+      "size": 618,
+      "object": "c074126a08fde65cd540c5f1bf2f036f1623d58d",
+      "sha256": null
+    },
+    {
+      "path": "tokenizer/tokenizer.json",
+      "size": 2224109,
+      "object": "f0fc991d73065d5a9784b42f57b36c724933ae04",
+      "sha256": null
+    },
+    {
+      "path": "tokenizer/tokenizer_config.json",
+      "size": 735,
+      "object": "a3af247c8de19a033088dbea32b5816d1533f117",
+      "sha256": null
+    },
+    {
+      "path": "tokenizer/vocab.json",
+      "size": 862328,
+      "object": "182766ce89b439768edadda342519f33802f5364",
+      "sha256": null
+    },
+    {
+      "path": "unet/config.json",
+      "size": 1848,
+      "object": "8aac267d27468aca1af2418714259901161a2997",
+      "sha256": null
+    },
+    {
+      "path": "unet/diffusion_pytorch_model.safetensors",
+      "size": 3438490176,
+      "object": "2adc6a0040d596c4e6aa698a0f27689d4d1a8a11",
+      "sha256": "726f9bc81cab88af34a29a6bd89e9e442ca89612f66d4cf5a252c7b23ba5b334"
+    },
+    {
+      "path": "unet_lcm/config.json",
+      "size": 1874,
+      "object": "ab609fedaf54d583ba98339145e930408931f0bc",
+      "sha256": null
+    },
+    {
+      "path": "unet_lcm/diffusion_pytorch_model.safetensors",
+      "size": 3438817960,
+      "object": "b6c5bd8085c5cec374aead8577fe9153a9d2ac4d",
+      "sha256": "f3a47c261bf9f19f7022fde0b45e1f5705409ed7d51a3e5baecc1fa8da7baa1a"
+    },
+    {
+      "path": "vae/config.json",
+      "size": 682,
+      "object": "d598962ee5d7c14039c31b8dd9670f2825155af2",
+      "sha256": null
+    },
+    {
+      "path": "vae/diffusion_pytorch_model.safetensors",
+      "size": 335479204,
+      "object": "4184bff4e2bcf9c6f0714b16151d32c2017434eb",
+      "sha256": "dac9dfa16153ea53d01aaa1fe2a031e509e108bc5bad95379e4fa5b3524af623"
+    },
+    {
+      "path": "vision_encoder/config.json",
+      "size": 597,
+      "object": "7df46313e7ebeb0767d64b77a6a0cee370043014",
+      "sha256": null
+    },
+    {
+      "path": "vision_encoder/model.safetensors",
+      "size": 1215912728,
+      "object": "18f4f46f7c10b48fda406d8f6c2092836290ceba",
+      "sha256": "77b33d2a3a643650857672e880ccf73adbaf114fbbadec36d142ee9d48af7e20"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+[
+  {
+    "title": "LingBot 1.3B · named files",
+    "brief": "The six transformer shards are only the first part. The launcher also needs the encoder, VAE and tokenizer assets. These numbers count the named weight files, excluding tokenizer data.",
+    "parts": [
+      {
+        "title": "Small transformer",
+        "files": [
+          {
+            "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+            "path": "model-00001-of-00006.safetensors",
+            "bytes": 1101302873,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00001-of-00006.safetensors"
+          },
+          {
+            "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+            "path": "model-00002-of-00006.safetensors",
+            "bytes": 1227848825,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00002-of-00006.safetensors"
+          },
+          {
+            "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+            "path": "model-00003-of-00006.safetensors",
+            "bytes": 1136593160,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00003-of-00006.safetensors"
+          },
+          {
+            "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+            "path": "model-00004-of-00006.safetensors",
+            "bytes": 1136623879,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00004-of-00006.safetensors"
+          },
+          {
+            "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+            "path": "model-00005-of-00006.safetensors",
+            "bytes": 1146024211,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00005-of-00006.safetensors"
+          },
+          {
+            "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+            "path": "model-00006-of-00006.safetensors",
+            "bytes": 1089732112,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00006-of-00006.safetensors"
+          }
+        ],
+        "bytes": 6838125060
+      },
+      {
+        "title": "Shared T5 encoder",
+        "files": [
+          {
+            "model": "robbyant/lingbot-world-v2-14b-causal-fast",
+            "path": "models_t5_umt5-xxl-enc-bf16.pth",
+            "bytes": 11361920418,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast/blob/5c33dd40b213598c418fd25bff30fdbd23fd38a7/models_t5_umt5-xxl-enc-bf16.pth"
+          }
+        ],
+        "bytes": 11361920418
+      },
+      {
+        "title": "Shared VAE",
+        "files": [
+          {
+            "model": "robbyant/lingbot-world-v2-14b-causal-fast",
+            "path": "Wan2.1_VAE.pth",
+            "bytes": 507609880,
+            "url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast/blob/5c33dd40b213598c418fd25bff30fdbd23fd38a7/Wan2.1_VAE.pth"
+          }
+        ],
+        "bytes": 507609880
+      }
+    ],
+    "source": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+    "bytes": 18707655358
+  },
+  {
+    "title": "L3G-World · world profile",
+    "brief": "The project’s file list points to a memory updater, an adapter, an external VAE and a pinned pre-trained base. The latter is gated. Configuration files are outside these weight totals.",
+    "parts": [
+      {
+        "title": "Memory network",
+        "files": [
+          {
+            "model": "wlsgur1018/L3G-World",
+            "path": "L3G-Mem/L3G-Mem.pt",
+            "bytes": 6859023304,
+            "url": "https://huggingface.co/wlsgur1018/L3G-World/blob/270ac59e6411779475dbd045a78968328ddecf18/L3G-Mem/L3G-Mem.pt"
+          }
+        ],
+        "bytes": 6859023304
+      },
+      {
+        "title": "Generator adapter",
+        "files": [
+          {
+            "model": "wlsgur1018/L3G-World",
+            "path": "L3G-Gen/L3G-Gen.pt",
+            "bytes": 303525695,
+            "url": "https://huggingface.co/wlsgur1018/L3G-World/blob/270ac59e6411779475dbd045a78968328ddecf18/L3G-Gen/L3G-Gen.pt"
+          }
+        ],
+        "bytes": 303525695
+      },
+      {
+        "title": "Wan VAE",
+        "files": [
+          {
+            "model": "Wan-AI/Wan2.1-T2V-1.3B",
+            "path": "Wan2.1_VAE.pth",
+            "bytes": 507609880,
+            "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B/blob/37ec512624d61f7aa208f7ea8140a131f93afc9a/Wan2.1_VAE.pth"
+          }
+        ],
+        "bytes": 507609880
+      },
+      {
+        "title": "Cosmos base",
+        "files": [
+          {
+            "model": "nvidia/Cosmos-Predict2.5-2B",
+            "path": "base/pre-trained/d20b7120-df3e-4911-919d-db6e08bad31c_ema_bf16.pt",
+            "bytes": 4118584042,
+            "url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B/blob/85f8ae7bfe8f5525c8d103429524dcf12f98bf7b/base/pre-trained/d20b7120-df3e-4911-919d-db6e08bad31c_ema_bf16.pt"
+          }
+        ],
+        "bytes": 4118584042
+      }
+    ],
+    "source": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/scripts/download_checkpoints.py",
+    "bytes": 11788742921
+  },
+  {
+    "title": "Alaya v1.1 · student path",
+    "brief": "Count the teacher, student adapter, one copy of the history encoder, the named LTX-2.3 file and the Gemma shards. Two history files had the same published digest. The text encoder is gated. Assets outside these names can still be required.",
+    "parts": [
+      {
+        "title": "Teacher transformer",
+        "files": [
+          {
+            "model": "AlayaLab/AlayaWorld-v1.1-stage2b",
+            "path": "transformer.pt",
+            "bytes": 26249246750,
+            "url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage2b/blob/c90ef57b98015fc8bcf9b178846a2acee6582972/transformer.pt"
+          }
+        ],
+        "bytes": 26249246750
+      },
+      {
+        "title": "Student LoRA",
+        "files": [
+          {
+            "model": "AlayaLab/AlayaWorld-v1.1-stage3",
+            "path": "lora.safetensors",
+            "bytes": 2617380040,
+            "url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage3/blob/0e2a3794dd05aa6411d8c561168bf01c3afbde9b/lora.safetensors"
+          }
+        ],
+        "bytes": 2617380040
+      },
+      {
+        "title": "Shared history encoder",
+        "files": [
+          {
+            "model": "AlayaLab/AlayaWorld-v1.1-stage2b",
+            "path": "history_encoder.pt",
+            "bytes": 33744252,
+            "url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage2b/blob/c90ef57b98015fc8bcf9b178846a2acee6582972/history_encoder.pt"
+          }
+        ],
+        "bytes": 33744252
+      },
+      {
+        "title": "LTX-2.3 base",
+        "files": [
+          {
+            "model": "Lightricks/LTX-2.3",
+            "path": "ltx-2.3-22b-dev.safetensors",
+            "bytes": 46149344974,
+            "url": "https://huggingface.co/Lightricks/LTX-2.3/blob/c1521179de480464f366a98a9d9b2acc4cc097b9/ltx-2.3-22b-dev.safetensors"
+          }
+        ],
+        "bytes": 46149344974
+      },
+      {
+        "title": "Gemma encoder",
+        "files": [
+          {
+            "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+            "path": "model-00001-of-00005.safetensors",
+            "bytes": 4979902192,
+            "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00001-of-00005.safetensors"
+          },
+          {
+            "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+            "path": "model-00002-of-00005.safetensors",
+            "bytes": 4931296592,
+            "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00002-of-00005.safetensors"
+          },
+          {
+            "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+            "path": "model-00003-of-00005.safetensors",
+            "bytes": 4931296656,
+            "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00003-of-00005.safetensors"
+          },
+          {
+            "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+            "path": "model-00004-of-00005.safetensors",
+            "bytes": 4931296656,
+            "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00004-of-00005.safetensors"
+          },
+          {
+            "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+            "path": "model-00005-of-00005.safetensors",
+            "bytes": 4601000928,
+            "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00005-of-00005.safetensors"
+          }
+        ],
+        "bytes": 24374793024
+      }
+    ],
+    "source": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml",
+    "bytes": 99424509040
+  },
+  {
+    "title": "HY-World · inventory split",
+    "brief": "The main listing includes a WorldMirror model and a separate panorama pipeline. These are repository components, not a minimum run. WorldStereo is hosted separately. Review the workflow before adding its alternatives.",
+    "parts": [
+      {
+        "title": "WorldMirror",
+        "files": [
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-WorldMirror-2.0/model.safetensors",
+            "bytes": 5053553272,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-WorldMirror-2.0/model.safetensors"
+          }
+        ],
+        "bytes": 5053553272
+      },
+      {
+        "title": "Panorama base shards",
+        "files": [
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00001-of-00032.safetensors",
+            "bytes": 5363066616,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00001-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00002-of-00032.safetensors",
+            "bytes": 5319461528,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00002-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00003-of-00032.safetensors",
+            "bytes": 5345676040,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00003-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00004-of-00032.safetensors",
+            "bytes": 5353033424,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00004-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00005-of-00032.safetensors",
+            "bytes": 5344627360,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00005-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00006-of-00032.safetensors",
+            "bytes": 5344627360,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00006-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00007-of-00032.safetensors",
+            "bytes": 5319461536,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00007-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00008-of-00032.safetensors",
+            "bytes": 5344627368,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00008-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00009-of-00032.safetensors",
+            "bytes": 5319469832,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00009-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00010-of-00032.safetensors",
+            "bytes": 5344619128,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00010-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00011-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00011-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00012-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00012-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00013-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00013-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00014-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00014-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00015-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00015-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00016-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00016-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00017-of-00032.safetensors",
+            "bytes": 5319461672,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00017-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00018-of-00032.safetensors",
+            "bytes": 5354082144,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00018-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00019-of-00032.safetensors",
+            "bytes": 5319461672,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00019-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00020-of-00032.safetensors",
+            "bytes": 5319461672,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00020-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00021-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00021-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00022-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00022-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00023-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00023-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00024-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00024-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00025-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00025-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00026-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00026-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00027-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00027-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00028-of-00032.safetensors",
+            "bytes": 5344627512,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00028-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00029-of-00032.safetensors",
+            "bytes": 5319461680,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00029-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00030-of-00032.safetensors",
+            "bytes": 5314687676,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00030-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00031-of-00032.safetensors",
+            "bytes": 5335082312,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00031-of-00032.safetensors"
+          },
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/model-00032-of-00032.safetensors",
+            "bytes": 3203019864,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00032-of-00032.safetensors"
+          }
+        ],
+        "bytes": 168557179060
+      },
+      {
+        "title": "Panorama adapter",
+        "files": [
+          {
+            "model": "tencent/HY-World-2.0",
+            "path": "HY-Pano-2.0/pytorch_lora_weights.safetensors",
+            "bytes": 849544392,
+            "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/pytorch_lora_weights.safetensors"
+          }
+        ],
+        "bytes": 849544392
+      }
+    ],
+    "source": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+    "bytes": 174460276724
+  },
+  {
+    "title": "WorldCrafter · two listings",
+    "brief": "Both official model folders together. The Base instructions call for shared components in Fast. This total counts all listed weights in both and does not measure what a minimal loader would read. The optional prompt writer is excluded.",
+    "parts": [
+      {
+        "title": "Base listing",
+        "files": [
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "adapter/camera_adapter.pth",
+            "bytes": 1050908775,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/adapter/camera_adapter.pth"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "adapter/pytorch_lora_weights.safetensors",
+            "bytes": 1246416392,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/adapter/pytorch_lora_weights.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "transformer/diffusion_pytorch_model-00001-of-00006.safetensors",
+            "bytes": 9992440632,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00001-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "transformer/diffusion_pytorch_model-00002-of-00006.safetensors",
+            "bytes": 9943937952,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00002-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "transformer/diffusion_pytorch_model-00003-of-00006.safetensors",
+            "bytes": 9944020376,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00003-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "transformer/diffusion_pytorch_model-00004-of-00006.safetensors",
+            "bytes": 9839059792,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00004-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "transformer/diffusion_pytorch_model-00005-of-00006.safetensors",
+            "bytes": 9839059792,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00005-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Base",
+            "path": "transformer/diffusion_pytorch_model-00006-of-00006.safetensors",
+            "bytes": 7608728496,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00006-of-00006.safetensors"
+          }
+        ],
+        "bytes": 59464572207
+      },
+      {
+        "title": "Fast listing",
+        "files": [
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "adapter_high_noise/pytorch_lora_weights.safetensors",
+            "bytes": 2503578928,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_high_noise/pytorch_lora_weights.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "adapter_high_noise/transformer_partial.pth",
+            "bytes": 1062367927,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_high_noise/transformer_partial.pth"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "adapter_low_noise/pytorch_lora_weights.safetensors",
+            "bytes": 2503578928,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_low_noise/pytorch_lora_weights.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "adapter_low_noise/transformer_partial.pth",
+            "bytes": 1062367927,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_low_noise/transformer_partial.pth"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "repencoder/model.safetensors",
+            "bytes": 2478869000,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/repencoder/model.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "text_encoder/model-00001-of-00005.safetensors",
+            "bytes": 4972389712,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00001-of-00005.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "text_encoder/model-00002-of-00005.safetensors",
+            "bytes": 4899225672,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00002-of-00005.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "text_encoder/model-00003-of-00005.safetensors",
+            "bytes": 4966309504,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00003-of-00005.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "text_encoder/model-00004-of-00005.safetensors",
+            "bytes": 4999880704,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00004-of-00005.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "text_encoder/model-00005-of-00005.safetensors",
+            "bytes": 2885866152,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00005-of-00005.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_high_noise/diffusion_pytorch_model-00001-of-00006.safetensors",
+            "bytes": 9992440632,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00001-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_high_noise/diffusion_pytorch_model-00002-of-00006.safetensors",
+            "bytes": 9943937952,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00002-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_high_noise/diffusion_pytorch_model-00003-of-00006.safetensors",
+            "bytes": 9944020376,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00003-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_high_noise/diffusion_pytorch_model-00004-of-00006.safetensors",
+            "bytes": 9839059792,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00004-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_high_noise/diffusion_pytorch_model-00005-of-00006.safetensors",
+            "bytes": 9839059792,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00005-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_high_noise/diffusion_pytorch_model-00006-of-00006.safetensors",
+            "bytes": 7608728496,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00006-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_low_noise/diffusion_pytorch_model-00001-of-00006.safetensors",
+            "bytes": 9992440632,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00001-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_low_noise/diffusion_pytorch_model-00002-of-00006.safetensors",
+            "bytes": 9943937952,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00002-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_low_noise/diffusion_pytorch_model-00003-of-00006.safetensors",
+            "bytes": 9944020376,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00003-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_low_noise/diffusion_pytorch_model-00004-of-00006.safetensors",
+            "bytes": 9839059792,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00004-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_low_noise/diffusion_pytorch_model-00005-of-00006.safetensors",
+            "bytes": 9839059792,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00005-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "transformer_low_noise/diffusion_pytorch_model-00006-of-00006.safetensors",
+            "bytes": 7608728496,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00006-of-00006.safetensors"
+          },
+          {
+            "model": "TencentARC/WorldCrafter-Fast",
+            "path": "vae/diffusion_pytorch_model.safetensors",
+            "bytes": 507591892,
+            "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/vae/diffusion_pytorch_model.safetensors"
+          }
+        ],
+        "bytes": 147176520426
+      }
+    ],
+    "source": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+    "bytes": 206641092633
+  },
+  {
+    "title": "SUPRA-Tex · project files",
+    "brief": "One default completion checkpoint plus the material adapter. The older two-shard completion format is a fallback. Its bytes are excluded here. This is a project-only subtotal. External components, libraries and notebook setup are separate.",
+    "parts": [
+      {
+        "title": "Default completion",
+        "files": [
+          {
+            "model": "supra3d/supra-tex",
+            "path": "completion/denoiser_step0030000.safetensors",
+            "bytes": 8379854048,
+            "url": "https://huggingface.co/supra3d/supra-tex/blob/05aa7c6d794872059f7eeee22af8013f3f12f2eb/completion/denoiser_step0030000.safetensors"
+          }
+        ],
+        "bytes": 8379854048
+      },
+      {
+        "title": "Material adapter",
+        "files": [
+          {
+            "model": "supra3d/supra-tex",
+            "path": "material/adapter_model.safetensors",
+            "bytes": 134251728,
+            "url": "https://huggingface.co/supra3d/supra-tex/blob/05aa7c6d794872059f7eeee22af8013f3f12f2eb/material/adapter_model.safetensors"
+          }
+        ],
+        "bytes": 134251728
+      }
+    ],
+    "source": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/docs/weights.md",
+    "bytes": 8514105776
+  }
+]

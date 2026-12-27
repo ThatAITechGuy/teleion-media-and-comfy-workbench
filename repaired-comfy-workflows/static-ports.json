@@ -1,0 +1,800 @@
+{
+  "KSamplerSelect": {
+    "required": {
+      "sampler_name": "COMBO"
+    },
+    "optional": {},
+    "outputs": [
+      "SAMPLER"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_custom_sampler.py#L379"
+  },
+  "CFGGuider": {
+    "required": {
+      "model": "MODEL",
+      "positive": "CONDITIONING",
+      "negative": "CONDITIONING",
+      "cfg": "FLOAT"
+    },
+    "optional": {},
+    "outputs": [
+      "GUIDER"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_custom_sampler.py#L823"
+  },
+  "RandomNoise": {
+    "required": {
+      "noise_seed": "INT"
+    },
+    "optional": {},
+    "outputs": [
+      "NOISE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_custom_sampler.py#L1003"
+  },
+  "SamplerCustomAdvanced": {
+    "required": {
+      "noise": "NOISE",
+      "guider": "GUIDER",
+      "sampler": "SAMPLER",
+      "sigmas": "SIGMAS",
+      "latent_image": "LATENT"
+    },
+    "optional": {},
+    "outputs": [
+      "LATENT",
+      "LATENT"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_custom_sampler.py#L1020"
+  },
+  "CLIPTextEncode": {
+    "required": {
+      "text": "?",
+      "clip": "?"
+    },
+    "optional": {},
+    "outputs": [],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L58"
+  },
+  "VAEDecode": {
+    "required": {
+      "samples": "LATENT",
+      "vae": "VAE"
+    },
+    "optional": {},
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L321"
+  },
+  "VAEDecodeTiled": {
+    "required": {
+      "samples": "LATENT",
+      "vae": "VAE",
+      "tile_size": "INT",
+      "overlap": "INT",
+      "temporal_size": "INT",
+      "temporal_overlap": "INT"
+    },
+    "optional": {},
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L348"
+  },
+  "VAEEncode": {
+    "required": {
+      "pixels": "IMAGE",
+      "vae": "VAE"
+    },
+    "optional": {},
+    "outputs": [
+      "LATENT"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L385"
+  },
+  "CheckpointLoaderSimple": {
+    "required": {
+      "ckpt_name": "?"
+    },
+    "optional": {},
+    "outputs": [
+      "MODEL",
+      "CLIP",
+      "VAE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L621"
+  },
+  "LoraLoader": {
+    "required": {
+      "model": "MODEL",
+      "clip": "CLIP",
+      "lora_name": "?",
+      "strength_model": "FLOAT",
+      "strength_clip": "FLOAT"
+    },
+    "optional": {},
+    "outputs": [
+      "MODEL",
+      "CLIP"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L714"
+  },
+  "VAELoader": {
+    "required": {
+      "vae_name": "?"
+    },
+    "optional": {},
+    "outputs": [
+      "VAE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L776"
+  },
+  "CLIPLoader": {
+    "required": {
+      "clip_name": "?",
+      "type": "COMBO"
+    },
+    "optional": {
+      "device": "COMBO"
+    },
+    "outputs": [
+      "CLIP"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1017"
+  },
+  "DualCLIPLoader": {
+    "required": {
+      "clip_name1": "?",
+      "clip_name2": "?",
+      "type": "COMBO"
+    },
+    "optional": {
+      "device": "COMBO"
+    },
+    "outputs": [
+      "CLIP"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1044"
+  },
+  "EmptyLatentImage": {
+    "required": {
+      "width": "INT",
+      "height": "INT",
+      "batch_size": "INT"
+    },
+    "optional": {},
+    "outputs": [
+      "LATENT"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1255"
+  },
+  "KSampler": {
+    "required": {
+      "model": "MODEL",
+      "seed": "INT",
+      "steps": "INT",
+      "cfg": "FLOAT",
+      "sampler_name": "?",
+      "scheduler": "?",
+      "positive": "CONDITIONING",
+      "negative": "CONDITIONING",
+      "latent_image": "LATENT",
+      "denoise": "FLOAT"
+    },
+    "optional": {},
+    "outputs": [
+      "LATENT"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1606"
+  },
+  "SaveImage": {
+    "required": {
+      "images": "IMAGE",
+      "filename_prefix": "STRING"
+    },
+    "optional": {},
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1669"
+  },
+  "PreviewImage": {
+    "required": {
+      "images": "IMAGE"
+    },
+    "optional": {},
+    "outputs": [],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1730"
+  },
+  "LoadImage": {
+    "required": {
+      "image": "?"
+    },
+    "optional": {},
+    "outputs": [
+      "IMAGE",
+      "MASK"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1747"
+  },
+  "ImageScale": {
+    "required": {
+      "image": "IMAGE",
+      "upscale_method": "?",
+      "width": "INT",
+      "height": "INT",
+      "crop": "?"
+    },
+    "optional": {},
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/nodes.py#L1892"
+  },
+  "VHS_LoadVideo": {
+    "required": {
+      "video": "?",
+      "force_rate": "?",
+      "custom_width": "INT",
+      "custom_height": "INT",
+      "frame_load_cap": "INT",
+      "skip_first_frames": "INT",
+      "select_every_nth": "INT"
+    },
+    "optional": {
+      "meta_batch": "VHS_BatchManager",
+      "vae": "VAE",
+      "format": "?"
+    },
+    "outputs": [],
+    "repo": "Kosinkadink/ComfyUI-VideoHelperSuite",
+    "revision": "079c7abc852394afeec2f516696b13372e23fb35",
+    "source": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/blob/079c7abc852394afeec2f516696b13372e23fb35/videohelpersuite/load_video_nodes.py#L424"
+  },
+  "WanVideoTextEncode": {
+    "required": {
+      "positive_prompt": "STRING",
+      "negative_prompt": "STRING"
+    },
+    "optional": {
+      "t5": "WANTEXTENCODER",
+      "force_offload": "BOOLEAN",
+      "model_to_offload": "WANVIDEOMODEL",
+      "use_disk_cache": "BOOLEAN",
+      "device": "COMBO"
+    },
+    "outputs": [
+      "WANVIDEOTEXTEMBEDS"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes.py#L285"
+  },
+  "WanVideoImageToVideoEncode": {
+    "required": {
+      "width": "INT",
+      "height": "INT",
+      "num_frames": "INT",
+      "noise_aug_strength": "FLOAT",
+      "start_latent_strength": "FLOAT",
+      "end_latent_strength": "FLOAT",
+      "force_offload": "BOOLEAN"
+    },
+    "optional": {
+      "vae": "WANVAE",
+      "clip_embeds": "WANVIDIMAGE_CLIPEMBEDS",
+      "start_image": "IMAGE",
+      "end_image": "IMAGE",
+      "control_embeds": "WANVIDIMAGE_EMBEDS",
+      "fun_or_fl2v_model": "BOOLEAN",
+      "temporal_mask": "MASK",
+      "extra_latents": "LATENT",
+      "tiled_vae": "BOOLEAN",
+      "add_cond_latents": "ADD_COND_LATENTS",
+      "augment_empty_frames": "FLOAT",
+      "empty_frame_pad_image": "IMAGE"
+    },
+    "outputs": [
+      "WANVIDIMAGE_EMBEDS"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes.py#L985"
+  },
+  "WanVideoEmptyEmbeds": {
+    "required": {
+      "width": "INT",
+      "height": "INT",
+      "num_frames": "INT"
+    },
+    "optional": {
+      "control_embeds": "WANVIDIMAGE_EMBEDS",
+      "extra_latents": "LATENT"
+    },
+    "outputs": [
+      "WANVIDIMAGE_EMBEDS"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes.py#L1411"
+  },
+  "WanVideoVACEEncode": {
+    "required": {
+      "vae": "WANVAE",
+      "width": "INT",
+      "height": "INT",
+      "num_frames": "INT",
+      "strength": "FLOAT",
+      "vace_start_percent": "FLOAT",
+      "vace_end_percent": "FLOAT"
+    },
+    "optional": {
+      "input_frames": "IMAGE",
+      "ref_images": "IMAGE",
+      "input_masks": "MASK",
+      "prev_vace_embeds": "WANVIDIMAGE_EMBEDS",
+      "tiled_vae": "BOOLEAN"
+    },
+    "outputs": [
+      "WANVIDIMAGE_EMBEDS"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes.py#L1717"
+  },
+  "WanVideoDecode": {
+    "required": {
+      "vae": "WANVAE",
+      "samples": "LATENT",
+      "enable_vae_tiling": "BOOLEAN",
+      "tile_x": "INT",
+      "tile_y": "INT",
+      "tile_stride_x": "INT",
+      "tile_stride_y": "INT"
+    },
+    "optional": {
+      "normalization": "COMBO"
+    },
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes.py#L2081"
+  },
+  "WanVideoBlockSwap": {
+    "required": {
+      "blocks_to_swap": "INT",
+      "offload_img_emb": "BOOLEAN",
+      "offload_txt_emb": "BOOLEAN"
+    },
+    "optional": {
+      "use_non_blocking": "BOOLEAN",
+      "vace_blocks_to_swap": "INT",
+      "prefetch_blocks": "INT",
+      "block_swap_debug": "BOOLEAN"
+    },
+    "outputs": [
+      "BLOCKSWAPARGS"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes_model_loading.py#L287"
+  },
+  "WanVideoLoraSelect": {
+    "required": {
+      "lora": "?",
+      "strength": "FLOAT"
+    },
+    "optional": {
+      "prev_lora": "WANVIDLORA",
+      "blocks": "SELECTEDBLOCKS",
+      "low_mem_load": "BOOLEAN",
+      "merge_loras": "BOOLEAN"
+    },
+    "outputs": [
+      "WANVIDLORA"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes_model_loading.py#L370"
+  },
+  "WanVideoModelLoader": {
+    "required": {
+      "model": "?",
+      "base_precision": "COMBO",
+      "quantization": "COMBO",
+      "load_device": "COMBO"
+    },
+    "optional": {
+      "attention_mode": "?",
+      "compile_args": "WANCOMPILEARGS",
+      "block_swap_args": "BLOCKSWAPARGS",
+      "lora": "WANVIDLORA",
+      "vram_management_args": "VRAM_MANAGEMENTARGS",
+      "extra_model": "VACEPATH",
+      "fantasytalking_model": "FANTASYTALKINGMODEL",
+      "multitalk_model": "MULTITALKMODEL",
+      "fantasyportrait_model": "FANTASYPORTRAITMODEL",
+      "rms_norm_function": "COMBO"
+    },
+    "outputs": [
+      "WANVIDEOMODEL"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes_model_loading.py#L1070"
+  },
+  "WanVideoVAELoader": {
+    "required": {
+      "model_name": "?"
+    },
+    "optional": {
+      "precision": "COMBO",
+      "compile_args": "WANCOMPILEARGS",
+      "use_cpu_cache": "BOOLEAN",
+      "verbose": "BOOLEAN"
+    },
+    "outputs": [
+      "WANVAE"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes_model_loading.py#L1870"
+  },
+  "LoadWanVideoT5TextEncoder": {
+    "required": {
+      "model_name": "?",
+      "precision": "COMBO"
+    },
+    "optional": {
+      "load_device": "COMBO",
+      "quantization": "COMBO"
+    },
+    "outputs": [
+      "WANTEXTENCODER"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes_model_loading.py#L1955"
+  },
+  "WanVideoSampler": {
+    "required": {
+      "model": "WANVIDEOMODEL",
+      "image_embeds": "WANVIDIMAGE_EMBEDS",
+      "steps": "INT",
+      "cfg": "FLOAT",
+      "shift": "FLOAT",
+      "seed": "INT",
+      "force_offload": "BOOLEAN",
+      "scheduler": "?",
+      "riflex_freq_index": "INT"
+    },
+    "optional": {
+      "text_embeds": "WANVIDEOTEXTEMBEDS",
+      "samples": "LATENT",
+      "denoise_strength": "FLOAT",
+      "feta_args": "FETAARGS",
+      "context_options": "WANVIDCONTEXT",
+      "cache_args": "CACHEARGS",
+      "flowedit_args": "FLOWEDITARGS",
+      "batched_cfg": "BOOLEAN",
+      "slg_args": "SLGARGS",
+      "rope_function": "?",
+      "loop_args": "LOOPARGS",
+      "experimental_args": "EXPERIMENTALARGS",
+      "sigmas": "SIGMAS",
+      "unianimate_poses": "UNIANIMATE_POSE",
+      "fantasytalking_embeds": "FANTASYTALKING_EMBEDS",
+      "uni3c_embeds": "UNI3C_EMBEDS",
+      "multitalk_embeds": "MULTITALK_EMBEDS",
+      "freeinit_args": "FREEINITARGS",
+      "start_step": "INT",
+      "end_step": "INT",
+      "add_noise_to_samples": "BOOLEAN"
+    },
+    "outputs": [
+      "LATENT",
+      "LATENT"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/nodes_sampler.py#L35"
+  },
+  "MultiTalkWav2VecEmbeds": {
+    "required": {
+      "wav2vec_model": "WAV2VECMODEL",
+      "audio_1": "AUDIO",
+      "normalize_loudness": "BOOLEAN",
+      "num_frames": "INT",
+      "fps": "FLOAT",
+      "audio_scale": "FLOAT",
+      "audio_cfg_scale": "FLOAT",
+      "multi_audio_type": "COMBO"
+    },
+    "optional": {
+      "audio_2": "AUDIO",
+      "audio_3": "AUDIO",
+      "audio_4": "AUDIO",
+      "ref_target_masks": "MASK",
+      "add_noise_floor": "BOOLEAN",
+      "smooth_transients": "BOOLEAN"
+    },
+    "outputs": [
+      "MULTITALK_EMBEDS",
+      "AUDIO",
+      "INT"
+    ],
+    "repo": "kijai/ComfyUI-WanVideoWrapper",
+    "revision": "a7439db30bed0c5b5fa437d77ae8a7bb220dfd00",
+    "source": "https://github.com/kijai/ComfyUI-WanVideoWrapper/blob/a7439db30bed0c5b5fa437d77ae8a7bb220dfd00/multitalk/nodes.py#L149"
+  },
+  "DownloadAndLoadFramePackModel": {
+    "required": {
+      "model": "COMBO",
+      "base_precision": "COMBO",
+      "quantization": "COMBO"
+    },
+    "optional": {
+      "attention_mode": "COMBO",
+      "compile_args": "FRAMEPACKCOMPILEARGS"
+    },
+    "outputs": [
+      "FramePackMODEL"
+    ],
+    "repo": "kijai/ComfyUI-FramePackWrapper",
+    "revision": "a0eeaa6993e835e158062cfa1c436a19ab332b2c",
+    "source": "https://github.com/kijai/ComfyUI-FramePackWrapper/blob/a0eeaa6993e835e158062cfa1c436a19ab332b2c/nodes.py#L88"
+  },
+  "FramePackFindNearestBucket": {
+    "required": {
+      "image": "IMAGE",
+      "base_resolution": "INT"
+    },
+    "optional": {},
+    "outputs": [
+      "INT",
+      "INT"
+    ],
+    "repo": "kijai/ComfyUI-FramePackWrapper",
+    "revision": "a0eeaa6993e835e158062cfa1c436a19ab332b2c",
+    "source": "https://github.com/kijai/ComfyUI-FramePackWrapper/blob/a0eeaa6993e835e158062cfa1c436a19ab332b2c/nodes.py#L339"
+  },
+  "FramePackSampler": {
+    "required": {
+      "model": "FramePackMODEL",
+      "positive": "CONDITIONING",
+      "negative": "CONDITIONING",
+      "start_latent": "LATENT",
+      "steps": "INT",
+      "use_teacache": "BOOLEAN",
+      "teacache_rel_l1_thresh": "FLOAT",
+      "cfg": "FLOAT",
+      "guidance_scale": "FLOAT",
+      "shift": "FLOAT",
+      "seed": "INT",
+      "latent_window_size": "INT",
+      "total_second_length": "FLOAT",
+      "gpu_memory_preservation": "FLOAT",
+      "sampler": "COMBO"
+    },
+    "optional": {
+      "image_embeds": "CLIP_VISION_OUTPUT",
+      "end_latent": "LATENT",
+      "end_image_embeds": "CLIP_VISION_OUTPUT",
+      "embed_interpolation": "COMBO",
+      "start_embed_strength": "FLOAT",
+      "initial_samples": "LATENT",
+      "denoise_strength": "FLOAT"
+    },
+    "outputs": [
+      "LATENT"
+    ],
+    "repo": "kijai/ComfyUI-FramePackWrapper",
+    "revision": "a0eeaa6993e835e158062cfa1c436a19ab332b2c",
+    "source": "https://github.com/kijai/ComfyUI-FramePackWrapper/blob/a0eeaa6993e835e158062cfa1c436a19ab332b2c/nodes.py#L363"
+  },
+  "GrowMaskWithBlur": {
+    "required": {
+      "mask": "MASK",
+      "expand": "INT",
+      "incremental_expandrate": "FLOAT",
+      "tapered_corners": "BOOLEAN",
+      "flip_input": "BOOLEAN",
+      "blur_radius": "FLOAT",
+      "lerp_alpha": "FLOAT",
+      "decay_factor": "FLOAT"
+    },
+    "optional": {
+      "fill_holes": "BOOLEAN"
+    },
+    "outputs": [
+      "MASK",
+      "MASK"
+    ],
+    "repo": "kijai/ComfyUI-KJNodes",
+    "revision": "01cec8f4519e35fdbd4f3e40c8e72bcf3fe692db",
+    "source": "https://github.com/kijai/ComfyUI-KJNodes/blob/01cec8f4519e35fdbd4f3e40c8e72bcf3fe692db/nodes/mask_nodes.py#L958"
+  },
+  "ColorMatch": {
+    "required": {
+      "image_ref": "IMAGE",
+      "image_target": "IMAGE",
+      "method": "COMBO"
+    },
+    "optional": {
+      "strength": "FLOAT",
+      "multithread": "BOOLEAN"
+    },
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "kijai/ComfyUI-KJNodes",
+    "revision": "01cec8f4519e35fdbd4f3e40c8e72bcf3fe692db",
+    "source": "https://github.com/kijai/ComfyUI-KJNodes/blob/01cec8f4519e35fdbd4f3e40c8e72bcf3fe692db/nodes/image_nodes.py#L71"
+  },
+  "VHS_VideoCombine": {
+    "required": {
+      "images": "?",
+      "frame_rate": "?",
+      "loop_count": "INT",
+      "filename_prefix": "STRING",
+      "format": "?",
+      "pingpong": "BOOLEAN",
+      "save_output": "BOOLEAN"
+    },
+    "optional": {
+      "audio": "AUDIO",
+      "meta_batch": "VHS_BatchManager",
+      "vae": "VAE"
+    },
+    "outputs": [
+      "VHS_FILENAMES"
+    ],
+    "repo": "Kosinkadink/ComfyUI-VideoHelperSuite",
+    "revision": "079c7abc852394afeec2f516696b13372e23fb35",
+    "source": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/blob/079c7abc852394afeec2f516696b13372e23fb35/videohelpersuite/nodes.py#L401"
+  },
+  "VHS_LoadAudioUpload": {
+    "required": {
+      "audio": "?"
+    },
+    "optional": {
+      "start_time": "FLOAT",
+      "duration": "FLOAT"
+    },
+    "outputs": [
+      "AUDIO",
+      "FLOAT"
+    ],
+    "repo": "Kosinkadink/ComfyUI-VideoHelperSuite",
+    "revision": "079c7abc852394afeec2f516696b13372e23fb35",
+    "source": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/blob/079c7abc852394afeec2f516696b13372e23fb35/videohelpersuite/nodes.py#L833"
+  },
+  "RIFE VFI": {
+    "required": {
+      "ckpt_name": "?",
+      "frames": "IMAGE",
+      "clear_cache_after_n_frames": "INT",
+      "multiplier": "INT",
+      "fast_mode": "BOOLEAN",
+      "ensemble": "BOOLEAN",
+      "scale_factor": "COMBO",
+      "dtype": "?",
+      "torch_compile": "BOOLEAN",
+      "batch_size": "INT"
+    },
+    "optional": {
+      "optional_interpolation_states": "INTERPOLATION_STATES"
+    },
+    "outputs": [
+      "IMAGE"
+    ],
+    "repo": "Fannovel16/ComfyUI-Frame-Interpolation",
+    "revision": "1dc610da0a3785753c8746eea1ffda77db1b2665",
+    "source": "https://github.com/Fannovel16/ComfyUI-Frame-Interpolation/blob/1dc610da0a3785753c8746eea1ffda77db1b2665/vfi_models/rife/__init__.py#L34"
+  },
+  "EmptyLTXVLatentVideo": {
+    "required": {
+      "width": "INT",
+      "height": "INT",
+      "length": "INT",
+      "batch_size": "INT"
+    },
+    "optional": {},
+    "outputs": [
+      "LATENT"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_lt.py#L63"
+  },
+  "LTXVConditioning": {
+    "required": {
+      "positive": "CONDITIONING",
+      "negative": "CONDITIONING",
+      "frame_rate": "FLOAT"
+    },
+    "optional": {},
+    "outputs": [
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_lt.py#L699"
+  },
+  "ModelSamplingLTXV": {
+    "required": {
+      "model": "MODEL",
+      "max_shift": "FLOAT",
+      "base_shift": "FLOAT"
+    },
+    "optional": {
+      "latent": "LATENT"
+    },
+    "outputs": [
+      "MODEL"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_lt.py#L723"
+  },
+  "LTXVScheduler": {
+    "required": {
+      "steps": "INT",
+      "max_shift": "FLOAT",
+      "base_shift": "FLOAT",
+      "stretch": "BOOLEAN",
+      "terminal": "FLOAT"
+    },
+    "optional": {
+      "latent": "LATENT"
+    },
+    "outputs": [
+      "SIGMAS"
+    ],
+    "repo": "Comfy-Org/ComfyUI",
+    "revision": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+    "source": "https://github.com/Comfy-Org/ComfyUI/blob/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed/comfy_extras/nodes_lt.py#L768"
+  }
+}

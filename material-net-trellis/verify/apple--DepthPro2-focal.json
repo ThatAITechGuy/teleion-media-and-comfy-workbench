@@ -1,0 +1,56 @@
+{
+  "id": "apple/DepthPro2-focal",
+  "sha": "622659d44a2002cf9ae4333f2569afa938290d9a",
+  "gated": false,
+  "private": false,
+  "library_name": "depth-pro-2",
+  "pipeline_tag": "depth-estimation",
+  "author": "apple",
+  "createdAt": "2026-11-19T18:02:39.000Z",
+  "lastModified": "2026-11-20T11:28:34.000Z",
+  "checked": "2026-12-27T14:34:18.162553+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": "apple-amlr",
+    "license_link": "https://github.com/apple-aiml-research/ml-depth-pro-2/blob/main/LICENSE_MODEL",
+    "tags": [
+      "focal-length-estimation",
+      "field-of-view",
+      "camera-calibration",
+      "depth-estimation"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 5815,
+      "object": "813ad18ca906a92d013a9c8fe332e5321e23d9e6",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 3586,
+      "object": "bb283d4ab8a9bb65a976e38049580b97572ff8e7",
+      "sha256": null
+    },
+    {
+      "path": "config.json",
+      "size": 3,
+      "object": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "sha256": null
+    },
+    {
+      "path": "model.safetensors",
+      "size": 93840880,
+      "object": "506605239eb5c4848390dec3fdf4ff96cf66f53f",
+      "sha256": "8f567d1c97ff916137288668f6bd306ce2094da2e2b852b0e4539dbb139c8c86"
+    }
+  ]
+}

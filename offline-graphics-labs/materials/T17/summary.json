@@ -1,0 +1,13 @@
+{
+  "source_side": 256,
+  "leaf_cases": 60,
+  "control_cases": 24,
+  "cutoff_byte": 128,
+  "mean_plain_error_pp": 2.0562235514322915,
+  "mean_fit_error_pp": 0.3092447916666667,
+  "improved": 50,
+  "stem_better": 5,
+  "stem_worse": 2,
+  "fit_no_lower_rows": 38,
+  "texture_count": 182
+}

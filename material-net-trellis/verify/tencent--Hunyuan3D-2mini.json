@@ -1,0 +1,156 @@
+{
+  "id": "tencent/Hunyuan3D-2mini",
+  "sha": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+  "gated": false,
+  "private": false,
+  "library_name": "hunyuan3d-2",
+  "pipeline_tag": "image-to-3d",
+  "author": "tencent",
+  "createdAt": "2025-03-12T11:36:01.000Z",
+  "lastModified": "2025-10-17T10:11:36.000Z",
+  "checked": "2026-12-27T15:35:59.429256+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": "tencent-hunyuan-community",
+    "license_link": "https://huggingface.co/tencent/Hunyuan3D-2/blob/main/LICENSE.txt",
+    "tags": [
+      "image-to-3d",
+      "text-to-3d"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 17828,
+      "object": "58e0779d576cb14caed1d443cf4d5785c2497fe1",
+      "sha256": null
+    },
+    {
+      "path": "NOTICE",
+      "size": 32064,
+      "object": "0e623667e16ed2034540ca9ace4ebc8b33865baf",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 4319,
+      "object": "d7f5946d83c6752340e2c52a16b7fc40bcdca8d8",
+      "sha256": null
+    },
+    {
+      "path": "config.json",
+      "size": 38,
+      "object": "51910f2ab85038d984d1fd30ab965a063bf9c4d0",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini-fast/config.yaml",
+      "size": 1627,
+      "object": "e98270d5e8ed2b5ad0e3ae51e14c870299b05a6d",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini-fast/model.fp16.ckpt",
+      "size": 3822959288,
+      "object": "4dab0ff9ca975574509ca8b1306443fd17e0a657",
+      "sha256": "dbe1e37bf8659de365795fa969835847c78c64f5f43a66e70233f4f4973b58b8"
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini-fast/model.fp16.safetensors",
+      "size": 3822584202,
+      "object": "eeef1b33d408929a0ff8272b1d6dec1aa01ca8f5",
+      "sha256": "2bc48c8168874bb3f3d9bb6699af40517e498d2da3400c9c54dc0f5779875ab3"
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini-turbo/config.yaml",
+      "size": 1664,
+      "object": "70a77756aaa5429626f4106e2cd882ca494221ab",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini-turbo/model.fp16.ckpt",
+      "size": 3822959288,
+      "object": "e9873abc3c1d14ce49c94b017aaea62cfc627928",
+      "sha256": "9bc217e63c94b07d46b5b3ae3d4aac22455d388e947ae0b4ed15ac5192d1cd6a"
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini-turbo/model.fp16.safetensors",
+      "size": 3822584202,
+      "object": "3445e86837e8c3cc8b1c20653d2cd0fc1ced107f",
+      "sha256": "bdbcef30dd0149a281e17d5b5b1fdad1122c904e098a42f3100e04e03c247bc4"
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini/config.yaml",
+      "size": 1628,
+      "object": "9b5e721842d1bc751b3a54ee8adc8d59a2630367",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini/model.fp16.ckpt",
+      "size": 3820332336,
+      "object": "cb144115a4e8f2448b66f2cf84f0107fbee04bfb",
+      "sha256": "81831b8d8098d9122d9160887771abeed63268f120989a5a9eca49a261988e0d"
+    },
+    {
+      "path": "hunyuan3d-dit-v2-mini/model.fp16.safetensors",
+      "size": 3819958234,
+      "object": "2ed3a2bf741fd6574e85fe007ea7b63e7e22d97f",
+      "sha256": "3cc66f3bea33e4062b7dbc875ffe1d70c4888914aec3e91b60f94e9bd01b522b"
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini-turbo/config.yaml",
+      "size": 335,
+      "object": "e27bf69954e893d82127624b2b646d73ee610c08",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini-turbo/model.fp16.ckpt",
+      "size": 407480196,
+      "object": "6229175ca9ab2e2cdb016ed9bddcd681691ca41e",
+      "sha256": "d622fb7de282165a4aae2b5b9d6517ab1542c35a0808c5c4a0ac9244ad213bbe"
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini-turbo/model.fp16.safetensors",
+      "size": 407410402,
+      "object": "1f4c3c9cd68b8a1f3db02172560adea19ab8b055",
+      "sha256": "5dcaca67a8da9e7079fb7b55714a572d0651ac95983bb43099913feaf6738f94"
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini-withencoder/config.yaml",
+      "size": 351,
+      "object": "738c8467554504b2bfc39771bbe5cbbbb7252ab2",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini-withencoder/model.fp16.ckpt",
+      "size": 655648152,
+      "object": "21f200ee31dcac97deb82f42ae24b2b1e30584a1",
+      "sha256": "d1895606c20a05d6c6282cc8c142d30cb721864218d302cf4faa9e45096306ad"
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini/config.yaml",
+      "size": 334,
+      "object": "fc7cc777910392ab985500bbeec4662afe80b704",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini/model.fp16.ckpt",
+      "size": 428526216,
+      "object": "84041abcf6cfd0493b0401398802387c19d4e2df",
+      "sha256": "814cd7d5ca5d382d089f9354f9244a7afea643edad675cb66db5fc246aff169b"
+    },
+    {
+      "path": "hunyuan3d-vae-v2-mini/model.fp16.safetensors",
+      "size": 428455666,
+      "object": "59f2ed3665830e211eb65e7ae600d324afb721af",
+      "sha256": "64592fce41fe71505e533a24d7a7d573f1bfa2c62de974ce2af0490b65220913"
+    }
+  ]
+}

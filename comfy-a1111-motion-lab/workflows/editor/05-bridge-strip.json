@@ -1,0 +1,406 @@
+{
+  "last_node_id": 7,
+  "last_link_id": 8,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "TLCalibration",
+      "pos": [
+        50,
+        44
+      ],
+      "size": [
+        305,
+        209
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "TLCalibration"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "picture",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            1,
+            3
+          ]
+        },
+        {
+          "name": "object",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "name": "distance",
+          "type": "MASK",
+          "slot_index": 2,
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "tangent_normal",
+          "type": "IMAGE",
+          "slot_index": 3,
+          "links": []
+        },
+        {
+          "name": "roughness",
+          "type": "MASK",
+          "slot_index": 4,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        16,
+        320,
+        192
+      ]
+    },
+    {
+      "id": 2,
+      "type": "TLAtmosphere",
+      "pos": [
+        410,
+        44
+      ],
+      "size": [
+        305,
+        284
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "TLAtmosphere"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1
+        },
+        {
+          "name": "distance",
+          "type": "MASK",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "picture",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            4
+          ]
+        },
+        {
+          "name": "transmission",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        110.0,
+        0.009,
+        0.73,
+        0.89,
+        1.0,
+        "white far"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "TLBridgeStrip",
+      "pos": [
+        770,
+        44
+      ],
+      "size": [
+        305,
+        234
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "TLBridgeStrip"
+      },
+      "inputs": [
+        {
+          "name": "before",
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "after",
+          "type": "IMAGE",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "bridge_strip",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "gap_mask",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": [
+            6
+          ]
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "slot_index": 2,
+          "links": []
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "slot_index": 3,
+          "links": []
+        },
+        {
+          "name": "padded_length",
+          "type": "INT",
+          "slot_index": 4,
+          "links": []
+        },
+        {
+          "name": "usable_length",
+          "type": "INT",
+          "slot_index": 5,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        16,
+        24
+      ]
+    },
+    {
+      "id": 4,
+      "type": "TLTrimPadding",
+      "pos": [
+        1130,
+        44
+      ],
+      "size": [
+        305,
+        134
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "TLTrimPadding"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            7
+          ]
+        }
+      ],
+      "widgets_values": [
+        [
+          "3",
+          5
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "type": "TLMaskView",
+      "pos": [
+        1130,
+        409
+      ],
+      "size": [
+        305,
+        109
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "TLMaskView"
+      },
+      "inputs": [
+        {
+          "name": "plane",
+          "type": "MASK",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            8
+          ]
+        }
+      ],
+      "widgets_values": []
+    },
+    {
+      "id": 6,
+      "type": "PreviewImage",
+      "pos": [
+        1490,
+        44
+      ],
+      "size": [
+        305,
+        300
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 7
+        }
+      ],
+      "outputs": [],
+      "widgets_values": []
+    },
+    {
+      "id": 7,
+      "type": "PreviewImage",
+      "pos": [
+        1490,
+        409
+      ],
+      "size": [
+        305,
+        300
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 8
+        }
+      ],
+      "outputs": [],
+      "widgets_values": []
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      1,
+      2,
+      2,
+      1,
+      "MASK"
+    ],
+    [
+      3,
+      1,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      2,
+      0,
+      3,
+      1,
+      "IMAGE"
+    ],
+    [
+      5,
+      3,
+      0,
+      4,
+      0,
+      "IMAGE"
+    ],
+    [
+      6,
+      3,
+      1,
+      5,
+      0,
+      "MASK"
+    ],
+    [
+      7,
+      4,
+      0,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      8,
+      5,
+      0,
+      7,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.64,
+      "offset": [
+        28,
+        30
+      ]
+    }
+  },
+  "version": 0.4
+}

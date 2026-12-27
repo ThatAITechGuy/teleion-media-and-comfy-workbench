@@ -1,0 +1,4088 @@
+{
+  "generated_utc": "2026-12-27T17:32:50Z",
+  "summary": {
+    "world_model_listings": 20,
+    "world_weight_entries": 192,
+    "world_runtime_repos": 14,
+    "pbr_3d_hf_models": 37,
+    "pbr_3d_hf_public_200": 34,
+    "pbr_3d_hf_gated_401": 3,
+    "pbr_3d_hf_files": 559,
+    "pbr_3d_hf_total_gb": 431.59,
+    "overlap_hf_ids": [
+      "supra3d/supra-tex"
+    ],
+    "unique_hf_models_total": 56,
+    "github_upstreams_total": 34,
+    "binary_releases_current": 28,
+    "binary_releases_total_assets": 368,
+    "binary_releases_no_latest_tag": 20
+  },
+  "world_models": [
+    {
+      "id": "apple/Sharp",
+      "checked": "2026-12-27",
+      "revision": "50753d96c1f7ad0bae4184ddfb6aa98bca975f29",
+      "workload": "Still → splats",
+      "artifact": "Single-view checkpoint",
+      "publisher_date": "December 2025 · paper month",
+      "release_source": "https://machinelearning.apple.com/research/sharp-monocular-view",
+      "record_created": "2025-12-12",
+      "last_modified": "2025-12-18",
+      "example_file": "sharp_2572gikvuh.pt",
+      "example_bytes": 2809738232,
+      "example_url": "https://huggingface.co/apple/Sharp/blob/50753d96c1f7ad0bae4184ddfb6aa98bca975f29/sharp_2572gikvuh.pt",
+      "gate": "No gate listed",
+      "listed_weights": 1,
+      "listed_weight_bytes": 2809738232,
+      "files_url": "https://huggingface.co/apple/Sharp/tree/50753d96c1f7ad0bae4184ddfb6aa98bca975f29",
+      "fit": "A compact test of a modest camera move from one photo. The upstream code predicts Gaussian primitives on CPU, CUDA or MPS.",
+      "limits": "The official trajectory rendering path requires CUDA. Separate prediction from rendering when assessing a Mac.",
+      "terms_note": "Apple’s research model terms describe noncommercial research use.",
+      "terms_url": "https://huggingface.co/apple/Sharp/blob/50753d96c1f7ad0bae4184ddfb6aa98bca975f29/LICENSE",
+      "runtime": "apple-aiml-research/ml-sharp",
+      "runtime_rev": "aed6527499ef91cba3b54c18d49a870f25947190",
+      "runtime_url": "https://github.com/apple-aiml-research/ml-sharp/blob/aed6527499ef91cba3b54c18d49a870f25947190/README.md",
+      "guide_url": "https://huggingface.co/apple/Sharp/blob/50753d96c1f7ad0bae4184ddfb6aa98bca975f29/LICENSE"
+    },
+    {
+      "id": "tencent/HY-World-2.0",
+      "checked": "2026-12-27",
+      "revision": "d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0",
+      "workload": "Explicit geometry",
+      "artifact": "Multi-stage release",
+      "publisher_date": "16 Apr, 11 May and 18 May 2026 · distinct stages",
+      "release_source": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+      "record_created": "2026-04-10",
+      "last_modified": "2026-05-21",
+      "example_file": "HY-WorldMirror-2.0/model.safetensors",
+      "example_bytes": 5053553272,
+      "example_url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-WorldMirror-2.0/model.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 34,
+      "listed_weight_bytes": 174460276724,
+      "files_url": "https://huggingface.co/tencent/HY-World-2.0/tree/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0",
+      "fit": "The WorldMirror checkpoint supports geometric reconstruction. The panorama stage is a separate source of starting images.",
+      "limits": "The main registry contains a large panorama component. The upstream generation pipeline also points to a separate WorldStereo repository. The July 2.1 product note does not identify a 2.1 checkpoint here.",
+      "terms_note": "Tencent community terms include territorial restrictions. Review them before use.",
+      "terms_url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/License.txt",
+      "runtime": "Tencent-Hunyuan/HY-World-2.0",
+      "runtime_rev": "df9988efb87bfc0f4947eb3889411cf957478b06",
+      "runtime_url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+      "guide_url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/hyworld2/worldgen/README.md"
+    },
+    {
+      "id": "hanshanxue/WorldStereo",
+      "checked": "2026-12-27",
+      "revision": "ac2ad97ecb043fe80c2f19cd1898006becb9d66e",
+      "workload": "Explicit geometry",
+      "artifact": "World expansion stage",
+      "publisher_date": "18 May 2026 · upstream WorldStereo 2.0 announcement",
+      "release_source": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+      "record_created": "2026-04-09",
+      "last_modified": "2026-04-09",
+      "example_file": "worldstereo-memory-dmd/model.safetensors",
+      "example_bytes": 34863748704,
+      "example_url": "https://huggingface.co/hanshanxue/WorldStereo/blob/ac2ad97ecb043fe80c2f19cd1898006becb9d66e/worldstereo-memory-dmd/model.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 3,
+      "listed_weight_bytes": 68008946272,
+      "files_url": "https://huggingface.co/hanshanxue/WorldStereo/tree/ac2ad97ecb043fe80c2f19cd1898006becb9d66e",
+      "fit": "Check the panorama-to-scene expansion component separately. The referenced pipeline uses a four-step memory variant by default.",
+      "limits": "Camera, memory and memory-DMD files are alternatives or stages. Their combined listing size is not a minimum installation. The generation guide recommends multiple GPUs.",
+      "terms_note": "The file host labels this repository MIT. Check the separate parent pipeline terms as well.",
+      "terms_url": "https://huggingface.co/hanshanxue/WorldStereo/tree/ac2ad97ecb043fe80c2f19cd1898006becb9d66e",
+      "runtime": "Tencent-Hunyuan/HY-World-2.0",
+      "runtime_rev": "df9988efb87bfc0f4947eb3889411cf957478b06",
+      "runtime_url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+      "guide_url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/hyworld2/worldgen/README.md"
+    },
+    {
+      "id": "wlsgur1018/L3G-World",
+      "checked": "2026-12-27",
+      "revision": "270ac59e6411779475dbd045a78968328ddecf18",
+      "workload": "Scene memory",
+      "artifact": "Memory network + generation adapter",
+      "publisher_date": "28 Nov 2026 · inference and checkpoints",
+      "release_source": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/README.md",
+      "record_created": "2026-11-27",
+      "last_modified": "2026-11-28",
+      "example_file": "L3G-Gen/L3G-Gen.pt",
+      "example_bytes": 303525695,
+      "example_url": "https://huggingface.co/wlsgur1018/L3G-World/blob/270ac59e6411779475dbd045a78968328ddecf18/L3G-Gen/L3G-Gen.pt",
+      "gate": "No gate listed",
+      "listed_weights": 2,
+      "listed_weight_bytes": 7162548999,
+      "files_url": "https://huggingface.co/wlsgur1018/L3G-World/tree/270ac59e6411779475dbd045a78968328ddecf18",
+      "fit": "Useful for testing whether a representation of a previously seen view improves revisit quality. The download script separates the memory and world profiles.",
+      "limits": "The small L3G-Gen file is an adapter. The world profile additionally references a specific Cosmos 2.5 base and the Wan VAE. The project lists an A100 80 GB environment.",
+      "terms_note": "The memory weights carry CC BY-NC 4.0. The generation weights follow NVIDIA terms. The software license differs.",
+      "terms_url": "https://huggingface.co/wlsgur1018/L3G-World/blob/270ac59e6411779475dbd045a78968328ddecf18/LICENSE",
+      "runtime": "cvlab-kaist/L3G-World",
+      "runtime_rev": "121e58948e458088c282168046aeddb88a36fbd1",
+      "runtime_url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/README.md",
+      "guide_url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/l3g_world/src/util/checkpoints.py"
+    },
+    {
+      "id": "TencentARC/WorldCrafter-Base",
+      "checked": "2026-12-27",
+      "revision": "d6b4731d4cec53f90b6afaee5a0f1b77d29979aa",
+      "workload": "Scene memory",
+      "artifact": "Base model with adapters",
+      "publisher_date": "Original release day unverified · training code announced 22 Oct 2026",
+      "release_source": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+      "record_created": "2026-09-21",
+      "last_modified": "2026-09-22",
+      "example_file": "adapter/camera_adapter.pth",
+      "example_bytes": 1050908775,
+      "example_url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/adapter/camera_adapter.pth",
+      "gate": "No gate listed",
+      "listed_weights": 8,
+      "listed_weight_bytes": 59464572207,
+      "files_url": "https://huggingface.co/TencentARC/WorldCrafter-Base/tree/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa",
+      "fit": "A baseline for a return-path test from one image or prompt, using camera-addressable scene memory.",
+      "limits": "The official instructions say the base package reuses components from Fast. Keep the shared files in the comparison. Optional prompt writing is separate.",
+      "terms_note": "Tencent’s project terms restrict use to academic purposes and exclude commercial and production uses.",
+      "terms_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/LICENSE.txt",
+      "runtime": "TencentARC/WorldCrafter",
+      "runtime_rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+      "runtime_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+      "guide_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/LICENSE.txt"
+    },
+    {
+      "id": "TencentARC/WorldCrafter-Fast",
+      "checked": "2026-12-27",
+      "revision": "d2ac12a654f8cafde4cb2e0ae7d5127ce2624939",
+      "workload": "Scene memory",
+      "artifact": "Distilled high and low noise paths",
+      "publisher_date": "Original release day unverified · Reactor support noted 22 Oct 2026",
+      "release_source": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+      "record_created": "2026-09-21",
+      "last_modified": "2026-10-26",
+      "example_file": "adapter_high_noise/pytorch_lora_weights.safetensors",
+      "example_bytes": 2503578928,
+      "example_url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_high_noise/pytorch_lora_weights.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 23,
+      "listed_weight_bytes": 147176520426,
+      "files_url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/tree/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939",
+      "fit": "A paired comparison with the Base world model when responsiveness matters. Keep input images and camera paths matched.",
+      "limits": "The two noise paths and shared components make the registry listing large. The term Fast refers to inference rather than file size. The official setup uses Linux and NVIDIA hardware.",
+      "terms_note": "The upstream license contains an academic-use condition. No deployment rights were established.",
+      "terms_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/LICENSE.txt",
+      "runtime": "TencentARC/WorldCrafter",
+      "runtime_rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+      "runtime_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+      "guide_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/test/README.md"
+    },
+    {
+      "id": "AlayaLab/AlayaWorld-stage1",
+      "checked": "2026-12-27",
+      "revision": "79a04d72be83056d2ca95829d6779dfb3240d07a",
+      "workload": "Scene memory",
+      "artifact": "Bidirectional transformer",
+      "publisher_date": "26 Sep 2026 · stage 1 weights",
+      "release_source": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "record_created": "2026-09-17",
+      "last_modified": "2026-09-30",
+      "example_file": "diffusion_pytorch_model.safetensors",
+      "example_bytes": 26248786528,
+      "example_url": "https://huggingface.co/AlayaLab/AlayaWorld-stage1/blob/79a04d72be83056d2ca95829d6779dfb3240d07a/diffusion_pytorch_model.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 1,
+      "listed_weight_bytes": 26248786528,
+      "files_url": "https://huggingface.co/AlayaLab/AlayaWorld-stage1/tree/79a04d72be83056d2ca95829d6779dfb3240d07a",
+      "fit": "This is the prerefinement image-to-video comparison for the Alaya family. It isolates output before later causal and student stages.",
+      "limits": "The config asks for an LTX-2.3 file and a Gemma text encoder. The transformer release by itself does not supply those files.",
+      "terms_note": "The project marks use as academic and noncommercial. Review all upstream component terms.",
+      "terms_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md#license",
+      "runtime": "AlayaLab/AlayaWorld",
+      "runtime_rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "runtime_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "guide_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_bidir.yaml"
+    },
+    {
+      "id": "AlayaLab/AlayaWorld-v1.1-stage2b",
+      "checked": "2026-12-27",
+      "revision": "c90ef57b98015fc8bcf9b178846a2acee6582972",
+      "workload": "Scene memory",
+      "artifact": "Autoregressive teacher",
+      "publisher_date": "17 Aug 2026 · v1.1 weights",
+      "release_source": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "record_created": "2026-08-17",
+      "last_modified": "2026-10-28",
+      "example_file": "transformer.pt",
+      "example_bytes": 26249246750,
+      "example_url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage2b/blob/c90ef57b98015fc8bcf9b178846a2acee6582972/transformer.pt",
+      "gate": "No gate listed",
+      "listed_weights": 2,
+      "listed_weight_bytes": 26282991002,
+      "files_url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage2b/tree/c90ef57b98015fc8bcf9b178846a2acee6582972",
+      "fit": "The teacher provides an autoregressive comparison and the reference base for the stage 3 student.",
+      "limits": "The registry includes transformer.pt and history_encoder.pt. The runtime also refers to LTX-2.3 and the gated Gemma encoder.",
+      "terms_note": "The project states academic and noncommercial use. Its model card points to LTX community terms.",
+      "terms_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md#license",
+      "runtime": "AlayaLab/AlayaWorld",
+      "runtime_rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "runtime_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "guide_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera_ar.yaml"
+    },
+    {
+      "id": "AlayaLab/AlayaWorld-v1.1-stage3",
+      "checked": "2026-12-27",
+      "revision": "0e2a3794dd05aa6411d8c561168bf01c3afbde9b",
+      "workload": "Scene memory",
+      "artifact": "Distilled LoRA student",
+      "publisher_date": "17 Aug 2026 · v1.1 weights",
+      "release_source": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "record_created": "2026-08-17",
+      "last_modified": "2026-10-28",
+      "example_file": "lora.safetensors",
+      "example_bytes": 2617380040,
+      "example_url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage3/blob/0e2a3794dd05aa6411d8c561168bf01c3afbde9b/lora.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 2,
+      "listed_weight_bytes": 2651124292,
+      "files_url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage3/tree/0e2a3794dd05aa6411d8c561168bf01c3afbde9b",
+      "fit": "A few-step adapter for testing interactive controls and prompt changes against a matching teacher.",
+      "limits": "The DMD config needs the stage 2b teacher, base components and gated text encoder. The two history_encoder.pt entries have the same published file digest.",
+      "terms_note": "The upstream repository limits the release to academic and noncommercial work. Review component licenses.",
+      "terms_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md#license",
+      "runtime": "AlayaLab/AlayaWorld",
+      "runtime_rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+      "runtime_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+      "guide_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml"
+    },
+    {
+      "id": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+      "checked": "2026-12-27",
+      "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+      "workload": "Interactive video",
+      "artifact": "Smaller distilled transformer",
+      "publisher_date": "10 Sep 2026 · explicit variant release",
+      "release_source": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "record_created": "2026-09-04",
+      "last_modified": "2026-09-07",
+      "example_file": "model-00001-of-00006.safetensors",
+      "example_bytes": 1101302873,
+      "example_url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00001-of-00006.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 6,
+      "listed_weight_bytes": 6838125060,
+      "files_url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/tree/7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+      "fit": "A small transformer to compare controlled camera motion at a matched output resolution.",
+      "limits": "The six shards omit the T5 encoder, tokenizer and VAE. The README gives four GPUs for its example, while the pinned run_fast.sh chooses two for a 1.3B directory name. Neither establishes a minimum.",
+      "terms_note": "The published project and model metadata specify CC BY-NC-SA 4.0.",
+      "terms_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md#license",
+      "runtime": "Robbyant/lingbot-world-v2",
+      "runtime_rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "runtime_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "guide_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/run_fast.sh"
+    },
+    {
+      "id": "robbyant/lingbot-world-v2-14b-causal-fast",
+      "checked": "2026-12-27",
+      "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+      "workload": "Interactive video",
+      "artifact": "Distilled runtime bundle",
+      "publisher_date": "9 Jul 2026 · family announcement",
+      "release_source": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "record_created": "2026-07-08",
+      "last_modified": "2026-07-08",
+      "example_file": "models_t5_umt5-xxl-enc-bf16.pth",
+      "example_bytes": 11361920418,
+      "example_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast/blob/5c33dd40b213598c418fd25bff30fdbd23fd38a7/models_t5_umt5-xxl-enc-bf16.pth",
+      "gate": "No gate listed",
+      "listed_weights": 10,
+      "listed_weight_bytes": 86047019790,
+      "files_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast/tree/5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+      "fit": "Compare with the small variant using the same route and inspect the shared T5 and VAE assets in the original release.",
+      "limits": "The supplied launcher selects eight GPUs on its 14B branch. The small model can draw on its named shared assets without implying both full transformer sets must be used.",
+      "terms_note": "The card and upstream license specify CC BY-NC-SA 4.0.",
+      "terms_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md#license",
+      "runtime": "Robbyant/lingbot-world-v2",
+      "runtime_rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "runtime_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "guide_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/run_fast.sh"
+    },
+    {
+      "id": "robbyant/lingbot-world-v2-14b-causal-pretrain",
+      "checked": "2026-12-27",
+      "revision": "e355acb838450f2016c347c0ec19705fc9e6690f",
+      "workload": "Interactive video",
+      "artifact": "Causal pretraining checkpoint",
+      "publisher_date": "10 Sep 2026 · explicit variant release",
+      "release_source": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "record_created": "2026-09-04",
+      "last_modified": "2026-09-07",
+      "example_file": "model-00001-of-00008.safetensors",
+      "example_bytes": 9312046483,
+      "example_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-pretrain/blob/e355acb838450f2016c347c0ec19705fc9e6690f/model-00001-of-00008.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 8,
+      "listed_weight_bytes": 74177489492,
+      "files_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-pretrain/tree/e355acb838450f2016c347c0ec19705fc9e6690f",
+      "fit": "A pretraining comparison for an experiment asking what changes after distillation.",
+      "limits": "Eight transformer shards appear here. Keep the pretraining task separate from the fast inference configuration. No runtime equivalence was tested.",
+      "terms_note": "The model metadata specifies CC BY-NC-SA 4.0.",
+      "terms_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md#license",
+      "runtime": "Robbyant/lingbot-world-v2",
+      "runtime_rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "runtime_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "guide_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/generate.py"
+    },
+    {
+      "id": "robbyant/lingbot-world-v2-14b-causal-fast-diffusers",
+      "checked": "2026-12-27",
+      "revision": "59cccf49f2d2dd27418ae7a04b82b10868d455c2",
+      "workload": "Interactive video",
+      "artifact": "Diffusers packaging",
+      "publisher_date": "9 Jul 2026 · family date only",
+      "release_source": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "record_created": "2026-07-08",
+      "last_modified": "2026-07-08",
+      "example_file": "text_encoder/model-00001-of-00003.safetensors",
+      "example_bytes": 4935812536,
+      "example_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast-diffusers/blob/59cccf49f2d2dd27418ae7a04b82b10868d455c2/text_encoder/model-00001-of-00003.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 12,
+      "listed_weight_bytes": 86046920844,
+      "files_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast-diffusers/tree/59cccf49f2d2dd27418ae7a04b82b10868d455c2",
+      "fit": "This layout is relevant when comparing integration formats for a similar fast-inference task.",
+      "limits": "The repository exposes separate transformer, text encoder and VAE components. A packaging label or similar byte total does not prove bitwise equivalence or a different base model.",
+      "terms_note": "The card specifies CC BY-NC-SA 4.0.",
+      "terms_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md#license",
+      "runtime": "Robbyant/lingbot-world-v2",
+      "runtime_rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "runtime_url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "guide_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast-diffusers"
+    },
+    {
+      "id": "nvidia/Cosmos-Predict2.5-2B",
+      "checked": "2026-12-27",
+      "revision": "85f8ae7bfe8f5525c8d103429524dcf12f98bf7b",
+      "workload": "Dependencies",
+      "artifact": "Base dependency",
+      "publisher_date": "6 Oct 2025 · family announcement",
+      "release_source": "https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/102f0328d5269c12a177c557b72983e28ade8569/README.md",
+      "record_created": "2025-07-23",
+      "last_modified": "2026-06-29",
+      "example_file": "base/pre-trained/d20b7120-df3e-4911-919d-db6e08bad31c_ema_bf16.pt",
+      "example_bytes": 4118584042,
+      "example_url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B/blob/85f8ae7bfe8f5525c8d103429524dcf12f98bf7b/base/pre-trained/d20b7120-df3e-4911-919d-db6e08bad31c_ema_bf16.pt",
+      "gate": "auto",
+      "listed_weights": 14,
+      "listed_weight_bytes": 62700103136,
+      "files_url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B/tree/85f8ae7bfe8f5525c8d103429524dcf12f98bf7b",
+      "fit": "L3G-World fixes a specific pre-trained file. Preserve that exact upstream revision for replication.",
+      "limits": "This gated repository contains more than one model variant. Count the exact pinned file for a dependency estimate. No terms were accepted.",
+      "terms_note": "Metadata identifies the NVIDIA Open Model License. Access terms are separate.",
+      "terms_url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B/tree/85f8ae7bfe8f5525c8d103429524dcf12f98bf7b",
+      "runtime": "nvidia-cosmos/cosmos-predict2.5",
+      "runtime_rev": "102f0328d5269c12a177c557b72983e28ade8569",
+      "runtime_url": "https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/102f0328d5269c12a177c557b72983e28ade8569/README.md",
+      "guide_url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/l3g_world/src/util/checkpoints.py"
+    },
+    {
+      "id": "Wan-AI/Wan2.1-T2V-1.3B",
+      "checked": "2026-12-27",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "workload": "Dependencies",
+      "artifact": "Specific VAE dependency",
+      "publisher_date": "25 Feb 2025 · family announcement",
+      "release_source": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md",
+      "record_created": "2025-02-25",
+      "last_modified": "2025-03-01",
+      "example_file": "Wan2.1_VAE.pth",
+      "example_bytes": 507609880,
+      "example_url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B/blob/37ec512624d61f7aa208f7ea8140a131f93afc9a/Wan2.1_VAE.pth",
+      "gate": "No gate listed",
+      "listed_weights": 3,
+      "listed_weight_bytes": 17545600722,
+      "files_url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B/tree/37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "fit": "The L3G-World download script references this revision for its VAE. This index pins the original dependency revision.",
+      "limits": "The upstream script selects Wan2.1_VAE.pth for both memory and world profiles. Do not budget the entire Wan transformer repository as a required VAE.",
+      "terms_note": "Check the original repository license and any inherited model conditions.",
+      "terms_url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B/tree/37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "runtime": "Wan-Video/Wan2.1",
+      "runtime_rev": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+      "runtime_url": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md",
+      "guide_url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/scripts/download_checkpoints.py"
+    },
+    {
+      "id": "Lightricks/LTX-2.3",
+      "checked": "2026-12-27",
+      "revision": "c1521179de480464f366a98a9d9b2acc4cc097b9",
+      "workload": "Dependencies",
+      "artifact": "Named base component",
+      "publisher_date": "Exact release day not established",
+      "release_source": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md",
+      "record_created": "2026-03-04",
+      "last_modified": "2026-10-22",
+      "example_file": "ltx-2.3-22b-dev.safetensors",
+      "example_bytes": 46149344974,
+      "example_url": "https://huggingface.co/Lightricks/LTX-2.3/blob/c1521179de480464f366a98a9d9b2acc4cc097b9/ltx-2.3-22b-dev.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 8,
+      "listed_weight_bytes": 156006863212,
+      "files_url": "https://huggingface.co/Lightricks/LTX-2.3/tree/c1521179de480464f366a98a9d9b2acc4cc097b9",
+      "fit": "This listing contains the exact 22B development file named by the Alaya v1.1 inference configuration.",
+      "limits": "The same file is used for more than one component in the reference configuration. Avoid counting it twice.",
+      "terms_note": "Model metadata points to the LTX-2 community agreement.",
+      "terms_url": "https://huggingface.co/Lightricks/LTX-2.3/tree/c1521179de480464f366a98a9d9b2acc4cc097b9",
+      "runtime": "Lightricks/LTX-2",
+      "runtime_rev": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642",
+      "runtime_url": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md",
+      "guide_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml"
+    },
+    {
+      "id": "Lightricks/LTX-2",
+      "checked": "2026-12-27",
+      "revision": "64f65d09e0b76c96202b5bc09997673184cf9b5d",
+      "workload": "Dependencies",
+      "artifact": "Related earlier registry",
+      "publisher_date": "Original release day not established",
+      "release_source": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md",
+      "record_created": "2026-01-03",
+      "last_modified": "2026-10-22",
+      "example_file": "ltx-2-19b-dev.safetensors",
+      "example_bytes": 43285058242,
+      "example_url": "https://huggingface.co/Lightricks/LTX-2/blob/64f65d09e0b76c96202b5bc09997673184cf9b5d/ltx-2-19b-dev.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 44,
+      "listed_weight_bytes": 314290794056,
+      "files_url": "https://huggingface.co/Lightricks/LTX-2/tree/64f65d09e0b76c96202b5bc09997673184cf9b5d",
+      "fit": "A cross-check for the earlier repository linked from Alaya’s model table.",
+      "limits": "The checked inventory did not include the exact ltx-2.3-22b-dev.safetensors filename. It was present in the separate 2.3 inventory. This entry is a comparison only.",
+      "terms_note": "The card references LTX community terms. Check the exact file version.",
+      "terms_url": "https://huggingface.co/Lightricks/LTX-2/tree/64f65d09e0b76c96202b5bc09997673184cf9b5d",
+      "runtime": "Lightricks/LTX-2",
+      "runtime_rev": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642",
+      "runtime_url": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md",
+      "guide_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md"
+    },
+    {
+      "id": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+      "checked": "2026-12-27",
+      "revision": "68f7ee4fbd59087436ada77ed2d62f373fdd4482",
+      "workload": "Dependencies",
+      "artifact": "Instruction-tuned QAT, unquantized",
+      "publisher_date": "Exact artifact release day not established",
+      "release_source": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized",
+      "record_created": "2025-04-08",
+      "last_modified": "2025-04-15",
+      "example_file": "model-00001-of-00005.safetensors",
+      "example_bytes": 4979902192,
+      "example_url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00001-of-00005.safetensors",
+      "gate": "manual",
+      "listed_weights": 5,
+      "listed_weight_bytes": 24374793024,
+      "files_url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/tree/68f7ee4fbd59087436ada77ed2d62f373fdd4482",
+      "fit": "This is the gated encoder name recorded by the Alaya inference configuration.",
+      "limits": "The card explicitly identifies the checkpoint as unquantized. The q4_0 target in its name is insufficient to infer packed four-bit storage.",
+      "terms_note": "Gated. Gemma terms and a separate access decision apply. No request was sent.",
+      "terms_url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/tree/68f7ee4fbd59087436ada77ed2d62f373fdd4482",
+      "runtime": "google-deepmind/gemma",
+      "runtime_rev": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+      "runtime_url": "https://github.com/google-deepmind/gemma/blob/5249d3f75a803586b8a8a676065ac8d4c5ccd53b/README.md",
+      "guide_url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml"
+    },
+    {
+      "id": "Qwen/Qwen3-VL-4B-Instruct",
+      "checked": "2026-12-27",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "workload": "Dependencies",
+      "artifact": "Optional prompt writer",
+      "publisher_date": "15 Oct 2025 · 4B release",
+      "release_source": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+      "record_created": "2025-10-11",
+      "last_modified": "2025-10-15",
+      "example_file": "model-00001-of-00002.safetensors",
+      "example_bytes": 4967229296,
+      "example_url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/blob/ebb281ec70b05090aa6165b016eac8ec08e71b17/model-00001-of-00002.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 2,
+      "listed_weight_bytes": 8875719344,
+      "files_url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/tree/ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "fit": "The WorldCrafter guide lists this as optional for automatic image-to-prompt conversion.",
+      "limits": "Keep this conditional step out of a manual-prompt comparison. This is an instruction-tuned vision-language component.",
+      "terms_note": "Metadata labels the model Apache-2.0. It does not change WorldCrafter’s separate terms.",
+      "terms_url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/tree/ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "runtime": "QwenLM/Qwen3-VL",
+      "runtime_rev": "96588727e44c78b25ba03ea03b8e12f7e64fd0da",
+      "runtime_url": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+      "guide_url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md"
+    },
+    {
+      "id": "supra3d/supra-tex",
+      "checked": "2026-12-27",
+      "revision": "05aa7c6d794872059f7eeee22af8013f3f12f2eb",
+      "workload": "Texture completion",
+      "artifact": "Full completion model plus material adapter",
+      "publisher_date": "19 Oct 2026 · inference code, 26 Dec 2026 · notebook release",
+      "release_source": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/README.md",
+      "record_created": "2026-10-15",
+      "last_modified": "2026-12-26",
+      "example_file": "completion/denoiser_step0030000.safetensors",
+      "example_bytes": 8379854048,
+      "example_url": "https://huggingface.co/supra3d/supra-tex/blob/05aa7c6d794872059f7eeee22af8013f3f12f2eb/completion/denoiser_step0030000.safetensors",
+      "gate": "No gate listed",
+      "listed_weights": 4,
+      "listed_weight_bytes": 16893959600,
+      "files_url": "https://huggingface.co/supra3d/supra-tex/tree/05aa7c6d794872059f7eeee22af8013f3f12f2eb",
+      "fit": "For a product-detail study, compare an already captured mesh with a one-photo reconstruction. Mark any unseen faces as inferred.",
+      "limits": "The default completion weight is separate from the two fallback shards. The notebook release changes the run path. Its date is not a new base checkpoint release. The T4 example textures a mesh, while image-to-3D uses L4 or A100 in the listed notebooks.",
+      "terms_note": "MIT is listed for completion. The material adapter has separate Qwen Research License terms. Review the external model terms as well.",
+      "terms_url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/docs/weights.md",
+      "runtime": "Supra-3D/SUPRA-Tex",
+      "runtime_rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+      "runtime_url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/README.md",
+      "guide_url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/README.md"
+    }
+  ],
+  "world_file_groups": [
+    {
+      "title": "LingBot 1.3B · named files",
+      "brief": "The six transformer shards are only the first part. The launcher also needs the encoder, VAE and tokenizer assets. These numbers count the named weight files, excluding tokenizer data.",
+      "parts": [
+        {
+          "title": "Small transformer",
+          "files": [
+            {
+              "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+              "path": "model-00001-of-00006.safetensors",
+              "bytes": 1101302873,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00001-of-00006.safetensors"
+            },
+            {
+              "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+              "path": "model-00002-of-00006.safetensors",
+              "bytes": 1227848825,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00002-of-00006.safetensors"
+            },
+            {
+              "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+              "path": "model-00003-of-00006.safetensors",
+              "bytes": 1136593160,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00003-of-00006.safetensors"
+            },
+            {
+              "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+              "path": "model-00004-of-00006.safetensors",
+              "bytes": 1136623879,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00004-of-00006.safetensors"
+            },
+            {
+              "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+              "path": "model-00005-of-00006.safetensors",
+              "bytes": 1146024211,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00005-of-00006.safetensors"
+            },
+            {
+              "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+              "path": "model-00006-of-00006.safetensors",
+              "bytes": 1089732112,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/blob/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/model-00006-of-00006.safetensors"
+            }
+          ],
+          "bytes": 6838125060
+        },
+        {
+          "title": "Shared T5 encoder",
+          "files": [
+            {
+              "model": "robbyant/lingbot-world-v2-14b-causal-fast",
+              "path": "models_t5_umt5-xxl-enc-bf16.pth",
+              "bytes": 11361920418,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast/blob/5c33dd40b213598c418fd25bff30fdbd23fd38a7/models_t5_umt5-xxl-enc-bf16.pth"
+            }
+          ],
+          "bytes": 11361920418
+        },
+        {
+          "title": "Shared VAE",
+          "files": [
+            {
+              "model": "robbyant/lingbot-world-v2-14b-causal-fast",
+              "path": "Wan2.1_VAE.pth",
+              "bytes": 507609880,
+              "url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast/blob/5c33dd40b213598c418fd25bff30fdbd23fd38a7/Wan2.1_VAE.pth"
+            }
+          ],
+          "bytes": 507609880
+        }
+      ],
+      "source": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+      "bytes": 18707655358
+    },
+    {
+      "title": "L3G-World · world profile",
+      "brief": "The project’s file list points to a memory updater, an adapter, an external VAE and a pinned pre-trained base. The latter is gated. Configuration files are outside these weight totals.",
+      "parts": [
+        {
+          "title": "Memory network",
+          "files": [
+            {
+              "model": "wlsgur1018/L3G-World",
+              "path": "L3G-Mem/L3G-Mem.pt",
+              "bytes": 6859023304,
+              "url": "https://huggingface.co/wlsgur1018/L3G-World/blob/270ac59e6411779475dbd045a78968328ddecf18/L3G-Mem/L3G-Mem.pt"
+            }
+          ],
+          "bytes": 6859023304
+        },
+        {
+          "title": "Generator adapter",
+          "files": [
+            {
+              "model": "wlsgur1018/L3G-World",
+              "path": "L3G-Gen/L3G-Gen.pt",
+              "bytes": 303525695,
+              "url": "https://huggingface.co/wlsgur1018/L3G-World/blob/270ac59e6411779475dbd045a78968328ddecf18/L3G-Gen/L3G-Gen.pt"
+            }
+          ],
+          "bytes": 303525695
+        },
+        {
+          "title": "Wan VAE",
+          "files": [
+            {
+              "model": "Wan-AI/Wan2.1-T2V-1.3B",
+              "path": "Wan2.1_VAE.pth",
+              "bytes": 507609880,
+              "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B/blob/37ec512624d61f7aa208f7ea8140a131f93afc9a/Wan2.1_VAE.pth"
+            }
+          ],
+          "bytes": 507609880
+        },
+        {
+          "title": "Cosmos base",
+          "files": [
+            {
+              "model": "nvidia/Cosmos-Predict2.5-2B",
+              "path": "base/pre-trained/d20b7120-df3e-4911-919d-db6e08bad31c_ema_bf16.pt",
+              "bytes": 4118584042,
+              "url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B/blob/85f8ae7bfe8f5525c8d103429524dcf12f98bf7b/base/pre-trained/d20b7120-df3e-4911-919d-db6e08bad31c_ema_bf16.pt"
+            }
+          ],
+          "bytes": 4118584042
+        }
+      ],
+      "source": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/scripts/download_checkpoints.py",
+      "bytes": 11788742921
+    },
+    {
+      "title": "Alaya v1.1 · student path",
+      "brief": "Count the teacher, student adapter, one copy of the history encoder, the named LTX-2.3 file and the Gemma shards. Two history files had the same published digest. The text encoder is gated. Assets outside these names can still be required.",
+      "parts": [
+        {
+          "title": "Teacher transformer",
+          "files": [
+            {
+              "model": "AlayaLab/AlayaWorld-v1.1-stage2b",
+              "path": "transformer.pt",
+              "bytes": 26249246750,
+              "url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage2b/blob/c90ef57b98015fc8bcf9b178846a2acee6582972/transformer.pt"
+            }
+          ],
+          "bytes": 26249246750
+        },
+        {
+          "title": "Student LoRA",
+          "files": [
+            {
+              "model": "AlayaLab/AlayaWorld-v1.1-stage3",
+              "path": "lora.safetensors",
+              "bytes": 2617380040,
+              "url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage3/blob/0e2a3794dd05aa6411d8c561168bf01c3afbde9b/lora.safetensors"
+            }
+          ],
+          "bytes": 2617380040
+        },
+        {
+          "title": "Shared history encoder",
+          "files": [
+            {
+              "model": "AlayaLab/AlayaWorld-v1.1-stage2b",
+              "path": "history_encoder.pt",
+              "bytes": 33744252,
+              "url": "https://huggingface.co/AlayaLab/AlayaWorld-v1.1-stage2b/blob/c90ef57b98015fc8bcf9b178846a2acee6582972/history_encoder.pt"
+            }
+          ],
+          "bytes": 33744252
+        },
+        {
+          "title": "LTX-2.3 base",
+          "files": [
+            {
+              "model": "Lightricks/LTX-2.3",
+              "path": "ltx-2.3-22b-dev.safetensors",
+              "bytes": 46149344974,
+              "url": "https://huggingface.co/Lightricks/LTX-2.3/blob/c1521179de480464f366a98a9d9b2acc4cc097b9/ltx-2.3-22b-dev.safetensors"
+            }
+          ],
+          "bytes": 46149344974
+        },
+        {
+          "title": "Gemma encoder",
+          "files": [
+            {
+              "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+              "path": "model-00001-of-00005.safetensors",
+              "bytes": 4979902192,
+              "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00001-of-00005.safetensors"
+            },
+            {
+              "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+              "path": "model-00002-of-00005.safetensors",
+              "bytes": 4931296592,
+              "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00002-of-00005.safetensors"
+            },
+            {
+              "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+              "path": "model-00003-of-00005.safetensors",
+              "bytes": 4931296656,
+              "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00003-of-00005.safetensors"
+            },
+            {
+              "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+              "path": "model-00004-of-00005.safetensors",
+              "bytes": 4931296656,
+              "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00004-of-00005.safetensors"
+            },
+            {
+              "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+              "path": "model-00005-of-00005.safetensors",
+              "bytes": 4601000928,
+              "url": "https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized/blob/68f7ee4fbd59087436ada77ed2d62f373fdd4482/model-00005-of-00005.safetensors"
+            }
+          ],
+          "bytes": 24374793024
+        }
+      ],
+      "source": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml",
+      "bytes": 99424509040
+    },
+    {
+      "title": "HY-World · inventory split",
+      "brief": "The main listing includes a WorldMirror model and a separate panorama pipeline. These are repository components, not a minimum run. WorldStereo is hosted separately. Review the workflow before adding its alternatives.",
+      "parts": [
+        {
+          "title": "WorldMirror",
+          "files": [
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-WorldMirror-2.0/model.safetensors",
+              "bytes": 5053553272,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-WorldMirror-2.0/model.safetensors"
+            }
+          ],
+          "bytes": 5053553272
+        },
+        {
+          "title": "Panorama base shards",
+          "files": [
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00001-of-00032.safetensors",
+              "bytes": 5363066616,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00001-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00002-of-00032.safetensors",
+              "bytes": 5319461528,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00002-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00003-of-00032.safetensors",
+              "bytes": 5345676040,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00003-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00004-of-00032.safetensors",
+              "bytes": 5353033424,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00004-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00005-of-00032.safetensors",
+              "bytes": 5344627360,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00005-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00006-of-00032.safetensors",
+              "bytes": 5344627360,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00006-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00007-of-00032.safetensors",
+              "bytes": 5319461536,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00007-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00008-of-00032.safetensors",
+              "bytes": 5344627368,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00008-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00009-of-00032.safetensors",
+              "bytes": 5319469832,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00009-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00010-of-00032.safetensors",
+              "bytes": 5344619128,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00010-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00011-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00011-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00012-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00012-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00013-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00013-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00014-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00014-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00015-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00015-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00016-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00016-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00017-of-00032.safetensors",
+              "bytes": 5319461672,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00017-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00018-of-00032.safetensors",
+              "bytes": 5354082144,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00018-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00019-of-00032.safetensors",
+              "bytes": 5319461672,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00019-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00020-of-00032.safetensors",
+              "bytes": 5319461672,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00020-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00021-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00021-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00022-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00022-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00023-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00023-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00024-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00024-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00025-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00025-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00026-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00026-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00027-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00027-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00028-of-00032.safetensors",
+              "bytes": 5344627512,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00028-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00029-of-00032.safetensors",
+              "bytes": 5319461680,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00029-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00030-of-00032.safetensors",
+              "bytes": 5314687676,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00030-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00031-of-00032.safetensors",
+              "bytes": 5335082312,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00031-of-00032.safetensors"
+            },
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/model-00032-of-00032.safetensors",
+              "bytes": 3203019864,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/model-00032-of-00032.safetensors"
+            }
+          ],
+          "bytes": 168557179060
+        },
+        {
+          "title": "Panorama adapter",
+          "files": [
+            {
+              "model": "tencent/HY-World-2.0",
+              "path": "HY-Pano-2.0/pytorch_lora_weights.safetensors",
+              "bytes": 849544392,
+              "url": "https://huggingface.co/tencent/HY-World-2.0/blob/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0/HY-Pano-2.0/pytorch_lora_weights.safetensors"
+            }
+          ],
+          "bytes": 849544392
+        }
+      ],
+      "source": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+      "bytes": 174460276724
+    },
+    {
+      "title": "WorldCrafter · two listings",
+      "brief": "Both official model folders together. The Base instructions call for shared components in Fast. This total counts all listed weights in both and does not measure what a minimal loader would read. The optional prompt writer is excluded.",
+      "parts": [
+        {
+          "title": "Base listing",
+          "files": [
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "adapter/camera_adapter.pth",
+              "bytes": 1050908775,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/adapter/camera_adapter.pth"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "adapter/pytorch_lora_weights.safetensors",
+              "bytes": 1246416392,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/adapter/pytorch_lora_weights.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "transformer/diffusion_pytorch_model-00001-of-00006.safetensors",
+              "bytes": 9992440632,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00001-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "transformer/diffusion_pytorch_model-00002-of-00006.safetensors",
+              "bytes": 9943937952,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00002-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "transformer/diffusion_pytorch_model-00003-of-00006.safetensors",
+              "bytes": 9944020376,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00003-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "transformer/diffusion_pytorch_model-00004-of-00006.safetensors",
+              "bytes": 9839059792,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00004-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "transformer/diffusion_pytorch_model-00005-of-00006.safetensors",
+              "bytes": 9839059792,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00005-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Base",
+              "path": "transformer/diffusion_pytorch_model-00006-of-00006.safetensors",
+              "bytes": 7608728496,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Base/blob/d6b4731d4cec53f90b6afaee5a0f1b77d29979aa/transformer/diffusion_pytorch_model-00006-of-00006.safetensors"
+            }
+          ],
+          "bytes": 59464572207
+        },
+        {
+          "title": "Fast listing",
+          "files": [
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "adapter_high_noise/pytorch_lora_weights.safetensors",
+              "bytes": 2503578928,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_high_noise/pytorch_lora_weights.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "adapter_high_noise/transformer_partial.pth",
+              "bytes": 1062367927,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_high_noise/transformer_partial.pth"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "adapter_low_noise/pytorch_lora_weights.safetensors",
+              "bytes": 2503578928,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_low_noise/pytorch_lora_weights.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "adapter_low_noise/transformer_partial.pth",
+              "bytes": 1062367927,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/adapter_low_noise/transformer_partial.pth"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "repencoder/model.safetensors",
+              "bytes": 2478869000,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/repencoder/model.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "text_encoder/model-00001-of-00005.safetensors",
+              "bytes": 4972389712,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00001-of-00005.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "text_encoder/model-00002-of-00005.safetensors",
+              "bytes": 4899225672,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00002-of-00005.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "text_encoder/model-00003-of-00005.safetensors",
+              "bytes": 4966309504,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00003-of-00005.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "text_encoder/model-00004-of-00005.safetensors",
+              "bytes": 4999880704,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00004-of-00005.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "text_encoder/model-00005-of-00005.safetensors",
+              "bytes": 2885866152,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/text_encoder/model-00005-of-00005.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_high_noise/diffusion_pytorch_model-00001-of-00006.safetensors",
+              "bytes": 9992440632,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00001-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_high_noise/diffusion_pytorch_model-00002-of-00006.safetensors",
+              "bytes": 9943937952,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00002-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_high_noise/diffusion_pytorch_model-00003-of-00006.safetensors",
+              "bytes": 9944020376,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00003-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_high_noise/diffusion_pytorch_model-00004-of-00006.safetensors",
+              "bytes": 9839059792,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00004-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_high_noise/diffusion_pytorch_model-00005-of-00006.safetensors",
+              "bytes": 9839059792,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00005-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_high_noise/diffusion_pytorch_model-00006-of-00006.safetensors",
+              "bytes": 7608728496,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_high_noise/diffusion_pytorch_model-00006-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_low_noise/diffusion_pytorch_model-00001-of-00006.safetensors",
+              "bytes": 9992440632,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00001-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_low_noise/diffusion_pytorch_model-00002-of-00006.safetensors",
+              "bytes": 9943937952,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00002-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_low_noise/diffusion_pytorch_model-00003-of-00006.safetensors",
+              "bytes": 9944020376,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00003-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_low_noise/diffusion_pytorch_model-00004-of-00006.safetensors",
+              "bytes": 9839059792,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00004-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_low_noise/diffusion_pytorch_model-00005-of-00006.safetensors",
+              "bytes": 9839059792,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00005-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "transformer_low_noise/diffusion_pytorch_model-00006-of-00006.safetensors",
+              "bytes": 7608728496,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/transformer_low_noise/diffusion_pytorch_model-00006-of-00006.safetensors"
+            },
+            {
+              "model": "TencentARC/WorldCrafter-Fast",
+              "path": "vae/diffusion_pytorch_model.safetensors",
+              "bytes": 507591892,
+              "url": "https://huggingface.co/TencentARC/WorldCrafter-Fast/blob/d2ac12a654f8cafde4cb2e0ae7d5127ce2624939/vae/diffusion_pytorch_model.safetensors"
+            }
+          ],
+          "bytes": 147176520426
+        }
+      ],
+      "source": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+      "bytes": 206641092633
+    },
+    {
+      "title": "SUPRA-Tex · project files",
+      "brief": "One default completion checkpoint plus the material adapter. The older two-shard completion format is a fallback. Its bytes are excluded here. This is a project-only subtotal. External components, libraries and notebook setup are separate.",
+      "parts": [
+        {
+          "title": "Default completion",
+          "files": [
+            {
+              "model": "supra3d/supra-tex",
+              "path": "completion/denoiser_step0030000.safetensors",
+              "bytes": 8379854048,
+              "url": "https://huggingface.co/supra3d/supra-tex/blob/05aa7c6d794872059f7eeee22af8013f3f12f2eb/completion/denoiser_step0030000.safetensors"
+            }
+          ],
+          "bytes": 8379854048
+        },
+        {
+          "title": "Material adapter",
+          "files": [
+            {
+              "model": "supra3d/supra-tex",
+              "path": "material/adapter_model.safetensors",
+              "bytes": 134251728,
+              "url": "https://huggingface.co/supra3d/supra-tex/blob/05aa7c6d794872059f7eeee22af8013f3f12f2eb/material/adapter_model.safetensors"
+            }
+          ],
+          "bytes": 134251728
+        }
+      ],
+      "source": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/docs/weights.md",
+      "bytes": 8514105776
+    }
+  ],
+  "world_registry_checks": [
+    {
+      "model": "apple/Sharp",
+      "revision": "50753d96c1f7ad0bae4184ddfb6aa98bca975f29",
+      "files": 5,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:02+00:00"
+    },
+    {
+      "model": "tencent/HY-World-2.0",
+      "revision": "d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0",
+      "files": 80,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:04+00:00"
+    },
+    {
+      "model": "hanshanxue/WorldStereo",
+      "revision": "ac2ad97ecb043fe80c2f19cd1898006becb9d66e",
+      "files": 11,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:06+00:00"
+    },
+    {
+      "model": "wlsgur1018/L3G-World",
+      "revision": "270ac59e6411779475dbd045a78968328ddecf18",
+      "files": 13,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:07+00:00"
+    },
+    {
+      "model": "TencentARC/WorldCrafter-Base",
+      "revision": "d6b4731d4cec53f90b6afaee5a0f1b77d29979aa",
+      "files": 16,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:09+00:00"
+    },
+    {
+      "model": "TencentARC/WorldCrafter-Fast",
+      "revision": "d2ac12a654f8cafde4cb2e0ae7d5127ce2624939",
+      "files": 47,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:11+00:00"
+    },
+    {
+      "model": "AlayaLab/AlayaWorld-stage1",
+      "revision": "79a04d72be83056d2ca95829d6779dfb3240d07a",
+      "files": 7,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:13+00:00"
+    },
+    {
+      "model": "AlayaLab/AlayaWorld-v1.1-stage2b",
+      "revision": "c90ef57b98015fc8bcf9b178846a2acee6582972",
+      "files": 7,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:14+00:00"
+    },
+    {
+      "model": "AlayaLab/AlayaWorld-v1.1-stage3",
+      "revision": "0e2a3794dd05aa6411d8c561168bf01c3afbde9b",
+      "files": 7,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:16+00:00"
+    },
+    {
+      "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+      "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+      "files": 10,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:18+00:00"
+    },
+    {
+      "model": "robbyant/lingbot-world-v2-14b-causal-fast",
+      "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+      "files": 19,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:20+00:00"
+    },
+    {
+      "model": "robbyant/lingbot-world-v2-14b-causal-pretrain",
+      "revision": "e355acb838450f2016c347c0ec19705fc9e6690f",
+      "files": 12,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:21+00:00"
+    },
+    {
+      "model": "robbyant/lingbot-world-v2-14b-causal-fast-diffusers",
+      "revision": "59cccf49f2d2dd27418ae7a04b82b10868d455c2",
+      "files": 26,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:23+00:00"
+    },
+    {
+      "model": "nvidia/Cosmos-Predict2.5-2B",
+      "revision": "85f8ae7bfe8f5525c8d103429524dcf12f98bf7b",
+      "files": 529,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:25+00:00"
+    },
+    {
+      "model": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "files": 22,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:26+00:00"
+    },
+    {
+      "model": "Lightricks/LTX-2.3",
+      "revision": "c1521179de480464f366a98a9d9b2acc4cc097b9",
+      "files": 11,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:28+00:00"
+    },
+    {
+      "model": "Lightricks/LTX-2",
+      "revision": "64f65d09e0b76c96202b5bc09997673184cf9b5d",
+      "files": 68,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:30+00:00"
+    },
+    {
+      "model": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+      "revision": "68f7ee4fbd59087436ada77ed2d62f373fdd4482",
+      "files": 18,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:32+00:00"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "files": 14,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T12:18:33+00:00"
+    },
+    {
+      "model": "supra3d/supra-tex",
+      "revision": "05aa7c6d794872059f7eeee22af8013f3f12f2eb",
+      "files": 14,
+      "same_file_listing": true,
+      "examined_utc": "2026-12-27T13:04:58+00:00"
+    }
+  ],
+  "world_runtimes": {
+    "runtime": [
+      {
+        "n": 0,
+        "repo": "cvlab-kaist/L3G-World",
+        "rev": "121e58948e458088c282168046aeddb88a36fbd1",
+        "readme_blob": "b0da3707289df587d184d3501ab7ef9d456d0fc7",
+        "url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 1,
+        "repo": "TencentARC/WorldCrafter",
+        "rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+        "readme_blob": "48e9583f5b8d0333c349616855a1c07b001294e7",
+        "url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 2,
+        "repo": "AlayaLab/AlayaWorld",
+        "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+        "readme_blob": "957c694eaaea5327443d20d604aba4bfd0c324a6",
+        "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 3,
+        "repo": "Robbyant/lingbot-world-v2",
+        "rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+        "readme_blob": "d800a288f6d0565074d22658e018cb557ecbfd2e",
+        "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 4,
+        "repo": "Tencent-Hunyuan/HY-World-2.0",
+        "rev": "df9988efb87bfc0f4947eb3889411cf957478b06",
+        "readme_blob": "ee3cc07f484d42a6deb811ba0758ad3c19f135b2",
+        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 5,
+        "repo": "apple-aiml-research/ml-sharp",
+        "rev": "aed6527499ef91cba3b54c18d49a870f25947190",
+        "readme_blob": "59557530e111c9a4454323b3aba4dbefba87c494",
+        "url": "https://github.com/apple-aiml-research/ml-sharp/blob/aed6527499ef91cba3b54c18d49a870f25947190/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 6,
+        "repo": "OpenEnvision/WorldAtlas",
+        "rev": "4369cc0c39f9e3a2eb318d3248c9392c5688947f",
+        "readme_blob": "3128f2b4c4f56eb9dbb88c36373d264d7e1883c9",
+        "url": "https://github.com/OpenEnvision/WorldAtlas/blob/4369cc0c39f9e3a2eb318d3248c9392c5688947f/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 7,
+        "repo": "nvidia-cosmos/cosmos-predict2.5",
+        "rev": "102f0328d5269c12a177c557b72983e28ade8569",
+        "readme_blob": "1686690d7aef76d6c42d164d02002c739b35582b",
+        "url": "https://github.com/nvidia-cosmos/cosmos-predict2.5/blob/102f0328d5269c12a177c557b72983e28ade8569/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 8,
+        "repo": "Wan-Video/Wan2.1",
+        "rev": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+        "readme_blob": "b7300c98605447b2d9f268fd36d033b7d105ceae",
+        "url": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 9,
+        "repo": "Lightricks/LTX-2",
+        "rev": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642",
+        "readme_blob": "de9c6d5b76e133a3973985b0ca41b473b441a597",
+        "url": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 10,
+        "repo": "QwenLM/Qwen3-VL",
+        "rev": "96588727e44c78b25ba03ea03b8e12f7e64fd0da",
+        "readme_blob": "ec5ca7603d9c88ce2d2480190fe57a1f463904ef",
+        "url": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 11,
+        "repo": "google-deepmind/gemma",
+        "rev": "5249d3f75a803586b8a8a676065ac8d4c5ccd53b",
+        "readme_blob": "21415fad49cd6af0db5e52261ed95caf102d7f7b",
+        "url": "https://github.com/google-deepmind/gemma/blob/5249d3f75a803586b8a8a676065ac8d4c5ccd53b/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 12,
+        "repo": "Supra-3D/SUPRA-Tex",
+        "rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+        "readme_blob": "7eeef2a80e845e7f128fdbb3b4dedcc43f58d04e",
+        "url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 13,
+        "repo": "chensjtu/SUPRA-Tex-Colab",
+        "rev": "964ce86df52423006defcf0015fd82b267983bf0",
+        "readme_blob": "07f965c5ab3b07dae6a4d9ddd80c73977da54e57",
+        "url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/README.md",
+        "checked": "2026-12-27"
+      }
+    ],
+    "files": [
+      {
+        "n": 1,
+        "repo": "TencentARC/WorldCrafter",
+        "rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+        "path": "LICENSE.txt",
+        "blob": "fa8706f40c6a6bc9b40fac87f529b2833b168faa",
+        "url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/LICENSE.txt",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 1,
+        "repo": "TencentARC/WorldCrafter",
+        "rev": "01b36b305bd69269dc3c4c9b77b0339c26cc52e5",
+        "path": "test/README.md",
+        "blob": "e3049219860086ba0769406f16223d52ed8943b2",
+        "url": "https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/test/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 0,
+        "repo": "cvlab-kaist/L3G-World",
+        "rev": "121e58948e458088c282168046aeddb88a36fbd1",
+        "path": "scripts/download_checkpoints.py",
+        "blob": "aba8eb92261280f08d8a9e95d3af051e5dfd31a4",
+        "url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/scripts/download_checkpoints.py",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 0,
+        "repo": "cvlab-kaist/L3G-World",
+        "rev": "121e58948e458088c282168046aeddb88a36fbd1",
+        "path": "l3g_world/src/util/checkpoints.py",
+        "blob": "bffc4a897c6f691935581cbe170e8637f9f6ff5d",
+        "url": "https://github.com/cvlab-kaist/L3G-World/blob/121e58948e458088c282168046aeddb88a36fbd1/l3g_world/src/util/checkpoints.py",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 2,
+        "repo": "AlayaLab/AlayaWorld",
+        "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+        "path": "configs/infer_i2v_camera.yaml",
+        "blob": "39179fd711aeab98571afad3e8d8fa4bd852c3da",
+        "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera.yaml",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 2,
+        "repo": "AlayaLab/AlayaWorld",
+        "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+        "path": "configs/infer_i2v_camera_ar.yaml",
+        "blob": "4734530079a241021ae937c4322a2f270596f99a",
+        "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_camera_ar.yaml",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 2,
+        "repo": "AlayaLab/AlayaWorld",
+        "rev": "4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d",
+        "path": "configs/infer_i2v_bidir.yaml",
+        "blob": "4652e3984a916694732fc7752ab40c76b735a684",
+        "url": "https://github.com/AlayaLab/AlayaWorld/blob/4d0ee4f7233b9c9d801e17dfd91b65c9acd34c3d/configs/infer_i2v_bidir.yaml",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 3,
+        "repo": "Robbyant/lingbot-world-v2",
+        "rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+        "path": "run_fast.sh",
+        "blob": "2e20dd8f6d91bad934eb91b80d3ac5578a2b7162",
+        "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/run_fast.sh",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 4,
+        "repo": "Tencent-Hunyuan/HY-World-2.0",
+        "rev": "df9988efb87bfc0f4947eb3889411cf957478b06",
+        "path": "hyworld2/worldgen/README.md",
+        "blob": "144746983193ece9256886a39aa6cb9dc546c8ad",
+        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/df9988efb87bfc0f4947eb3889411cf957478b06/hyworld2/worldgen/README.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 3,
+        "repo": "Robbyant/lingbot-world-v2",
+        "rev": "1895d300d8ac936401689b26389f51cbd36530eb",
+        "path": "generate.py",
+        "blob": "26c417f6b95927c8b6fc67213a1e01acee2b3e25",
+        "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/generate.py",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 5,
+        "repo": "apple-aiml-research/ml-sharp",
+        "rev": "aed6527499ef91cba3b54c18d49a870f25947190",
+        "path": "pyproject.toml",
+        "blob": "3ddd63afc793dfad0a106abcbe69ca1b96afa805",
+        "url": "https://github.com/apple-aiml-research/ml-sharp/blob/aed6527499ef91cba3b54c18d49a870f25947190/pyproject.toml",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 12,
+        "repo": "Supra-3D/SUPRA-Tex",
+        "rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+        "path": "docs/weights.md",
+        "blob": "cf463f3106dfb372369c6009be39ac0f9b971ed9",
+        "url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/docs/weights.md",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 12,
+        "repo": "Supra-3D/SUPRA-Tex",
+        "rev": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+        "path": "configs/pipeline.json",
+        "blob": "6a1b9163c00413e037f684f4a866f5765824161d",
+        "url": "https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/configs/pipeline.json",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 13,
+        "repo": "chensjtu/SUPRA-Tex-Colab",
+        "rev": "964ce86df52423006defcf0015fd82b267983bf0",
+        "path": "notebooks/SUPRA_Tex_Colab_T4.ipynb",
+        "blob": "fbb72900f7d0ec9f2b58556976adb020e4965aa6",
+        "url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/notebooks/SUPRA_Tex_Colab_T4.ipynb",
+        "checked": "2026-12-27"
+      },
+      {
+        "n": 13,
+        "repo": "chensjtu/SUPRA-Tex-Colab",
+        "rev": "964ce86df52423006defcf0015fd82b267983bf0",
+        "path": "notebooks/SUPRA_Tex_Colab.ipynb",
+        "blob": "c2f4b1639637faa2ef8f6f198a936d49b5dad79c",
+        "url": "https://github.com/chensjtu/SUPRA-Tex-Colab/blob/964ce86df52423006defcf0015fd82b267983bf0/notebooks/SUPRA_Tex_Colab.ipynb",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  "world_benchmark": {
+    "id": "OpenEnvisionLab/WorldAtlas",
+    "sha": "0acbbf289d9b11cf6313dd54166247513b339cc5",
+    "gated": "manual",
+    "checked": "2026-12-27T12:15:42.174759+00:00",
+    "createdAt": "2026-07-15T14:51:45.000Z",
+    "lastModified": "2026-12-08T08:17:04.000Z",
+    "source": "https://huggingface.co/datasets/OpenEnvisionLab/WorldAtlas/tree/0acbbf289d9b11cf6313dd54166247513b339cc5",
+    "project": "https://github.com/OpenEnvision/WorldAtlas/blob/4369cc0c39f9e3a2eb318d3248c9392c5688947f/README.md",
+    "checkpoint_date": "2026-12-08",
+    "reference_split": "35% public evaluation, 65% private verification",
+    "public_still_images": 1750,
+    "public_closed_loop_cases": 336
+  },
+  "supra_dependencies": [
+    {
+      "group": "qwen-base",
+      "model": "Qwen/Qwen-Image-2.1",
+      "revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+      "matched_paths": 24,
+      "matched_bytes": 33131614199,
+      "access": "No gate listed",
+      "card_terms": "qwen-research",
+      "link": "https://huggingface.co/Qwen/Qwen-Image-2.1/tree/d26bb61231c349cf6b7896fa83353113880e1ba3",
+      "checked": "2026-12-27"
+    },
+    {
+      "group": "geometry",
+      "model": "TencentARC/Pixal3D",
+      "revision": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+      "matched_paths": 10,
+      "matched_bytes": 17549435642,
+      "access": "No gate listed",
+      "card_terms": "mit",
+      "link": "https://huggingface.co/TencentARC/Pixal3D/tree/b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+      "checked": "2026-12-27"
+    },
+    {
+      "group": "moge2",
+      "model": "Ruicheng/moge-2-vitl-normal",
+      "revision": "cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+      "matched_paths": 2,
+      "matched_bytes": 1323815991,
+      "access": "No gate listed",
+      "card_terms": "mit",
+      "link": "https://huggingface.co/Ruicheng/moge-2-vitl-normal/tree/cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+      "checked": "2026-12-27"
+    },
+    {
+      "group": "dino",
+      "model": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "matched_paths": 5,
+      "matched_bytes": 1212583161,
+      "access": "manual",
+      "card_terms": "dinov3-license",
+      "link": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m/tree/ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "checked": "2026-12-27"
+    },
+    {
+      "group": "rmbg2",
+      "model": "briaai/RMBG-2.0",
+      "revision": "5df4c9c76d8170882c34f6986e848ee07fd0ba43",
+      "matched_paths": 6,
+      "matched_bytes": 884980745,
+      "access": "auto",
+      "card_terms": "bria-rmbg-2.0",
+      "link": "https://huggingface.co/briaai/RMBG-2.0/tree/5df4c9c76d8170882c34f6986e848ee07fd0ba43",
+      "checked": "2026-12-27"
+    },
+    {
+      "group": "vae",
+      "model": "microsoft/TRELLIS.2-4B",
+      "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+      "matched_paths": 8,
+      "matched_bytes": 3314546434,
+      "access": "No gate listed",
+      "card_terms": "mit",
+      "link": "https://huggingface.co/microsoft/TRELLIS.2-4B/tree/af44b45f2e35a493886929c6d786e563ec68364d",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pbr_3d_models": [
+    {
+      "id": "Comfy-Org/Hunyuan-3D-2.1",
+      "revision": "d28dcff0eb85a3740955e24cb1d53def66591278",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "diffusion-single-file",
+      "license": "tencent-hunyuan-community",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 3,
+      "weight_file_count": 1,
+      "total_bytes": 7365946208,
+      "weight_bytes": 7365943290,
+      "largest_file": "hunyuan_3d_v2.1.safetensors",
+      "largest_bytes": 7365943290,
+      "created": "2025-09-05",
+      "last_modified": "2026-10-28",
+      "files_url": "https://huggingface.co/Comfy-Org/Hunyuan-3D-2.1/tree/d28dcff0eb85a3740955e24cb1d53def66591278",
+      "card_url": "https://huggingface.co/Comfy-Org/Hunyuan-3D-2.1/raw/d28dcff0eb85a3740955e24cb1d53def66591278/README.md",
+      "summary": "Original model repository: https://huggingface.co/tencent/Hunyuan3D-2.1",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Comfy-Org/UltraTex",
+      "revision": "42368baa82740df7888146a94989eb9f566651bd",
+      "workload": "3D PBR texturing",
+      "pipeline_tag": "text-to-image",
+      "library_name": "diffusion-single-file",
+      "license": "flux-non-commercial-license",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 10,
+      "weight_file_count": 8,
+      "total_bytes": 31206428261,
+      "weight_bytes": 31206424167,
+      "largest_file": "diffusion_models/flux-2-klein-base-9b_bf16.safetensors",
+      "largest_bytes": 18157185168,
+      "created": "2026-11-02",
+      "last_modified": "2026-11-23",
+      "files_url": "https://huggingface.co/Comfy-Org/UltraTex/tree/42368baa82740df7888146a94989eb9f566651bd",
+      "card_url": "https://huggingface.co/Comfy-Org/UltraTex/raw/42368baa82740df7888146a94989eb9f566651bd/README.md",
+      "summary": "Place the files in the following folders:",
+      "audit_notes": "ComfyUI repack of Yibo-Zhang/UltraTex (Jilin Univ + VAST) on FLUX.2-klein-9B (flux-non-commercial-license). Distinct from Jingzhi03/UltraTex.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Comfy-Org/marigold-v2-0",
+      "revision": "c72066eab6d5d3b8d862a29a67b6d8cdc4d63941",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": null,
+      "library_name": "diffusion-single-file",
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 12,
+      "weight_file_count": 10,
+      "total_bytes": 26379336682,
+      "weight_bytes": 26379330410,
+      "largest_file": "diffusion_models/qwen_image_edit_2509_int8_convrot.safetensors",
+      "largest_bytes": 20499083752,
+      "created": "2026-09-10",
+      "last_modified": "2026-11-22",
+      "files_url": "https://huggingface.co/Comfy-Org/marigold-v2-0/tree/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941",
+      "card_url": "https://huggingface.co/Comfy-Org/marigold-v2-0/raw/c72066eab6d5d3b8d862a29a67b6d8cdc4d63941/README.md",
+      "summary": "Original model repository: https://huggingface.co/huawei-bayerlab/marigold-v2-0",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "DiffusionLight/ExposureLoRA",
+      "revision": "8c199e3ae697e05fd6ea5316c97d76ca97370eb4",
+      "workload": "HDR relighting",
+      "pipeline_tag": null,
+      "library_name": null,
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 3,
+      "weight_file_count": 1,
+      "total_bytes": 23392289,
+      "weight_bytes": 23390392,
+      "largest_file": "pytorch_lora_weights.safetensors",
+      "largest_bytes": 23390392,
+      "created": "2025-06-07",
+      "last_modified": "2025-06-07",
+      "files_url": "https://huggingface.co/DiffusionLight/ExposureLoRA/tree/8c199e3ae697e05fd6ea5316c97d76ca97370eb4",
+      "card_url": "https://huggingface.co/DiffusionLight/ExposureLoRA/raw/8c199e3ae697e05fd6ea5316c97d76ca97370eb4/README.md",
+      "summary": "The weight is the same as was released in the original DiffusionLight. However, due to diffusers-0.33.0 break the compatibility. we updated the weight that renamed the key as a seperate model to don't break the code that already using \"DiffusionLight/Diffusion…",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "DiffusionLight/TurboLoRA",
+      "revision": "43c888716ed96545536013698006eb45b36b7a33",
+      "workload": "HDR relighting",
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusers",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 3,
+      "weight_file_count": 1,
+      "total_bytes": 23398406,
+      "weight_bytes": 23390392,
+      "largest_file": "pytorch_lora_weights.safetensors",
+      "largest_bytes": 23390392,
+      "created": "2025-06-07",
+      "last_modified": "2025-07-03",
+      "files_url": "https://huggingface.co/DiffusionLight/TurboLoRA/tree/43c888716ed96545536013698006eb45b36b7a33",
+      "card_url": "https://huggingface.co/DiffusionLight/TurboLoRA/raw/43c888716ed96545536013698006eb45b36b7a33/README.md",
+      "summary": "Project Page | Code",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "InvokeAI/pbr-material-maps",
+      "revision": "b7ca9ebc6e14688a69d41872d2b9c80ea453e8f0",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": null,
+      "library_name": null,
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 4,
+      "weight_file_count": 2,
+      "total_bytes": 40097625,
+      "weight_bytes": 40095848,
+      "largest_file": "franken_map_generator.safetensors",
+      "largest_bytes": 20047924,
+      "created": "2025-12-29",
+      "last_modified": "2025-12-29",
+      "files_url": "https://huggingface.co/InvokeAI/pbr-material-maps/tree/b7ca9ebc6e14688a69d41872d2b9c80ea453e8f0",
+      "card_url": "https://huggingface.co/InvokeAI/pbr-material-maps/raw/b7ca9ebc6e14688a69d41872d2b9c80ea453e8f0/README.md",
+      "summary": "This repo consists of safetensors versions of the PBR Material Map Generator models orignally releasd by Joey Ballentine for use with Invoke's PBR Map Generation Filter.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Jingzhi03/UltraTex",
+      "revision": "c5f1473dbe918e36513d4c89014417e614892835",
+      "workload": "3D PBR texturing",
+      "pipeline_tag": null,
+      "library_name": null,
+      "license": "Unspecified in metadata",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 5,
+      "weight_file_count": 0,
+      "total_bytes": 4413068,
+      "weight_bytes": 0,
+      "largest_file": "assets/ultratex-hero.jpg",
+      "largest_bytes": 3322696,
+      "created": "2026-09-21",
+      "last_modified": "2026-09-21",
+      "files_url": "https://huggingface.co/Jingzhi03/UltraTex/tree/c5f1473dbe918e36513d4c89014417e614892835",
+      "card_url": "https://huggingface.co/Jingzhi03/UltraTex/raw/c5f1473dbe918e36513d4c89014417e614892835/README.md",
+      "summary": "Jingzhi Bao, Xiaohe Ma, Hong Li, Yuanming Hu, Xiaoguang Han",
+      "audit_notes": "CUHK(SZ)+Meshy AI paper (SIGGRAPH Asia TOG 2026); linked repo ZqlwMatt/UltraTex returns HTTP 404. Distinct from yiboz2001/UltraTex & Comfy-Org/UltraTex.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Longxiang-ai/TransNormal-2",
+      "revision": "1f5db10959351a78719d285c0eb1b8f11b8a4df7",
+      "workload": "Surface normals",
+      "pipeline_tag": "image-to-image",
+      "library_name": null,
+      "license": "cc-by-nc-4.0-and-flux-non-commercial-2.1",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 10,
+      "weight_file_count": 3,
+      "total_bytes": 1401847092,
+      "weight_bytes": 1401802472,
+      "largest_file": "lora_core_predictor.safetensors",
+      "largest_bytes": 1400934888,
+      "created": "2026-09-09",
+      "last_modified": "2026-09-09",
+      "files_url": "https://huggingface.co/Longxiang-ai/TransNormal-2/tree/1f5db10959351a78719d285c0eb1b8f11b8a4df7",
+      "card_url": "https://huggingface.co/Longxiang-ai/TransNormal-2/raw/1f5db10959351a78719d285c0eb1b8f11b8a4df7/README.md",
+      "summary": "Official model weights for **TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation**.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "PeiqingYang/MatAnyone2",
+      "revision": "40c894a6f68d1f55c86ab0de838d89dc61587930",
+      "workload": "Video matting",
+      "pipeline_tag": null,
+      "library_name": "matanyone2",
+      "license": "Unspecified in metadata",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 5,
+      "weight_file_count": 1,
+      "total_bytes": 141207305,
+      "weight_bytes": 141199924,
+      "largest_file": "model.safetensors",
+      "largest_bytes": 141199924,
+      "created": "2026-03-15",
+      "last_modified": "2026-03-17",
+      "files_url": "https://huggingface.co/PeiqingYang/MatAnyone2/tree/40c894a6f68d1f55c86ab0de838d89dc61587930",
+      "card_url": "https://huggingface.co/PeiqingYang/MatAnyone2/raw/40c894a6f68d1f55c86ab0de838d89dc61587930/README.md",
+      "summary": "Scaling Video Matting via a Learned Quality Evaluator",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "TencentARC/InstantMesh",
+      "revision": "b785b4ecfb6636ef34a08c748f96f6a5686244d0",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "diffusers",
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 7,
+      "weight_file_count": 5,
+      "total_bytes": 7267692019,
+      "weight_bytes": 7267689212,
+      "largest_file": "diffusion_pytorch_model.bin",
+      "largest_bytes": 1732056502,
+      "created": "2024-04-10",
+      "last_modified": "2024-04-11",
+      "files_url": "https://huggingface.co/TencentARC/InstantMesh/tree/b785b4ecfb6636ef34a08c748f96f6a5686244d0",
+      "card_url": "https://huggingface.co/TencentARC/InstantMesh/raw/b785b4ecfb6636ef34a08c748f96f6a5686244d0/README.md",
+      "summary": "Model card for *InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models*.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "VAST-AI/TripoSG",
+      "revision": "2c1c516d22d58db486a058d98d31bb6177344e06",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "diffusers",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 11,
+      "weight_file_count": 3,
+      "total_bytes": 7946494238,
+      "weight_bytes": 7946488460,
+      "largest_file": "transformer/diffusion_pytorch_model.safetensors",
+      "largest_bytes": 5758280104,
+      "created": "2025-03-24",
+      "last_modified": "2025-03-28",
+      "files_url": "https://huggingface.co/VAST-AI/TripoSG/tree/2c1c516d22d58db486a058d98d31bb6177344e06",
+      "card_url": "https://huggingface.co/VAST-AI/TripoSG/raw/2c1c516d22d58db486a058d98d31bb6177344e06/README.md",
+      "summary": "TripoSG is a state-of-the-art image-to-3D generation foundation model that leverages large-scale rectified flow transformers to produce high-fidelity 3D shapes from single images.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Yanrui95/NormalCrafter",
+      "revision": "7e24d68d86ae008fe08ef50b4e51cd2fc2c8cf57",
+      "workload": "Surface normals",
+      "pipeline_tag": null,
+      "library_name": "diffusers",
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 11,
+      "weight_file_count": 3,
+      "total_bytes": 4509190381,
+      "weight_bytes": 4509185018,
+      "largest_file": "unet/diffusion_pytorch_model.safetensors",
+      "largest_bytes": 3049435868,
+      "created": "2025-04-06",
+      "last_modified": "2025-04-06",
+      "files_url": "https://huggingface.co/Yanrui95/NormalCrafter/tree/7e24d68d86ae008fe08ef50b4e51cd2fc2c8cf57",
+      "card_url": "https://huggingface.co/Yanrui95/NormalCrafter/raw/7e24d68d86ae008fe08ef50b4e51cd2fc2c8cf57/README.md",
+      "summary": "",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "apple/DepthPro2-S",
+      "revision": "903a1c1ade918831d138adcc4aedbcc8f4da0078",
+      "workload": "Depth estimation",
+      "pipeline_tag": "depth-estimation",
+      "library_name": "depth-pro-2",
+      "license": "apple-amlr",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 5,
+      "weight_file_count": 1,
+      "total_bytes": 97276281,
+      "weight_bytes": 97264508,
+      "largest_file": "model.safetensors",
+      "largest_bytes": 97264508,
+      "created": "2026-11-05",
+      "last_modified": "2026-11-20",
+      "files_url": "https://huggingface.co/apple/DepthPro2-S/tree/903a1c1ade918831d138adcc4aedbcc8f4da0078",
+      "card_url": "https://huggingface.co/apple/DepthPro2-S/raw/903a1c1ade918831d138adcc4aedbcc8f4da0078/README.md",
+      "summary": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "apple/DepthPro2-focal",
+      "revision": "622659d44a2002cf9ae4333f2569afa938290d9a",
+      "workload": "Depth estimation",
+      "pipeline_tag": "depth-estimation",
+      "library_name": "depth-pro-2",
+      "license": "apple-amlr",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 5,
+      "weight_file_count": 1,
+      "total_bytes": 93851803,
+      "weight_bytes": 93840880,
+      "largest_file": "model.safetensors",
+      "largest_bytes": 93840880,
+      "created": "2026-11-19",
+      "last_modified": "2026-11-20",
+      "files_url": "https://huggingface.co/apple/DepthPro2-focal/tree/622659d44a2002cf9ae4333f2569afa938290d9a",
+      "card_url": "https://huggingface.co/apple/DepthPro2-focal/raw/622659d44a2002cf9ae4333f2569afa938290d9a/README.md",
+      "summary": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "apple/DepthPro2",
+      "revision": "b1c7c989d82feb6be85a1d09521e47de424afbfc",
+      "workload": "Depth estimation",
+      "pipeline_tag": "depth-estimation",
+      "library_name": "depth-pro-2",
+      "license": "apple-amlr",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 10,
+      "weight_file_count": 0,
+      "total_bytes": 25058635,
+      "weight_bytes": 0,
+      "largest_file": "assets/hero.mp4",
+      "largest_bytes": 19092201,
+      "created": "2026-11-03",
+      "last_modified": "2026-11-20",
+      "files_url": "https://huggingface.co/apple/DepthPro2/tree/b1c7c989d82feb6be85a1d09521e47de424afbfc",
+      "card_url": "https://huggingface.co/apple/DepthPro2/raw/b1c7c989d82feb6be85a1d09521e47de424afbfc/README.md",
+      "summary": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "depth-anything/Video-Depth-Anything-Small",
+      "revision": "256875362cff76724b920335dfb4b29dd611f66e",
+      "workload": "Depth estimation",
+      "pipeline_tag": "depth-estimation",
+      "library_name": "pytorch",
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 3,
+      "weight_file_count": 1,
+      "total_bytes": 116443386,
+      "weight_bytes": 116440756,
+      "largest_file": "video_depth_anything_vits.pth",
+      "largest_bytes": 116440756,
+      "created": "2025-01-21",
+      "last_modified": "2025-01-23",
+      "files_url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/tree/256875362cff76724b920335dfb4b29dd611f66e",
+      "card_url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/raw/256875362cff76724b920335dfb4b29dd611f66e/README.md",
+      "summary": "This repository contains the model described in Video Depth Anything: Consistent Depth Estimation for Super-Long Videos.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "facebook/hyden-mogev2-surface-normal",
+      "revision": "d2f22df8e53cb67c27e046601181d6b214fa942e",
+      "workload": "Surface normals",
+      "pipeline_tag": "image-to-image",
+      "library_name": "pytorch",
+      "license": "fair-noncommercial-research-license",
+      "gated": true,
+      "gate_type": "manual",
+      "card_http": "401",
+      "access": "Gated (manual, HTTP 401)",
+      "file_count": 3,
+      "weight_file_count": 1,
+      "total_bytes": 1458779592,
+      "weight_bytes": 1458774893,
+      "largest_file": "hyden_mogev2_surface_normal_vitl_fp32_f1076635715.pth",
+      "largest_bytes": 1458774893,
+      "created": "2026-03-04",
+      "last_modified": "2026-05-20",
+      "files_url": "https://huggingface.co/facebook/hyden-mogev2-surface-normal/tree/d2f22df8e53cb67c27e046601181d6b214fa942e",
+      "card_url": "https://huggingface.co/facebook/hyden-mogev2-surface-normal/raw/d2f22df8e53cb67c27e046601181d6b214fa942e/README.md",
+      "summary": "",
+      "audit_notes": "Model card raw fetch returned HTTP 401 (gated=manual); file inventory verified via public Hub tree metadata only. No gate accepted.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "facebook/sam-3d-objects",
+      "revision": "2e73555018d2741ccd486e56c24fac41155a1dc6",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": null,
+      "library_name": "sam-3d-objects",
+      "license": "other",
+      "gated": true,
+      "gate_type": "manual",
+      "card_http": "401",
+      "access": "Gated (manual, HTTP 401)",
+      "file_count": 31,
+      "weight_file_count": 10,
+      "total_bytes": 13167431508,
+      "weight_bytes": 13105834810,
+      "largest_file": "checkpoints/ss_generator.ckpt",
+      "largest_bytes": 6690136964,
+      "created": "2025-10-06",
+      "last_modified": "2026-06-12",
+      "files_url": "https://huggingface.co/facebook/sam-3d-objects/tree/2e73555018d2741ccd486e56c24fac41155a1dc6",
+      "card_url": "https://huggingface.co/facebook/sam-3d-objects/raw/2e73555018d2741ccd486e56c24fac41155a1dc6/README.md",
+      "summary": "",
+      "audit_notes": "Model card raw fetch returned HTTP 401 (gated=manual); file inventory verified via public Hub tree metadata only. No gate accepted.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "gvecchio/StableMaterials",
+      "revision": "4d452731535bd5c74261d6645623a573326f6f36",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": "text-to-image",
+      "library_name": "diffusers",
+      "license": "openrail",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 26,
+      "weight_file_count": 5,
+      "total_bytes": 8930601369,
+      "weight_bytes": 8923324628,
+      "largest_file": "unet_lcm/diffusion_pytorch_model.safetensors",
+      "largest_bytes": 3438817960,
+      "created": "2024-06-12",
+      "last_modified": "2025-04-05",
+      "files_url": "https://huggingface.co/gvecchio/StableMaterials/tree/4d452731535bd5c74261d6645623a573326f6f36",
+      "card_url": "https://huggingface.co/gvecchio/StableMaterials/raw/4d452731535bd5c74261d6645623a573326f6f36/README.md",
+      "summary": "For more details, visit the project page or read the full paper on arXiv.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "huawei-bayerlab/marigold-v2-0",
+      "revision": "cdf9810fb690886391a63aec012b5f501064fb0d",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": "depth-estimation",
+      "library_name": null,
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 33,
+      "weight_file_count": 19,
+      "total_bytes": 17254301389,
+      "weight_bytes": 17204529838,
+      "largest_file": "albedo/trainables.safetensors",
+      "largest_bytes": 1853909694,
+      "created": "2026-08-27",
+      "last_modified": "2026-09-13",
+      "files_url": "https://huggingface.co/huawei-bayerlab/marigold-v2-0/tree/cdf9810fb690886391a63aec012b5f501064fb0d",
+      "card_url": "https://huggingface.co/huawei-bayerlab/marigold-v2-0/raw/cdf9810fb690886391a63aec012b5f501064fb0d/README.md",
+      "summary": "Revisiting Diffusion Transformers for Monocular Depth Estimation",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "microsoft/TRELLIS-image-large",
+      "revision": "25e0d31ffbebe4b5a97464dd851910efc3002d96",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "trellis",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 19,
+      "weight_file_count": 8,
+      "total_bytes": 3299240850,
+      "weight_bytes": 3299233632,
+      "largest_file": "ckpts/slat_flow_img_dit_L_64l8p2_fp16.safetensors",
+      "largest_bytes": 1203755136,
+      "created": "2024-12-02",
+      "last_modified": "2024-12-06",
+      "files_url": "https://huggingface.co/microsoft/TRELLIS-image-large/tree/25e0d31ffbebe4b5a97464dd851910efc3002d96",
+      "card_url": "https://huggingface.co/microsoft/TRELLIS-image-large/raw/25e0d31ffbebe4b5a97464dd851910efc3002d96/README.md",
+      "summary": "The image conditioned version of TRELLIS, a large 3D genetive model. It was introduced in the paper Structured 3D Latents for Scalable and Versatile 3D Generation.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "microsoft/TRELLIS.2-4B",
+      "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "trellis2",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 22,
+      "weight_file_count": 9,
+      "total_bytes": 16237485044,
+      "weight_bytes": 16237464946,
+      "largest_file": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.safetensors",
+      "largest_bytes": 2584672728,
+      "created": "2025-12-01",
+      "last_modified": "2025-12-27",
+      "files_url": "https://huggingface.co/microsoft/TRELLIS.2-4B/tree/af44b45f2e35a493886929c6d786e563ec68364d",
+      "card_url": "https://huggingface.co/microsoft/TRELLIS.2-4B/raw/af44b45f2e35a493886929c6d786e563ec68364d/README.md",
+      "summary": "Unlike previous methods that rely on iso-surface fields (e.g., SDF, Flexicubes) which struggle with open surfaces or non-manifold geometry, TRELLIS can reconstruct and generate **arbitrary 3D assets** with complex topologies, sharp features, and full Physical-…",
+      "audit_notes": "MIT weights/code, but inference requires gated Meta DINOv3 (facebook/dinov3-vitl16-pretrain-lvd1689m) and NVIDIA nvdiffrast/nvdiffrec for stock export.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "prs-eth/marigold-iid-appearance-v1-1",
+      "revision": "e7280a0a0fc5a0df0b36050882b3d8b77da22fd9",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusers",
+      "license": "openrail++",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 23,
+      "weight_file_count": 12,
+      "total_bytes": 15482773319,
+      "weight_bytes": 15481175044,
+      "largest_file": "unet/diffusion_pytorch_model.bin",
+      "largest_bytes": 3464063333,
+      "created": "2024-10-21",
+      "last_modified": "2025-05-20",
+      "files_url": "https://huggingface.co/prs-eth/marigold-iid-appearance-v1-1/tree/e7280a0a0fc5a0df0b36050882b3d8b77da22fd9",
+      "card_url": "https://huggingface.co/prs-eth/marigold-iid-appearance-v1-1/raw/e7280a0a0fc5a0df0b36050882b3d8b77da22fd9/README.md",
+      "summary": "Marigold Intrinsic Image Decomposition (IID) Appearance v1-1 Model Card",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "prs-eth/marigold-iid-lighting-v1-1",
+      "revision": "08c3930bb641abf786ba44ce92547507ebefbc16",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusers",
+      "license": "openrail++",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 24,
+      "weight_file_count": 12,
+      "total_bytes": 15483050597,
+      "weight_bytes": 15481451620,
+      "largest_file": "unet/diffusion_pytorch_model.bin",
+      "largest_bytes": 3464155557,
+      "created": "2024-12-16",
+      "last_modified": "2025-05-20",
+      "files_url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/tree/08c3930bb641abf786ba44ce92547507ebefbc16",
+      "card_url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/raw/08c3930bb641abf786ba44ce92547507ebefbc16/README.md",
+      "summary": "Marigold Intrinsic Image Decomposition (IID) Lighting v1-1 Model Card",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "prs-eth/marigold-normals-v1-1",
+      "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+      "workload": "Surface normals",
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusers",
+      "license": "openrail++",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 23,
+      "weight_file_count": 12,
+      "total_bytes": 15482495714,
+      "weight_bytes": 15480898516,
+      "largest_file": "unet/diffusion_pytorch_model.bin",
+      "largest_bytes": 3463971173,
+      "created": "2024-10-21",
+      "last_modified": "2025-05-20",
+      "files_url": "https://huggingface.co/prs-eth/marigold-normals-v1-1/tree/09cfdd258cb281fa006cf1afcd2284376d16687d",
+      "card_url": "https://huggingface.co/prs-eth/marigold-normals-v1-1/raw/09cfdd258cb281fa006cf1afcd2284376d16687d/README.md",
+      "summary": "This is a model card for the `marigold-normals-v1-1` model for monocular normals estimation from a single image.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "stabilityai/TripoSR",
+      "revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": null,
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 6,
+      "weight_file_count": 1,
+      "total_bytes": 1679825527,
+      "weight_bytes": 1677246742,
+      "largest_file": "model.ckpt",
+      "largest_bytes": 1677246742,
+      "created": "2024-02-29",
+      "last_modified": "2024-08-09",
+      "files_url": "https://huggingface.co/stabilityai/TripoSR/tree/5b521936b01fbe1890f6f9baed0254ab6351c04a",
+      "card_url": "https://huggingface.co/stabilityai/TripoSR/raw/5b521936b01fbe1890f6f9baed0254ab6351c04a/README.md",
+      "summary": "TripoSR is a fast and feed-forward 3D generative model developed in collaboration between Stability AI and Tripo AI.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "stabilityai/stable-fast-3d",
+      "revision": "f0c9a8ffd62cb1bbc8a7a53c9f87a0be1b6be778",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": null,
+      "license": "stabilityai-ai-community",
+      "gated": true,
+      "gate_type": "auto",
+      "card_http": "401",
+      "access": "Gated (auto, HTTP 401)",
+      "file_count": 6,
+      "weight_file_count": 1,
+      "total_bytes": 4027120684,
+      "weight_bytes": 4024289892,
+      "largest_file": "model.safetensors",
+      "largest_bytes": 4024289892,
+      "created": "2024-07-17",
+      "last_modified": "2025-04-08",
+      "files_url": "https://huggingface.co/stabilityai/stable-fast-3d/tree/f0c9a8ffd62cb1bbc8a7a53c9f87a0be1b6be778",
+      "card_url": "https://huggingface.co/stabilityai/stable-fast-3d/raw/f0c9a8ffd62cb1bbc8a7a53c9f87a0be1b6be778/README.md",
+      "summary": "",
+      "audit_notes": "Model card raw fetch returned HTTP 401 (gated=auto); file inventory verified via public Hub tree metadata only. No gate accepted.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "supra3d/supra-tex",
+      "revision": "05aa7c6d794872059f7eeee22af8013f3f12f2eb",
+      "workload": "3D PBR texturing",
+      "pipeline_tag": "image-to-3d",
+      "library_name": null,
+      "license": "Unspecified in metadata",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 14,
+      "weight_file_count": 4,
+      "total_bytes": 16894071276,
+      "weight_bytes": 16893959600,
+      "largest_file": "completion/denoiser_step0030000.safetensors",
+      "largest_bytes": 8379854048,
+      "created": "2026-10-15",
+      "last_modified": "2026-12-26",
+      "files_url": "https://huggingface.co/supra3d/supra-tex/tree/05aa7c6d794872059f7eeee22af8013f3f12f2eb",
+      "card_url": "https://huggingface.co/supra3d/supra-tex/raw/05aa7c6d794872059f7eeee22af8013f3f12f2eb/README.md",
+      "summary": "Project Page · Paper · Code · Demo · Colab",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "tencent/Hunyuan3D-2.1",
+      "revision": "0b94677654c57bb9a6b6845cd7b704ccf551d327",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "hunyuan3d-2",
+      "license": "tencent-hunyuan-community",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 30,
+      "weight_file_count": 6,
+      "total_bytes": 14909683275,
+      "weight_bytes": 14907928135,
+      "largest_file": "hunyuan3d-dit-v2-1/model.fp16.ckpt",
+      "largest_bytes": 7366389768,
+      "created": "2025-06-13",
+      "last_modified": "2025-10-17",
+      "files_url": "https://huggingface.co/tencent/Hunyuan3D-2.1/tree/0b94677654c57bb9a6b6845cd7b704ccf551d327",
+      "card_url": "https://huggingface.co/tencent/Hunyuan3D-2.1/raw/0b94677654c57bb9a6b6845cd7b704ccf551d327/README.md",
+      "summary": "If you found this repository helpful, please cite our report:",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "tencent/Hunyuan3D-2mini",
+      "revision": "f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "hunyuan3d-2",
+      "license": "tencent-hunyuan-community",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 22,
+      "weight_file_count": 11,
+      "total_bytes": 25258959889,
+      "weight_bytes": 25258898182,
+      "largest_file": "hunyuan3d-dit-v2-mini-fast/model.fp16.ckpt",
+      "largest_bytes": 3822959288,
+      "created": "2025-03-12",
+      "last_modified": "2025-10-17",
+      "files_url": "https://huggingface.co/tencent/Hunyuan3D-2mini/tree/f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6",
+      "card_url": "https://huggingface.co/tencent/Hunyuan3D-2mini/raw/f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6/README.md",
+      "summary": "“ Living out everyone’s imagination on creating and manipulating 3D assets.”",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "voyager-so/TRELLIS.2-Turbo",
+      "revision": "8e7a565b9d7f931e77b329bf21daf916c1763485",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": "trellis2",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 32,
+      "weight_file_count": 11,
+      "total_bytes": 31830753080,
+      "weight_bytes": 31828810866,
+      "largest_file": "comfyui/trellis_2_turbo_bf16.safetensors",
+      "largest_bytes": 10338297744,
+      "created": "2026-11-17",
+      "last_modified": "2026-12-24",
+      "files_url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo/tree/8e7a565b9d7f931e77b329bf21daf916c1763485",
+      "card_url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo/raw/8e7a565b9d7f931e77b329bf21daf916c1763485/README.md",
+      "summary": "The times are for that **hosted route**: 512 cascade, a ~10k-triangle GLB with 2048² textures, plus Voyager's",
+      "audit_notes": "MIT distilled 4-step shape flows (512 Voyager + 1024 SMD-TRELLIS.2 LoRA); still requires gated Meta DINOv3; pairs with MIT VoyagerFastExport.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Comfy-Org/Comfy-Tatami",
+      "revision": "d80a590524a01086eb7b2dd6af3bdcbc0a3dd085",
+      "workload": "PBR & intrinsic maps",
+      "pipeline_tag": "image-to-image",
+      "library_name": "diffusion-single-file",
+      "license": "apache-2.0",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 52,
+      "weight_file_count": 12,
+      "total_bytes": 29873573437,
+      "weight_bytes": 29786859674,
+      "largest_file": "diffusion_models/qwen_image_edit_2509_int8_convrot.safetensors",
+      "largest_bytes": 20499083752,
+      "created": "2026-12-07",
+      "last_modified": "2026-12-22",
+      "files_url": "https://huggingface.co/Comfy-Org/Comfy-Tatami/tree/d80a590524a01086eb7b2dd6af3bdcbc0a3dd085",
+      "card_url": "https://huggingface.co/Comfy-Org/Comfy-Tatami/raw/d80a590524a01086eb7b2dd6af3bdcbc0a3dd085/README.md",
+      "summary": "Comfy Tatami turns a texture image into PBR material maps: basecolor, normal, height, roughness, and ambient occlusion. It is a set of five LoRAs, one per map. Each LoRA was fine-tuned based on Marigold v2 LoRAs for Qwen-Image-Edit-2509.",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Comfy-Org/Pixal3D",
+      "revision": "18e1dedea2294d98e81a74897e6e760fb268ac07",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": null,
+      "library_name": "diffusion-single-file",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 10,
+      "weight_file_count": 7,
+      "total_bytes": 36427346253,
+      "weight_bytes": 36427266620,
+      "largest_file": "diffusion_models/pixal3d_bf16.safetensors",
+      "largest_bytes": 10999317704,
+      "created": "2026-06-30",
+      "last_modified": "2026-11-29",
+      "files_url": "https://huggingface.co/Comfy-Org/Pixal3D/tree/18e1dedea2294d98e81a74897e6e760fb268ac07",
+      "card_url": "https://huggingface.co/Comfy-Org/Pixal3D/raw/18e1dedea2294d98e81a74897e6e760fb268ac07/README.md",
+      "summary": "Original model repository: https://huggingface.co/TencentARC/Pixal3D",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "Comfy-Org/TRELLIS.2",
+      "revision": "430a9d09b2416687018c8fe8edced2ad4858a439",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": null,
+      "library_name": "diffusion-single-file",
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 7,
+      "weight_file_count": 5,
+      "total_bytes": 18848214127,
+      "weight_bytes": 18848210972,
+      "largest_file": "diffusion_models/trellis_2_bf16.safetensors",
+      "largest_bytes": 10338297616,
+      "created": "2026-05-15",
+      "last_modified": "2026-09-23",
+      "files_url": "https://huggingface.co/Comfy-Org/TRELLIS.2/tree/430a9d09b2416687018c8fe8edced2ad4858a439",
+      "card_url": "https://huggingface.co/Comfy-Org/TRELLIS.2/raw/430a9d09b2416687018c8fe8edced2ad4858a439/README.md",
+      "summary": "Original model repository: https://huggingface.co/microsoft/TRELLIS.2-4B",
+      "audit_notes": "",
+      "rechecked_exact": true
+    },
+    {
+      "id": "TencentARC/Pixal3D-D",
+      "revision": "2317299ac1c39847c883584a2d479f4380f96258",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": null,
+      "library_name": null,
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 22,
+      "weight_file_count": 7,
+      "total_bytes": 9328029230,
+      "weight_bytes": 9328022682,
+      "largest_file": "dense/dit/model.safetensors",
+      "largest_bytes": 2239009440,
+      "created": "2026-05-01",
+      "last_modified": "2026-05-01",
+      "files_url": "https://huggingface.co/TencentARC/Pixal3D-D/tree/2317299ac1c39847c883584a2d479f4380f96258",
+      "card_url": "https://huggingface.co/TencentARC/Pixal3D-D/raw/2317299ac1c39847c883584a2d479f4380f96258/README.md",
+      "summary": "",
+      "audit_notes": "Direct3D-S2 backbone checkpoint matching SIGGRAPH 2026 paper branch (outputs PLY).",
+      "rechecked_exact": true
+    },
+    {
+      "id": "TencentARC/Pixal3D",
+      "revision": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+      "workload": "Image-to-3D mesh",
+      "pipeline_tag": "image-to-3d",
+      "library_name": null,
+      "license": "mit",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 28,
+      "weight_file_count": 11,
+      "total_bytes": 46045208259,
+      "weight_bytes": 46045163950,
+      "largest_file": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.safetensors",
+      "largest_bytes": 5546960656,
+      "created": "2026-04-30",
+      "last_modified": "2026-08-31",
+      "files_url": "https://huggingface.co/TencentARC/Pixal3D/tree/b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+      "card_url": "https://huggingface.co/TencentARC/Pixal3D/raw/b0cb2e1b794cab9aa0ac38a95d794a4d9337437f/README.md",
+      "summary": "Dong-Yang Li¹ · Wang Zhao²* · Yuxin Chen² · Wenbo Hu² · Meng-Hao Guo¹ · Fang-Lue Zhang³ · Ying Shan² · Shi-Min Hu¹✉",
+      "audit_notes": "master branch (TRELLIS.2 O-Voxel backbone, single & multi-view GLB). Use TencentARC/Pixal3D-D + paper branch for Direct3D-S2 paper reproduction.",
+      "rechecked_exact": true
+    },
+    {
+      "id": "apple/DepthPro2-coreml",
+      "revision": "4e607a682f993bbf95035054fc78ba9ffc81faf2",
+      "workload": "Depth estimation",
+      "pipeline_tag": "depth-estimation",
+      "library_name": "coreml",
+      "license": "apple-amlr",
+      "gated": false,
+      "gate_type": "none",
+      "card_http": "200",
+      "access": "Public (HTTP 200)",
+      "file_count": 19,
+      "weight_file_count": 10,
+      "total_bytes": 3029093855,
+      "weight_bytes": 3028873151,
+      "largest_file": "depthpro2-h_w4.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "largest_bytes": 1747059840,
+      "created": "2026-11-09",
+      "last_modified": "2026-11-20",
+      "files_url": "https://huggingface.co/apple/DepthPro2-coreml/tree/4e607a682f993bbf95035054fc78ba9ffc81faf2",
+      "card_url": "https://huggingface.co/apple/DepthPro2-coreml/raw/4e607a682f993bbf95035054fc78ba9ffc81faf2/README.md",
+      "summary": "Sharp, temporally consistent metric depth from a single camera, for photos and videos. These are",
+      "audit_notes": "",
+      "rechecked_exact": true
+    }
+  ],
+  "github_upstreams": [
+    {
+      "name": "microsoft/TRELLIS",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "193e0502b5cb3eb5997ec457d5340e95d09b158e",
+      "date": "2026-10-27",
+      "url": "https://github.com/microsoft/TRELLIS",
+      "tree_url": "https://github.com/microsoft/TRELLIS/tree/193e0502b5cb3eb5997ec457d5340e95d09b158e",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (21977 chars)",
+        "LICENSE (1141 chars)",
+        "trellis/pipelines/trellis_image_to_3d.py (15345 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "microsoft/TRELLIS.2",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "date": "2026-06-05",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "tree_url": "https://github.com/microsoft/TRELLIS.2/tree/75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (16168 chars)",
+        "LICENSE (1140 chars)",
+        "o-voxel/pyproject.toml (639 chars)",
+        "trellis2/pipelines/trellis2_image_to_3d.py (24143 chars)",
+        "trellis2/pipelines/trellis2_texturing.py (16203 chars)",
+        "example.py (1584 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Tencent-Hunyuan/Hunyuan3D-2.1",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "cb8965df64dd1b462fd77cbe86d7728e6b2e23ef",
+      "date": "2026-12-22",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "tree_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/tree/cb8965df64dd1b462fd77cbe86d7728e6b2e23ef",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (12844 chars)",
+        "LICENSE (17751 chars)",
+        "requirements.txt (1204 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Tencent-Hunyuan/Hunyuan3D-2",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "f8db63096c8282cb27354314d896feba5ba6ff8a",
+      "date": "2025-10-28",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+      "tree_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2/tree/f8db63096c8282cb27354314d896feba5ba6ff8a",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (18714 chars)",
+        "LICENSE (17666 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "facebookresearch/sam-3d-objects",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "f91db411c50efee93d8db7aeb323885650f6f722",
+      "date": "2026-06-02",
+      "url": "https://github.com/facebookresearch/sam-3d-objects",
+      "tree_url": "https://github.com/facebookresearch/sam-3d-objects/tree/f91db411c50efee93d8db7aeb323885650f6f722",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (6637 chars)",
+        "LICENSE (8146 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "VAST-AI-Research/TripoSG",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "a2fce33522cebc080247ad35ab811aeeedc19581",
+      "date": "2026-12-24",
+      "url": "https://github.com/VAST-AI-Research/TripoSG",
+      "tree_url": "https://github.com/VAST-AI-Research/TripoSG/tree/a2fce33522cebc080247ad35ab811aeeedc19581",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (7740 chars)",
+        "LICENSE (1125 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "VAST-AI-Research/TripoSR",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "date": "2026-06-04",
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "tree_url": "https://github.com/VAST-AI-Research/TripoSR/tree/107cefdc244c39106fa830359024f6a2f1c78871",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (5419 chars)",
+        "LICENSE (1080 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Stability-AI/stable-fast-3d",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "ff21fc491b4dc5314bf6734c7c0dabd86b5f5bb2",
+      "date": "2025-01-22",
+      "url": "https://github.com/Stability-AI/stable-fast-3d",
+      "tree_url": "https://github.com/Stability-AI/stable-fast-3d/tree/ff21fc491b4dc5314bf6734c7c0dabd86b5f5bb2",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (6083 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "TencentARC/InstantMesh",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "08822c52fdc399b93ea00e4fa9e596344ed52ccc",
+      "date": "2025-01-03",
+      "url": "https://github.com/TencentARC/InstantMesh",
+      "tree_url": "https://github.com/TencentARC/InstantMesh/tree/08822c52fdc399b93ea00e4fa9e596344ed52ccc",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (6678 chars)",
+        "LICENSE (11357 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Comfy-Org/wheels",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "5fa6c8695a866df82492ac468c80223bc1de65c6",
+      "date": "2026-04-22",
+      "url": "https://github.com/Comfy-Org/wheels",
+      "tree_url": "https://github.com/Comfy-Org/wheels/tree/5fa6c8695a866df82492ac468c80223bc1de65c6",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (2071 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "apple-aiml-research/ml-depth-pro-2",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "aa389cbb0b74341664ed663a0966c859905cd6c0",
+      "date": "2026-11-20",
+      "url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+      "tree_url": "https://github.com/apple-aiml-research/ml-depth-pro-2/tree/aa389cbb0b74341664ed663a0966c859905cd6c0",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (10516 chars)",
+        "LICENSE (2660 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "huawei-bayerlab/marigold-v2",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "9926d93b0780de5f64bee20895b25a56a98ffbf8",
+      "date": "2026-10-05",
+      "url": "https://github.com/huawei-bayerlab/marigold-v2",
+      "tree_url": "https://github.com/huawei-bayerlab/marigold-v2/tree/9926d93b0780de5f64bee20895b25a56a98ffbf8",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (21934 chars)",
+        "LICENSE (11357 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "prs-eth/Marigold",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "2bfbdeae5d10a50b71f1ba20c865d46e480f6010",
+      "date": "2026-09-06",
+      "url": "https://github.com/prs-eth/Marigold",
+      "tree_url": "https://github.com/prs-eth/Marigold/tree/2bfbdeae5d10a50b71f1ba20c865d46e480f6010",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (23629 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "DiffusionLight/DiffusionLight",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "7130ec43739d6c9fe1e70cf5f0389b8f72f5ddbc",
+      "date": "2024-12-18",
+      "url": "https://github.com/DiffusionLight/DiffusionLight",
+      "tree_url": "https://github.com/DiffusionLight/DiffusionLight/tree/7130ec43739d6c9fe1e70cf5f0389b8f72f5ddbc",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (5044 chars)",
+        "LICENSE (1077 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "yiboz2001/UltraTex",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "a726678f3f3631fe2c5e3d1fb4597114784c7a8b",
+      "date": "2026-10-07",
+      "url": "https://github.com/yiboz2001/UltraTex",
+      "tree_url": "https://github.com/yiboz2001/UltraTex/tree/a726678f3f3631fe2c5e3d1fb4597114784c7a8b",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (10731 chars)",
+        "LICENSE (1067 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "pq-yang/MatAnyone2",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "0079197acd6d16a741f71558809c06c586c579e0",
+      "date": "2026-07-28",
+      "url": "https://github.com/pq-yang/MatAnyone2",
+      "tree_url": "https://github.com/pq-yang/MatAnyone2/tree/0079197acd6d16a741f71558809c06c586c579e0",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (8507 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "DepthAnything/Video-Depth-Anything",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+      "date": "2025-10-07",
+      "url": "https://github.com/DepthAnything/Video-Depth-Anything",
+      "tree_url": "https://github.com/DepthAnything/Video-Depth-Anything/tree/4f5ae23172ba60fd7bc11ef671cca678842c7072",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (9421 chars)",
+        "LICENSE (11356 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "longxiang-ai/TransNormal-2",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "4ca4d0a238cca84da36c7886b69a11ceadc11039",
+      "date": "2026-09-09",
+      "url": "https://github.com/longxiang-ai/TransNormal-2",
+      "tree_url": "https://github.com/longxiang-ai/TransNormal-2/tree/4ca4d0a238cca84da36c7886b69a11ceadc11039",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (10611 chars)",
+        "LICENSE (623 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "NVIDIA-RTX/RTXNTC",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "8311b54b4ae6ff54e488799f18ffd12b40e7742d",
+      "date": "2026-11-04",
+      "url": "https://github.com/NVIDIA-RTX/RTXNTC",
+      "tree_url": "https://github.com/NVIDIA-RTX/RTXNTC/tree/8311b54b4ae6ff54e488799f18ffd12b40e7742d",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (18519 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "ebruneton/precomputed_atmospheric_scattering",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "34f14e745cff948f4ca3157d1b62a445ffa7286f",
+      "date": "2025-10-05",
+      "url": "https://github.com/ebruneton/precomputed_atmospheric_scattering",
+      "tree_url": "https://github.com/ebruneton/precomputed_atmospheric_scattering/tree/34f14e745cff948f4ca3157d1b62a445ffa7286f",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (564 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "sebh/UnrealEngineSkyAtmosphere",
+      "source_group": "meshRuntime-upstreams",
+      "branch_note": "",
+      "sha": "183ead5bdacc701b3b626347a680a2f3cd3d4fbd",
+      "date": "2022-09-11",
+      "url": "https://github.com/sebh/UnrealEngineSkyAtmosphere",
+      "tree_url": "https://github.com/sebh/UnrealEngineSkyAtmosphere/tree/183ead5bdacc701b3b626347a680a2f3cd3d4fbd",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (2787 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Binyr/NormalCrafter",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "75af9887a2cb14cd1ce3883c5773bc296565777c",
+      "date": "2025-07-10",
+      "url": "https://github.com/Binyr/NormalCrafter",
+      "tree_url": "https://github.com/Binyr/NormalCrafter/tree/75af9887a2cb14cd1ce3883c5773bc296565777c",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (2615 chars)",
+        "LICENSE (1066 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "TencentARC/Pixal3D",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "master branch (TRELLIS.2)",
+      "sha": "f7cf38429b0bd264f1995f0f8743a88b1c728b94",
+      "date": "2026-09-01",
+      "url": "https://github.com/TencentARC/Pixal3D",
+      "tree_url": "https://github.com/TencentARC/Pixal3D/tree/f7cf38429b0bd264f1995f0f8743a88b1c728b94",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (15440 chars)",
+        "LICENSE (1065 chars)",
+        "NOTICE (13137 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "TencentARC/Pixal3D",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "paper branch (Direct3D-S2)",
+      "sha": "ecca45f82e81a5f3b426dded6f2c3df401c6331e",
+      "date": "2026-05-24",
+      "url": "https://github.com/TencentARC/Pixal3D",
+      "tree_url": "https://github.com/TencentARC/Pixal3D/tree/ecca45f82e81a5f3b426dded6f2c3df401c6331e",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (5751 chars)",
+        "LICENSE (1065 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "DiffusionLight/DiffusionLight-Turbo",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "6e8b0f1ad664f5e11281d80482ae19a490927cc4",
+      "date": "2025-07-03",
+      "url": "https://github.com/DiffusionLight/DiffusionLight-Turbo",
+      "tree_url": "https://github.com/DiffusionLight/DiffusionLight-Turbo/tree/6e8b0f1ad664f5e11281d80482ae19a490927cc4",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (6343 chars)",
+        "LICENSE (1077 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "apple-aiml-research/ml-depth-pro-2",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "aa389cbb0b74341664ed663a0966c859905cd6c0",
+      "date": "2026-11-20",
+      "url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+      "tree_url": "https://github.com/apple-aiml-research/ml-depth-pro-2/tree/aa389cbb0b74341664ed663a0966c859905cd6c0",
+      "status": "inspected_ok",
+      "files": [
+        "demo/README.md (6036 chars)",
+        "LICENSE_MODEL (5791 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "facebookresearch/metadepth",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "810b77c3e56712813a0de42a130cfbe6f5b19b90",
+      "date": "2026-05-20",
+      "url": "https://github.com/facebookresearch/metadepth",
+      "tree_url": "https://github.com/facebookresearch/metadepth/tree/810b77c3e56712813a0de42a130cfbe6f5b19b90",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (4500 chars)",
+        "LICENSE (11501 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Comfy-Org/ComfyUI",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+      "date": "2026-12-27",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "tree_url": "https://github.com/Comfy-Org/ComfyUI/tree/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed",
+      "status": "inspected_ok",
+      "files": [
+        "comfy_extras/nodes_marigold.py (1653 chars)",
+        "comfy_extras/nodes_trellis2.py (55368 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Invoke-ai/InvokeAI",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "31b07797fd6973dcba9629df2ada554d042ed11f",
+      "date": "2026-12-27",
+      "url": "https://github.com/Invoke-ai/InvokeAI",
+      "tree_url": "https://github.com/Invoke-ai/InvokeAI/tree/31b07797fd6973dcba9629df2ada554d042ed11f",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (15432 chars)",
+        "LICENSE (10146 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "Supra-3D/SUPRA-Tex",
+      "source_group": "moreModelRuntime-upstreams",
+      "branch_note": "",
+      "sha": "9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+      "date": "2026-12-26",
+      "url": "https://github.com/Supra-3D/SUPRA-Tex",
+      "tree_url": "https://github.com/Supra-3D/SUPRA-Tex/tree/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7",
+      "status": "inspected_ok",
+      "files": [
+        "README.md (20072 chars)",
+        "docs/weights.md (8842 chars)"
+      ],
+      "summary": ""
+    },
+    {
+      "name": "voyager-so/voyager-trellis",
+      "source_group": "interrupted-4-repos",
+      "branch_note": "main",
+      "sha": "65cd9b1dda384b03476b88f3f07a1370cec4afd8",
+      "date": "2026-12-27",
+      "url": "https://github.com/voyager-so/voyager-trellis",
+      "tree_url": "https://github.com/voyager-so/voyager-trellis/tree/65cd9b1dda384b03476b88f3f07a1370cec4afd8",
+      "status": "inspected_ok",
+      "license": "MIT",
+      "files": [
+        "README.md (3225 chars)",
+        "LICENSE (1064 chars)",
+        "pyproject.toml (1051 chars)"
+      ],
+      "summary": "CLI and Python API wrapper for TRELLIS.2-Turbo that generates N image-to-3D variations in one batch (default 10 previews at 512) and refines a selected seed through the 1024 cascade into a textured GLB (~700k triangles, 2048^2 textures by default; --target-tris configurable)."
+    },
+    {
+      "name": "TencentARC/Pixal3D",
+      "source_group": "interrupted-4-repos",
+      "branch_note": "master, paper",
+      "sha": "f7cf38429b0bd264f1995f0f8743a88b1c728b94",
+      "date": "2026-09-01",
+      "url": "https://github.com/TencentARC/Pixal3D",
+      "tree_url": "https://github.com/TencentARC/Pixal3D/tree/f7cf38429b0bd264f1995f0f8743a88b1c728b94",
+      "status": "inspected_ok_both_branches",
+      "license": "MIT (code & weights; third-party notices in NOTICE)",
+      "files": [],
+      "summary": "Switching between master and paper branches changes the entire 3D representation, checkpoints (TencentARC/Pixal3D vs TencentARC/Pixal3D-D), output format (.glb PBR vs .ply geometry), and CUDA dependency stack (TRELLIS.2+natten vs Direct3D-S2+torchsparse)."
+    },
+    {
+      "name": "DiffusionLight/DiffusionLight-Turbo-diffusers",
+      "source_group": "interrupted-4-repos",
+      "branch_note": "main",
+      "sha": "ef7a372e54d5cfeeb47ae5900a5531dbc0628b56",
+      "date": "2025-07-02",
+      "url": "https://github.com/DiffusionLight/DiffusionLight-Turbo-diffusers",
+      "tree_url": "https://github.com/DiffusionLight/DiffusionLight-Turbo-diffusers/tree/ef7a372e54d5cfeeb47ae5900a5531dbc0628b56",
+      "status": "inspected_ok",
+      "license": "MIT (Copyright 2025 Pakkapon Phongthawee)",
+      "files": [
+        "README.md (418 chars)",
+        "inpaint.py (5045 chars)",
+        "LICENSE (1077 chars)"
+      ],
+      "summary": "Minimal standalone 127-line Diffusers 0.33.0 implementation (inpaint.py) of DiffusionLight-Turbo HDR chrome-ball lighting estimation using Diffusers callback_on_step_end without depending on the full research repo."
+    },
+    {
+      "name": "ZqlwMatt/UltraTex",
+      "source_group": "interrupted-4-repos",
+      "branch_note": "HTTP 404",
+      "sha": "N/A (HTTP 404)",
+      "date": "2026-12-27",
+      "url": "https://github.com/ZqlwMatt/UltraTex",
+      "tree_url": "https://github.com/ZqlwMatt/UltraTex",
+      "status": "HTTP_404_NOT_FOUND_NAME_COLLISION_RESOLVED",
+      "license": null,
+      "files": [],
+      "summary": "Two DISTINCT SIGGRAPH Asia 2026 3D-texturing papers share the exact name 'UltraTex'!"
+    }
+  ],
+  "binary_releases": {
+    "current": [
+      {
+        "project": "Comfy-Org/ComfyUI",
+        "tag": "v0.50.0",
+        "name": "v0.50.0",
+        "published": "2026-12-23",
+        "release_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+        "asset_count": 5,
+        "total_asset_bytes": 8626708223,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "ComfyUI_windows_portable_amd.7z",
+            "size": 1587621825,
+            "digest": "sha256:e225d57f159956f0625d7118ce92f6a370e01d71751b7440c55cb3ed8baf7563"
+          },
+          {
+            "name": "ComfyUI_windows_portable_intel.7z",
+            "size": 1403003776,
+            "digest": "sha256:85404bb9242ed73f56c0eef7eb67f766433632744ecd93bfbb4789f6a146bbc7"
+          },
+          {
+            "name": "ComfyUI_windows_portable_nvidia.7z",
+            "size": 1970315900,
+            "digest": "sha256:ee186ed7678eba4ce4afde6c1d4c0ff8eff708043fa7bf926c2bdb28e7b59f1d"
+          },
+          {
+            "name": "ComfyUI_windows_portable_nvidia_arm64.7z",
+            "size": 1804132530,
+            "digest": "sha256:e0a33f866bd5d0c29e8daceed9a0ebe9586f1e55c89a2789b9e89874bba8c2b2"
+          },
+          {
+            "name": "ComfyUI_windows_portable_nvidia_cu126.7z",
+            "size": 1861634192,
+            "digest": "sha256:13708eed38230bd4da56f689d46dea0e9308dcf487381baff997553f46b5d309"
+          }
+        ]
+      },
+      {
+        "project": "Comfy-Org/wheels",
+        "tag": "torch_generic_nms-latest",
+        "name": "torch_generic_nms CUDA Wheels",
+        "published": "2026-04-17",
+        "release_url": "https://github.com/Comfy-Org/wheels/releases/tag/torch_generic_nms-latest",
+        "asset_count": 174,
+        "total_asset_bytes": 73548650,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "torch_generic_nms-0.1+cu124torch2.4-cp310-cp310-manylinux_2_34_x86_64.manylinux_2_35_x86_64.whl",
+            "size": 565479,
+            "digest": "sha256:90432ded374fbaf9ead0bb6b7ed576f132c3af4cfc059c8a7c1857eb5614bd69"
+          },
+          {
+            "name": "torch_generic_nms-0.1+cu124torch2.4-cp310-cp310-win_amd64.whl",
+            "size": 178380,
+            "digest": "sha256:b80f398e913177b137068fa8a3f11ee3dd23f797d6a6fd36197ebd22f980a147"
+          },
+          {
+            "name": "torch_generic_nms-0.1+cu124torch2.4-cp311-cp311-manylinux_2_34_x86_64.manylinux_2_35_x86_64.whl",
+            "size": 565762,
+            "digest": "sha256:c698fa67d7df1defab5c43c88b4fd613f5c9b9aaa86e94e9676f3dcf00c80ffa"
+          },
+          {
+            "name": "torch_generic_nms-0.1+cu124torch2.4-cp311-cp311-win_amd64.whl",
+            "size": 180016,
+            "digest": "sha256:756cf3f0ed7c52551ba2b9b816ec803c2b0b6b2dd2b57bf35b161ae39c8ab148"
+          },
+          {
+            "name": "torch_generic_nms-0.1+cu124torch2.4-cp312-cp312-manylinux_2_34_x86_64.manylinux_2_35_x86_64.whl",
+            "size": 565739,
+            "digest": "sha256:d2efacb3c5d951df48fe837f6a1ba0bbf9c5d344460c3d7be9bdb3dc7ab1620d"
+          },
+          {
+            "name": "torch_generic_nms-0.1+cu124torch2.4-cp312-cp312-win_amd64.whl",
+            "size": 180250,
+            "digest": "sha256:864130aed46ebd52000cc242a6c90f82ab7681f9843201584003614ca29ff2ce"
+          }
+        ]
+      },
+      {
+        "project": "Comfy-Org/desktop",
+        "tag": "v0.9.4",
+        "name": "v0.9.4",
+        "published": "2026-05-28",
+        "release_url": "https://github.com/Comfy-Org/desktop/releases/tag/v0.9.4",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "alicevision/Meshroom",
+        "tag": "v2026.1.0",
+        "name": "Meshroom 2026.1.0 (2026/12/24)",
+        "published": "2026-12-24",
+        "release_url": "https://github.com/alicevision/Meshroom/releases/tag/v2026.1.0",
+        "asset_count": 4,
+        "total_asset_bytes": 1863800854,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "Meshroom-2026.1.0-linux-full.tar.gz",
+            "size": 780195542,
+            "digest": "sha256:e62ca3c0248343c7cb6b2a39a933ebd984ee39d1056c93a5f2e6d35109961f40"
+          },
+          {
+            "name": "Meshroom-2026.1.0-linux.tar.gz",
+            "size": 128193773,
+            "digest": "sha256:24fc273f917131ac49c65038a1ba0569007622308e1de8c7ff4ad9c68ae2a071"
+          },
+          {
+            "name": "Meshroom-2026.1.0-windows-full.zip",
+            "size": 803158048,
+            "digest": "sha256:ce975e507852f73d5e8e342939bdf7721f53062061c5756ad13f7686789a1fed"
+          },
+          {
+            "name": "Meshroom-2026.1.0-windows.zip",
+            "size": 152253491,
+            "digest": "sha256:1848f02afdf38673d5f32511afb6182fb2ca17b6d16391a88f63fdb03e22b54e"
+          }
+        ]
+      },
+      {
+        "project": "isl-org/Open3D",
+        "tag": "v0.20.0",
+        "name": "v0.20 release",
+        "published": "2026-09-16",
+        "release_url": "https://github.com/isl-org/Open3D/releases/tag/v0.20.0",
+        "asset_count": 50,
+        "total_asset_bytes": 6285300912,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "open3d-0.20.0-app-windows-amd64.zip",
+            "size": 56611982,
+            "digest": "sha256:e10537568aa6890fc51d963d1fafcd628e6bf888ac574e84f0cb23fab05e0895"
+          },
+          {
+            "name": "open3d-0.20.0-cp310-cp310-macosx_11_0_arm64.whl",
+            "size": 54532481,
+            "digest": "sha256:025340a95094c49b7896e8881cd5b2f9a5f8fee44eddcc2331c4064333a50896"
+          },
+          {
+            "name": "open3d-0.20.0-cp310-cp310-manylinux_2_35_aarch64.whl",
+            "size": 48460627,
+            "digest": "sha256:04a11b9e6044af94e44246fa29dd7a789bba298fb8ed172fbf6ca2ae55ee6cf7"
+          },
+          {
+            "name": "open3d-0.20.0-cp310-cp310-manylinux_2_35_x86_64.whl",
+            "size": 400802528,
+            "digest": "sha256:7a5999a0bf23f277678de3e3e690a14171e697e81a2a65c2d84e40977b9523a9"
+          },
+          {
+            "name": "open3d-0.20.0-cp310-cp310-win_amd64.whl",
+            "size": 77477821,
+            "digest": "sha256:9574270e1ae85162435e5f14d6c6bcc012c3dd815fe963fadc7ad6d4de23814b"
+          },
+          {
+            "name": "open3d-0.20.0-cp311-cp311-macosx_11_0_arm64.whl",
+            "size": 54534442,
+            "digest": "sha256:5d2e32afb99b1fb826a3a3428aa6d331212cd956620ab9f659e37a0189d3f3c6"
+          }
+        ]
+      },
+      {
+        "project": "cnr-isti-vclab/meshlab",
+        "tag": "MeshLab-2025.07",
+        "name": "MeshLab-2025.07",
+        "published": "2025-07-22",
+        "release_url": "https://github.com/cnr-isti-vclab/meshlab/releases/tag/MeshLab-2025.07",
+        "asset_count": 16,
+        "total_asset_bytes": 1031601750,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "MeshLab2025.07-linux_aarch64.AppImage",
+            "size": 57127296,
+            "digest": "sha256:517313c3bcb0fec5261e77113055d727797b1e8635186830e388df6a36b67177"
+          },
+          {
+            "name": "MeshLab2025.07-linux_aarch64.tar.gz",
+            "size": 57786197,
+            "digest": "sha256:963c1f6fc40fd737a80ce690b5f9826b1734a3b91b291779c2ecde202c6ad352"
+          },
+          {
+            "name": "MeshLab2025.07-linux_x86_64.AppImage",
+            "size": 86152384,
+            "digest": "sha256:c9f8f439a765e04333072c63ba5d7fb099da89d00f7da82a2c54e2472375574e"
+          },
+          {
+            "name": "MeshLab2025.07-linux_x86_64.tar.gz",
+            "size": 86067803,
+            "digest": "sha256:30b9e7268f9fe27754a1490a024ac3cc9548552def0fc1ba430d27f8e4261c30"
+          },
+          {
+            "name": "MeshLab2025.07-macos_arm64.dmg",
+            "size": 40203582,
+            "digest": "sha256:9a29ff3dbc0bef74fdee0e47eb8201be2509b45c965ca1f1abdf49c1ea48dac0"
+          },
+          {
+            "name": "MeshLab2025.07-macos_x86_64.dmg",
+            "size": 31691670,
+            "digest": "sha256:49704f0b12cc524efa31c114f3a5557fe65aa076dc1217fa4716461a503609f7"
+          }
+        ]
+      },
+      {
+        "project": "zeux/meshoptimizer",
+        "tag": "v1.3",
+        "name": "v1.3",
+        "published": "2026-09-25",
+        "release_url": "https://github.com/zeux/meshoptimizer/releases/tag/v1.3",
+        "asset_count": 4,
+        "total_asset_bytes": 5553577,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "gltfpack-macos.zip",
+            "size": 1663661,
+            "digest": "sha256:1002fe6a437aa005eca541502c27b8d2b184f91f4ad0c6d282e3614a1e35e75a"
+          },
+          {
+            "name": "gltfpack-ubuntu.zip",
+            "size": 1977681,
+            "digest": "sha256:0666d9dc40d60fe5b9a45f3fc24f8e6ca87112974bd5de9ca57152aa13d06017"
+          },
+          {
+            "name": "gltfpack-windows.zip",
+            "size": 1482895,
+            "digest": "sha256:f6e9c09d66af23da3da71b86f0652d2413e81c734e0aecd1cd3d0e6e6e8645c0"
+          },
+          {
+            "name": "meshoptimizer-1.3.tar.gz",
+            "size": 429340,
+            "digest": "sha256:d50a0b5e1323ba4379cdb32f89436c20652b7393445f8e18c88ae64445b67b77"
+          }
+        ]
+      },
+      {
+        "project": "KhronosGroup/KTX-Software",
+        "tag": "v4.4.2",
+        "name": "v4.4.2",
+        "published": "2025-10-04",
+        "release_url": "https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2",
+        "asset_count": 32,
+        "total_asset_bytes": 82801849,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "KTX-Software-4.4.2-Android.zip",
+            "size": 10196834,
+            "digest": "sha256:9f84a395f37a185e2e21e77cfd3893e67271b616edf5feb39125f09ab4c06b29"
+          },
+          {
+            "name": "KTX-Software-4.4.2-Android.zip.sha1",
+            "size": 73,
+            "digest": "sha256:4cf926dc308e15b05b18b10472999f06239d16264896687a46017258e38205c4"
+          },
+          {
+            "name": "KTX-Software-4.4.2-Darwin-arm64.pkg",
+            "size": 6785364,
+            "digest": "sha256:500bd8f9d63358c3f3a0d83b724c8574436a72c37dc0e4bad90ec1ca38032c3c"
+          },
+          {
+            "name": "KTX-Software-4.4.2-Darwin-x86_64.pkg",
+            "size": 7031141,
+            "digest": "sha256:efecc685ab891a6e119a9fdc8cbe038e135f9a367eb2f5d8a059553f947f1fea"
+          },
+          {
+            "name": "KTX-Software-4.4.2-iOS-arm64.zip",
+            "size": 1305529,
+            "digest": "sha256:73c1cfa11f6f018538e9e436e12e32d432783c4f0da0ddb263e2df68e3c80066"
+          },
+          {
+            "name": "KTX-Software-4.4.2-iOS-arm64.zip.sha1",
+            "size": 75,
+            "digest": "sha256:915add36f163c963d4366cf4b35afd437ed81011a2d17848cdd395a85d824cb3"
+          }
+        ]
+      },
+      {
+        "project": "KhronosGroup/glTF-Sample-Viewer",
+        "tag": "v1.0.10",
+        "name": "1.0.10 Release",
+        "published": "2023-03-08",
+        "release_url": "https://github.com/KhronosGroup/glTF-Sample-Viewer/releases/tag/v1.0.10",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "google/draco",
+        "tag": "1.5.9",
+        "name": "Draco 1.5.9 release",
+        "published": "2026-10-16",
+        "release_url": "https://github.com/google/draco/releases/tag/1.5.9",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "playcanvas/supersplat",
+        "tag": "v3.10.2",
+        "name": "v3.10.2",
+        "published": "2026-12-04",
+        "release_url": "https://github.com/playcanvas/supersplat/releases/tag/v3.10.2",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "playcanvas/supersplat-viewer",
+        "tag": "v1.44.0",
+        "name": "v1.44.0",
+        "published": "2026-11-26",
+        "release_url": "https://github.com/playcanvas/supersplat-viewer/releases/tag/v1.44.0",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "playcanvas/splat-transform",
+        "tag": "v3.13.1",
+        "name": "v3.13.1",
+        "published": "2026-12-02",
+        "release_url": "https://github.com/playcanvas/splat-transform/releases/tag/v3.13.1",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "NVIDIA-RTX/RTXNTC",
+        "tag": "v0.10.1-beta",
+        "name": "Update v0.10.1 Beta",
+        "published": "2026-11-04",
+        "release_url": "https://github.com/NVIDIA-RTX/RTXNTC/releases/tag/v0.10.1-beta",
+        "asset_count": 1,
+        "total_asset_bytes": 183624512,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "RTXNTC_windows_x64_v0.10.1b.zip",
+            "size": 183624512,
+            "digest": "sha256:ce87104df62184fd035b4b56fe6ffea870faf82da86295ec5ee6b1909aed9eed"
+          }
+        ]
+      },
+      {
+        "project": "upscayl/upscayl",
+        "tag": "v2.15.0",
+        "name": "2.15 New Year Update",
+        "published": "2024-12-25",
+        "release_url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0",
+        "asset_count": 14,
+        "total_asset_bytes": 2444245956,
+        "has_sha256_digests": false,
+        "sample_assets": [
+          {
+            "name": "latest-linux.yml",
+            "size": 691,
+            "digest": null
+          },
+          {
+            "name": "latest-mac.yml",
+            "size": 495,
+            "digest": null
+          },
+          {
+            "name": "latest.yml",
+            "size": 342,
+            "digest": null
+          },
+          {
+            "name": "upscayl-2.15.0-linux.AppImage",
+            "size": 312749864,
+            "digest": null
+          },
+          {
+            "name": "upscayl-2.15.0-linux.deb",
+            "size": 249131664,
+            "digest": null
+          },
+          {
+            "name": "upscayl-2.15.0-linux.rpm",
+            "size": 249795225,
+            "digest": null
+          }
+        ]
+      },
+      {
+        "project": "nihui/waifu2x-ncnn-vulkan",
+        "tag": "20250915",
+        "name": "Release 20250915",
+        "published": "2025-09-15",
+        "release_url": "https://github.com/nihui/waifu2x-ncnn-vulkan/releases/tag/20250915",
+        "asset_count": 3,
+        "total_asset_bytes": 113862166,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "waifu2x-ncnn-vulkan-20250915-linux.zip",
+            "size": 36658685,
+            "digest": "sha256:848e0fba55657d34da90b775b8139e9806dc754798b029f95e106ba8850a731f"
+          },
+          {
+            "name": "waifu2x-ncnn-vulkan-20250915-macos.zip",
+            "size": 41706129,
+            "digest": "sha256:a5b58b239eb3aa030db5464f6759637fe412d8c07891a4346ea57f708b514d42"
+          },
+          {
+            "name": "waifu2x-ncnn-vulkan-20250915-windows.zip",
+            "size": 35497352,
+            "digest": "sha256:7425be94b94e4c8f37a1e433ac0e0100c43790e2c37418f4b65d8235adfbdc87"
+          }
+        ]
+      },
+      {
+        "project": "xinntao/Real-ESRGAN",
+        "tag": "v0.3.0",
+        "name": "Real-ESRGAN v0.3.0 Release Note",
+        "published": "2022-09-20",
+        "release_url": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "nihui/rife-ncnn-vulkan",
+        "tag": "20221029",
+        "name": "Release 20221029",
+        "published": "2022-10-29",
+        "release_url": "https://github.com/nihui/rife-ncnn-vulkan/releases/tag/20221029",
+        "asset_count": 3,
+        "total_asset_bytes": 1299380954,
+        "has_sha256_digests": false,
+        "sample_assets": [
+          {
+            "name": "rife-ncnn-vulkan-20221029-macos.zip",
+            "size": 436537917,
+            "digest": null
+          },
+          {
+            "name": "rife-ncnn-vulkan-20221029-ubuntu.zip",
+            "size": 431302796,
+            "digest": null
+          },
+          {
+            "name": "rife-ncnn-vulkan-20221029-windows.zip",
+            "size": 431540241,
+            "digest": null
+          }
+        ]
+      },
+      {
+        "project": "RodZill4/material-maker",
+        "tag": "1.8",
+        "name": "Material Maker 1.8",
+        "published": "2026-10-25",
+        "release_url": "https://github.com/RodZill4/material-maker/releases/tag/1.8",
+        "asset_count": 3,
+        "total_asset_bytes": 346266561,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "material_maker_1_8.dmg",
+            "size": 137711855,
+            "digest": "sha256:2549aa9c18b71550355b752e03a1afd5a199dc7f56eafb371c06b721182ef3d8"
+          },
+          {
+            "name": "material_maker_1_8_linux.tar.gz",
+            "size": 98932563,
+            "digest": "sha256:8e8eb7050e75086cfafeb4ddc0b09c4fe117f529693e611d6fccca1651e913b3"
+          },
+          {
+            "name": "material_maker_1_8_windows.zip",
+            "size": 109622143,
+            "digest": "sha256:4dc604a09b8f2143f429aaba42e0829a83137c4e8b0d91b79d610c542c5ee9ff"
+          }
+        ]
+      },
+      {
+        "project": "godotengine/godot",
+        "tag": "4.8-stable",
+        "name": "4.8-stable",
+        "published": "2026-12-10",
+        "release_url": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
+        "asset_count": 34,
+        "total_asset_bytes": 6079684721,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "godot-4.8-stable.tar.xz",
+            "size": 56962816,
+            "digest": "sha256:c2686fa37cee39830d25424722d9d17a2c942e062efab5792cc0faeae43303d4"
+          },
+          {
+            "name": "godot-4.8-stable.tar.xz.sha256",
+            "size": 90,
+            "digest": "sha256:4ed9b0241b7bdf90c68aaf86b2a80334296ba1c3853280e3570b12bfb91ee746"
+          },
+          {
+            "name": "godot-lib.4.8.stable.mono.template_release.aar",
+            "size": 101666302,
+            "digest": "sha256:51520d13b043df7edf871bf3ab23c0999486ab47dc54ec8530aef887f9974502"
+          },
+          {
+            "name": "godot-lib.4.8.stable.template_release.aar",
+            "size": 101307689,
+            "digest": "sha256:a7e308917ebb6e39ef584d4d36b06cd7b5c8cd8b74bb42e9973eb1c079a9c6d9"
+          },
+          {
+            "name": "godot-lib.4.8.stable.template_release.perfetto.aar",
+            "size": 103875808,
+            "digest": "sha256:2899c78a2603cc8bbf3ae8eb4c6f9c4789fffd1df17aa10a4c2c6f9307e53f62"
+          },
+          {
+            "name": "Godot_v4.8-stable_android_debug.perfetto.apk",
+            "size": 124073360,
+            "digest": "sha256:3d2b967634d77561beb552ccdb47fa9b9b1d2d6ef5d068e464ba1c3cf2e131d9"
+          }
+        ]
+      },
+      {
+        "project": "bevyengine/bevy",
+        "tag": "v0.20.1",
+        "name": "v0.20.1",
+        "published": "2026-10-28",
+        "release_url": "https://github.com/bevyengine/bevy/releases/tag/v0.20.1",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "PixarAnimationStudios/OpenSubdiv",
+        "tag": "v3_8_0",
+        "name": "Version 3.8.0",
+        "published": "2026-10-23",
+        "release_url": "https://github.com/PixarAnimationStudios/OpenSubdiv/releases/tag/v3_8_0",
+        "asset_count": 0,
+        "total_asset_bytes": 0,
+        "has_sha256_digests": false,
+        "sample_assets": []
+      },
+      {
+        "project": "assimp/assimp",
+        "tag": "v6.0.6",
+        "name": "The Assimp 6.0.6 Bugfix Release",
+        "published": "2026-11-09",
+        "release_url": "https://github.com/assimp/assimp/releases/tag/v6.0.6",
+        "asset_count": 5,
+        "total_asset_bytes": 79711214,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "linux-x64-v6.0.6.zip",
+            "size": 15716000,
+            "digest": "sha256:e3293d0579933c544f41e18aae59b1e265a50fd1a26fbe4b6633ea18e985893a"
+          },
+          {
+            "name": "macos-arm64-v6.0.6.zip",
+            "size": 9192257,
+            "digest": "sha256:adb952d2e35ffdb44ff2ef55a003b2cdd2ff8f8c788e219dcb04e7b1501224d7"
+          },
+          {
+            "name": "windows-arm64-v6.0.6.zip",
+            "size": 17991700,
+            "digest": "sha256:03881e806204bc90553d180147032506d007e521453fada3a7846f375dfaff60"
+          },
+          {
+            "name": "windows-x64-v6.0.6.zip",
+            "size": 18664122,
+            "digest": "sha256:e610390f681f1afd3a8de88dd32162aa8e9be5a468176517db73ab0c42f75bcc"
+          },
+          {
+            "name": "windows-x86-v6.0.6.zip",
+            "size": 18147135,
+            "digest": "sha256:860f0960be9b0c5f72e16b1b8a9510d6f3955f9b3c5883a896d79c2072783b2d"
+          }
+        ]
+      },
+      {
+        "project": "AcademySoftwareFoundation/OpenImageIO",
+        "tag": "v3.2.3.0",
+        "name": "v3.2.3.0",
+        "published": "2026-12-01",
+        "release_url": "https://github.com/AcademySoftwareFoundation/OpenImageIO/releases/tag/v3.2.3.0",
+        "asset_count": 2,
+        "total_asset_bytes": 58617542,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "OpenImageIO-3.2.3.0.tar.gz",
+            "size": 58606131,
+            "digest": "sha256:a15fa20f58fde9647392d003957041be44bce6ff94c18e32f6b87fc013cc9f38"
+          },
+          {
+            "name": "OpenImageIO-3.2.3.0.tar.gz.sigstore.json",
+            "size": 11411,
+            "digest": "sha256:aaf35e0ffe4240316d942755698c6eeae34d67803dd0a6fd30e4cc7f9b2ccbf5"
+          }
+        ]
+      },
+      {
+        "project": "AcademySoftwareFoundation/openexr",
+        "tag": "v3.5.5",
+        "name": "v3.5.5",
+        "published": "2026-11-23",
+        "release_url": "https://github.com/AcademySoftwareFoundation/openexr/releases/tag/v3.5.5",
+        "asset_count": 2,
+        "total_asset_bytes": 26509702,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "openexr-3.5.5.tar.gz",
+            "size": 26498349,
+            "digest": "sha256:66699e84a31fb787461f0fdbeff7507479ae4096119d3a12670f9baedb8288eb"
+          },
+          {
+            "name": "openexr-3.5.5.tar.gz.sigstore.json",
+            "size": 11353,
+            "digest": "sha256:f9f39ab724bb67f18cc2a34a199a6a3092460f4d674462f2f812ca2715c08480"
+          }
+        ]
+      },
+      {
+        "project": "microsoft/DirectXTex",
+        "tag": "dec2026",
+        "name": "December 14, 2026",
+        "published": "2026-12-15",
+        "release_url": "https://github.com/microsoft/DirectXTex/releases/tag/dec2026",
+        "asset_count": 7,
+        "total_asset_bytes": 3119337,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "DirectXTex-dec2026.zip.minisig",
+            "size": 321,
+            "digest": "sha256:da82952704b4870f743966a6b68a546e7134ee6c9423c0339e5773f9a5b26a2b"
+          },
+          {
+            "name": "texassemble.exe",
+            "size": 329544,
+            "digest": "sha256:b9ae780f38f427604ef71717a7d4468e37ac9ca1cb50514caa9d367f9b4a8fac"
+          },
+          {
+            "name": "texassemble_arm64.exe",
+            "size": 304448,
+            "digest": "sha256:e036d2a82c098a7ffed545e8dce54e0d0448f01db26031baaaba724a82d46859"
+          },
+          {
+            "name": "texconv.exe",
+            "size": 969536,
+            "digest": "sha256:0b45ededa2cd2ef99e90bdbbc4c201ed96e1cf6497ce188c8a6aedca91f7fa3c"
+          },
+          {
+            "name": "texconv_arm64.exe",
+            "size": 918360,
+            "digest": "sha256:9fb570babffa8e8e38276d6b110c24cfa6432fad325a014bf203ada03d1d8ef9"
+          },
+          {
+            "name": "texdiag.exe",
+            "size": 310616,
+            "digest": "sha256:0148eb9e284d3f9e21e792f289c544d83588710594c78f362a69533e1359cd8b"
+          }
+        ]
+      },
+      {
+        "project": "GPUOpen-Tools/compressonator",
+        "tag": "V4.6.0",
+        "name": "Compressonator V4.6.0 Features",
+        "published": "2026-10-20",
+        "release_url": "https://github.com/GPUOpen-Tools/compressonator/releases/tag/V4.6.0",
+        "asset_count": 8,
+        "total_asset_bytes": 255719989,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "compressonatorcli-4.6.0-win64.zip",
+            "size": 76277221,
+            "digest": "sha256:6fb42c9b7de0bd0f626bea8a17975a343f3cde7a5ef57a754582eb59b18543d5"
+          },
+          {
+            "name": "compressonatorcli_linux_x86_64_4.6.0.deb",
+            "size": 18769446,
+            "digest": "sha256:c5ad13634d7243f74dba362e1cb704e3f48eb26f09dfa9d14c1ab04473c9c6b9"
+          },
+          {
+            "name": "compressonatorcli_linux_x86_64_4.6.0.tar.gz",
+            "size": 20269081,
+            "digest": "sha256:b5e6b9d30c7beceba2c4c18517fa89c087274443fdd33488eef068433422d093"
+          },
+          {
+            "name": "CompressonatorCLI_x64_4.6.0.exe",
+            "size": 49805331,
+            "digest": "sha256:ab2f258b751c5705a00d367509b986c2d6f59aff8eea17c4f246ed34e0f849d1"
+          },
+          {
+            "name": "CompressonatorCore_x64_4.6.0.exe",
+            "size": 9116831,
+            "digest": "sha256:1665c045f938a01ec71c79aea36c11c53f1db8b98ab372ed28ff543576e62ab9"
+          },
+          {
+            "name": "CompressonatorFrameWork_x64_4.6.0.exe",
+            "size": 10866859,
+            "digest": "sha256:4bc173d69e493212a2c0e793afe6835b24923608029e26dddfd58552bc2b84c6"
+          }
+        ]
+      },
+      {
+        "project": "pq-yang/MatAnyone2",
+        "tag": "v1.0.0",
+        "name": "MatAnyone 2",
+        "published": "2026-03-06",
+        "release_url": "https://github.com/pq-yang/MatAnyone2/releases/tag/v1.0.0",
+        "asset_count": 1,
+        "total_asset_bytes": 141429115,
+        "has_sha256_digests": true,
+        "sample_assets": [
+          {
+            "name": "matanyone2.pth",
+            "size": 141429115,
+            "digest": "sha256:5e9821e4087231427376b437c85bb6e072b41e582314f06fd524f75bc4af5914"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "project": "microsoft/TRELLIS",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "microsoft/TRELLIS.2",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "TencentARC/Pixal3D",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "Tencent-Hunyuan/Hunyuan3D-2.1",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "stability-ai/stable-fast-3d",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "VAST-AI-Research/TripoSR",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "VAST-AI-Research/TripoSG",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "open-source-labs/meshroom",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "KhronosGroup/glTF-Validator",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "jpcy/xatlas",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "tavianator/inspector",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "wjakob/instant-meshes",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "meshy-dev/meshy-blender-plugin",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "blender/blender",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "pbrtoolbox/Material-Maker",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "meshula/OpenSubdiv",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "InteractiveComputerGraphics/Fast-Quadric-Mesh-Simplification",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "facebookresearch/sam-3d-objects",
+        "state": "No latest release returned"
+      },
+      {
+        "project": "OpenImageDenoise/oidn",
+        "state": "Missing metadata"
+      },
+      {
+        "project": "OpenImageDenoise/oidn-denoiser",
+        "state": "No latest release returned"
+      }
+    ]
+  },
+  "trellis_3d_provenance": {
+    "summary": "'trellis.3d' is NOT an official Microsoft domain (and '.3d' is not an active ICANN DNS TLD; DNS lookup returns NXDOMAIN). Multiple independent commercial SaaS wrappers operate lookalike domains that are unaffiliated with Microsoft Research.",
+    "dns_and_http_checks_2026_12_27": [
+      {
+        "domain": "trellis.3d",
+        "dns_status": "NXDOMAIN (empty / .3d is not an active ICANN TLD)",
+        "affiliation": "None — invalid / non-existent domain often misquoted for Microsoft TRELLIS or lookalike wrappers."
+      },
+      {
+        "domain": "trellis3d.co",
+        "dns_ips": [
+          "104.21.16.1",
+          "104.21.32.1"
+        ],
+        "http_status": 200,
+        "observed_title": "TRELLIS 3D AI - Transform Image to 3D Assets Free | Trellis 3D (banner: 'We have upgraded to Morfx 3D!')",
+        "affiliation": "Third-party commercial SaaS wrapper (Cloudflare/Next.js) — NOT affiliated with Microsoft."
+      },
+      {
+        "domain": "trellis3d.net",
+        "dns_ips": [
+          "104.21.90.146",
+          "172.67.157.195"
+        ],
+        "http_status": 200,
+        "observed_title": "Trellis 3D AI: Next-Gen 3D Asset Generation by Trellis 3D AI",
+        "affiliation": "Third-party commercial SaaS wrapper (Cloudflare/Next.js) — NOT affiliated with Microsoft."
+      },
+      {
+        "domain": "trellis-3d.net",
+        "dns_ips": [
+          "216.150.16.1",
+          "216.150.1.1"
+        ],
+        "affiliation": "Third-party commercial wrapper — NOT affiliated with Microsoft."
+      },
+      {
+        "domain": "trellis2.app",
+        "dns_ips": [
+          "104.21.58.29",
+          "172.67.155.75"
+        ],
+        "http_status": 200,
+        "observed_title": "Trellis 2 — AI Image to 3D Model Generator Online (paid from $19/mo)",
+        "affiliation": "Third-party commercial SaaS wrapper — NOT affiliated with Microsoft."
+      }
+    ],
+    "official_microsoft_provenance": {
+      "TRELLIS_v1": {
+        "github": "https://github.com/microsoft/TRELLIS",
+        "project_page": "https://trellis3d.github.io/ (redirects to official Microsoft Research TRELLIS page)",
+        "hf_weights": "https://huggingface.co/microsoft/TRELLIS-image-large",
+        "license": "MIT (code & weights)"
+      },
+      "TRELLIS_2": {
+        "github": "https://github.com/microsoft/TRELLIS.2",
+        "project_page": "https://microsoft.github.io/TRELLIS.2/",
+        "paper": "https://arxiv.org/abs/2512.14692",
+        "hf_weights": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+        "license": "MIT (code & 4B weights), HOWEVER inference requires gated Meta DINOv3 (facebook/dinov3-vitl16-pretrain-lvd1689m, Meta DINOv3 License) and stock rendering/export depends on NVIDIA nvdiffrast & nvdiffrec (separate non-commercial license unless replaced with MIT exporters such as voyager-trellis VoyagerFastExport)."
+      }
+    }
+  },
+  "ultratex_disambiguation": {
+    "critical_finding": "Two DISTINCT SIGGRAPH Asia 2026 3D-texturing papers share the exact name 'UltraTex'!",
+    "paper_A_cuhk_meshy": {
+      "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+      "venue": "SIGGRAPH Asia (TOG) 2026",
+      "authors": [
+        "Jingzhi Bao",
+        "Xiaohe Ma",
+        "Hong Li",
+        "Yuanming Hu",
+        "Xiaoguang Han"
+      ],
+      "affiliations": [
+        "CUHK(SZ)",
+        "Meshy AI"
+      ],
+      "hf_model": "Jingzhi03/UltraTex",
+      "project_page": "https://ultratex.vercel.app/",
+      "interactive_viewer": "https://ultratex-dev.vercel.app/",
+      "linked_github_repo": "https://github.com/ZqlwMatt/UltraTex",
+      "github_status_2026_12_27": "HTTP 404 (not publicly accessible as of Dec 27, 2026)",
+      "components_on_hf": [
+        "UltraTex-MV-Albedo",
+        "UltraTex-MV-MR (with Qwen3.5-9B)",
+        "UltraTex-SR (4x-upscaler-lite, 2x-RealESRGAN, dit_bf16/fp8)",
+        "UltraTex-Converter-Normal"
+      ],
+      "license": "Model license not yet specified on HF card (website figures CC BY-NC-SA 4.0)."
+    },
+    "paper_B_jilin_vast": {
+      "title": "UltraTex: Unleashing 2K Multi-View Diffusion for 3D Texturing",
+      "venue": "SIGGRAPH Asia 2026 (Conference Papers, DOI: 10.1145/3829340.3842299, arXiv:2609.23169)",
+      "authors": [
+        "Yibo Zhang",
+        "Ze Yuan",
+        "Nan Cao",
+        "Li Zhang",
+        "Yan-Pei Cao",
+        "Yuan-Chen Guo",
+        "Rui Ma"
+      ],
+      "affiliations": [
+        "Jilin University",
+        "Shanghai Innovation Institute",
+        "HKU",
+        "Tongji University",
+        "Fudan University",
+        "VAST"
+      ],
+      "github_repo": "https://github.com/yiboz2001/UltraTex",
+      "github_status_2026_12_27": "HTTP 200 (public, 200 stars, head SHA a726678f3f3631fe2c5e3d1fb4597114784c7a8b, MIT code)",
+      "weights_upstream": "ModelScope Yibo-Zhang/UltraTex; ComfyUI repack Comfy-Org/UltraTex (rev 42368baa) on FLUX.2-klein-9B (flux-non-commercial-license)",
+      "dataset": "YiboZhang2001/G-buffer-TexVerse (351,847 BSDF assets up to 4096x4096)",
+      "architecture": "2048x2048 multi-view diffusion with Background Token Dropping (BTD), Block-Sparse Attention (BSA via Triton 3.1.0), and Foreground-Aware VAE Decoding; supports FLUX.1-dev and FLUX.2-Klein 9B (albedo + metallic-roughness LoRAs; 9B LoRA incompatible with 4B model due to hidden size 4096 vs 3072)."
+    }
+  }
+}

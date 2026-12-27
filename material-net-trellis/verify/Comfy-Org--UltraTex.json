@@ -1,0 +1,86 @@
+{
+  "id": "Comfy-Org/UltraTex",
+  "sha": "42368baa82740df7888146a94989eb9f566651bd",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusion-single-file",
+  "pipeline_tag": "text-to-image",
+  "author": "Comfy-Org",
+  "createdAt": "2026-11-02T18:29:57.000Z",
+  "lastModified": "2026-11-23T12:46:07.000Z",
+  "checked": "2026-12-27T14:34:26.082667+00:00",
+  "metadata": {
+    "base_model": [
+      "black-forest-labs/FLUX.2-klein-9B"
+    ],
+    "license": "other",
+    "license_name": "flux-non-commercial-license",
+    "license_link": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B/blob/main/LICENSE.md",
+    "tags": [
+      "comfyui",
+      "diffusion-single-file"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 2575,
+      "object": "827137ea0b21df117e92cecb17c897952cd84879",
+      "sha256": null
+    },
+    {
+      "path": "diffusion_models/flux-2-klein-base-9b_bf16.safetensors",
+      "size": 18157185168,
+      "object": "14399f90d8d5867ab567284a5993f8e159df5199",
+      "sha256": "4a54fad7f5f741b99eee217198daac20b8d8e515e2a1f5b064fd51cf074f95bd"
+    },
+    {
+      "path": "diffusion_models/flux-2-klein-base-9b_int8_convrot.safetensors",
+      "size": 9439884541,
+      "object": "a7dd6ead6da19c7e87cdcdc83ddc99222c1fff81",
+      "sha256": "6cb081e6ad1bc876f5edaf757ce36ec1419969e8b97e6dc0771cd3ff7d864771"
+    },
+    {
+      "path": "embeddings/flux-2-klein-9b_empty_prompt.safetensors",
+      "size": 25170136,
+      "object": "f7b0ac13d5cb3ef0df50c0d616354c0128f40919",
+      "sha256": "e669c60cb10b22a71b4fd5b7150595cc95090bd7958abe4a8e6917a482957de7"
+    },
+    {
+      "path": "loras/flux-2-klein-9b_distill_lora_avg_rank_345_bf16.safetensors",
+      "size": 1955413970,
+      "object": "64655248ab007079e3493499a22c9006ddd5307e",
+      "sha256": "a9a237e964289a842db1d900c46fb949d15cab9b46f87c950e6b53454fb3d882"
+    },
+    {
+      "path": "loras/ultratex_flux2_klein_9b_albedo_lora_bf16.safetensors",
+      "size": 478172752,
+      "object": "e5b8b87a59acdd0be6d42311a4c11d0845de3439",
+      "sha256": "3b1915177a81bc2ab43f501355bf39113df0128e6cbc6fedf8b8621d5e06a01c"
+    },
+    {
+      "path": "loras/ultratex_flux2_klein_9b_metallic_roughness_lora_bf16.safetensors",
+      "size": 478172752,
+      "object": "4e70777aaf4d43b05c305d6e4c4d605a7ff1d92f",
+      "sha256": "13e94f5a30a789b1e3e76d8c96cbba5f52fb2f68411e56377f382e145da23fc1"
+    },
+    {
+      "path": "vae/flux2-vae.safetensors",
+      "size": 336213556,
+      "object": "1fd5b4913b6a9147a73b62f1ffcaf6fdc892a0df",
+      "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+    },
+    {
+      "path": "vae/ultratex_flux2_vae_fp32.safetensors",
+      "size": 336211292,
+      "object": "b4a3dde17e10adb6b5babdb5c971fb4afce49fea",
+      "sha256": "48d3b69e2c4667ea8d26972d67b28cdf4e0d63fa25b39dd2bb2849041ddc5a1f"
+    }
+  ]
+}

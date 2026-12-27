@@ -1,0 +1,56 @@
+{
+  "id": "apple/DepthPro2-S",
+  "sha": "903a1c1ade918831d138adcc4aedbcc8f4da0078",
+  "gated": false,
+  "private": false,
+  "library_name": "depth-pro-2",
+  "pipeline_tag": "depth-estimation",
+  "author": "apple",
+  "createdAt": "2026-11-05T01:27:02.000Z",
+  "lastModified": "2026-11-20T11:28:27.000Z",
+  "checked": "2026-12-27T14:34:16.177593+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": "apple-amlr",
+    "license_link": "https://github.com/apple-aiml-research/ml-depth-pro-2/blob/main/LICENSE_MODEL",
+    "tags": [
+      "depth-estimation",
+      "metric-depth",
+      "monocular-depth",
+      "video-depth"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 5815,
+      "object": "813ad18ca906a92d013a9c8fe332e5321e23d9e6",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 4171,
+      "object": "ee9115f29504c281b105ecd4528f84769a4a6657",
+      "sha256": null
+    },
+    {
+      "path": "config.json",
+      "size": 268,
+      "object": "da7ad0687b61b3f8110353247257406e517cf0a1",
+      "sha256": null
+    },
+    {
+      "path": "model.safetensors",
+      "size": 97264508,
+      "object": "db71898028a1d36f0086d1ad0f9b98852c594f71",
+      "sha256": "583c4d630779fd231f969c738733624963ad34bd3c29f9c64088257e3436f97c"
+    }
+  ]
+}

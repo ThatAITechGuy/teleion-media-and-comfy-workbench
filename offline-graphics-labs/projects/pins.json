@@ -1,0 +1,192 @@
+[
+  {
+    "key": "godot3",
+    "repo": "javimosch/opengrass",
+    "revision": "b68e4cc9bc8465e8f5e96a14c892b2fa7aeeb094",
+    "sha": "f09ef99b15773e3cd27e4e15611e6f5d836a286a",
+    "commit": "https://github.com/javimosch/opengrass/commit/b68e4cc9bc8465e8f5e96a14c892b2fa7aeeb094",
+    "date": "2026-12-23T19:19:03Z",
+    "pinned_url": "https://github.com/javimosch/opengrass/blob/b68e4cc9bc8465e8f5e96a14c892b2fa7aeeb094/README.md",
+    "matched": true
+  },
+  {
+    "key": "godot12",
+    "repo": "rk042/godot-gpu-crowd-lab",
+    "revision": "347cab23e48a7c3359c4230c0ac71aa54b20f35f",
+    "sha": "82584ea6daef0341228906bbacaa1b46a87b33f8",
+    "commit": "https://github.com/rk042/godot-gpu-crowd-lab/commit/347cab23e48a7c3359c4230c0ac71aa54b20f35f",
+    "date": "2026-12-06T12:57:21Z",
+    "pinned_url": "https://github.com/rk042/godot-gpu-crowd-lab/blob/347cab23e48a7c3359c4230c0ac71aa54b20f35f/README.md",
+    "matched": true
+  },
+  {
+    "key": "graphics13",
+    "repo": "codejunkie99/rattlefx",
+    "revision": "3e580a3517a80af4d076f3da75997ecdca51fdbd",
+    "sha": "c06e8ddb83d850f63235aa100d61f1fec48af34f",
+    "commit": "https://github.com/codejunkie99/rattlefx/commit/3e580a3517a80af4d076f3da75997ecdca51fdbd",
+    "date": "2026-12-23T15:36:58Z",
+    "pinned_url": "https://github.com/codejunkie99/rattlefx/blob/3e580a3517a80af4d076f3da75997ecdca51fdbd/README.md",
+    "matched": true
+  },
+  {
+    "key": "graphics5",
+    "repo": "matt-j-penny/storyboard",
+    "revision": "a37bbabef6f7d417f1ea05ab2083e0d7b94e16f4",
+    "sha": "1193a5e93b88d86d621b5107e403cb651f89135d",
+    "commit": "https://github.com/matt-j-penny/storyboard/commit/a37bbabef6f7d417f1ea05ab2083e0d7b94e16f4",
+    "date": "2026-12-02T16:42:37Z",
+    "pinned_url": "https://github.com/matt-j-penny/storyboard/blob/a37bbabef6f7d417f1ea05ab2083e0d7b94e16f4/README.md",
+    "matched": true
+  },
+  {
+    "key": "graphics10",
+    "repo": "MaksZeD/motion-remix",
+    "revision": "dea6de98b55d43e8f8a7d1185218c09515a3d387",
+    "sha": "64f735b19dbb9a66aca0389979f12530ad98a844",
+    "commit": "https://github.com/MaksZeD/motion-remix/commit/dea6de98b55d43e8f8a7d1185218c09515a3d387",
+    "date": "2026-12-13T12:56:03Z",
+    "pinned_url": "https://github.com/MaksZeD/motion-remix/blob/dea6de98b55d43e8f8a7d1185218c09515a3d387/README.md",
+    "matched": true
+  },
+  {
+    "key": "rattle1",
+    "repo": "Bndrwe/andrewframes",
+    "revision": "22b22fa8052f72e083e375933c4e19c390b8317d",
+    "sha": "2b2158f7727af0eb53bddf4f963c96ec0715022b",
+    "commit": "https://github.com/Bndrwe/andrewframes/commit/22b22fa8052f72e083e375933c4e19c390b8317d",
+    "date": "2026-12-26T17:06:03Z",
+    "pinned_url": "https://github.com/Bndrwe/andrewframes/blob/22b22fa8052f72e083e375933c4e19c390b8317d/README.md",
+    "matched": true
+  },
+  {
+    "key": "rattle10",
+    "repo": "Madwr1d/rattle-scenes",
+    "revision": "3824e1bcdc4af896f7beb148bd8f1dd28a811a31",
+    "sha": "754bac5abf462bfa1b4b301d189df4c571738911",
+    "commit": "https://github.com/Madwr1d/rattle-scenes/commit/3824e1bcdc4af896f7beb148bd8f1dd28a811a31",
+    "date": "2026-12-22T17:14:41Z",
+    "pinned_url": "https://github.com/Madwr1d/rattle-scenes/blob/3824e1bcdc4af896f7beb148bd8f1dd28a811a31/README.md",
+    "matched": true
+  },
+  {
+    "key": "rattle18",
+    "repo": "ay27/ratshade",
+    "revision": "457524a3e6b6b1166ed4160fe4dcb8365a612b32",
+    "sha": "279871ffc79b92f36656f13d6c715031a2c7280e",
+    "commit": "https://github.com/ay27/ratshade/commit/457524a3e6b6b1166ed4160fe4dcb8365a612b32",
+    "date": "2026-12-23T15:14:53Z",
+    "pinned_url": "https://github.com/ay27/ratshade/blob/457524a3e6b6b1166ed4160fe4dcb8365a612b32/README.md",
+    "matched": true
+  },
+  {
+    "key": "caption12",
+    "repo": "ryanktomegah/cinecap",
+    "revision": "747a2a5da1c94c84ca1a99fb0592cc973c56b6ca",
+    "sha": "2c0c0a60f868f402fb8db4af3383d6acf5b85ad9",
+    "commit": "https://github.com/ryanktomegah/cinecap/commit/747a2a5da1c94c84ca1a99fb0592cc973c56b6ca",
+    "date": "2026-12-26T07:18:47Z",
+    "pinned_url": "https://github.com/ryanktomegah/cinecap/blob/747a2a5da1c94c84ca1a99fb0592cc973c56b6ca/README.md",
+    "matched": true
+  },
+  {
+    "key": "map3",
+    "repo": "ianpartridge/lundy",
+    "revision": "dc3315cfb2cc56b2b8a114448fbb735d0abc7880",
+    "sha": "441b0f23d5d466778953fc88a4de0b22dd42be33",
+    "commit": "https://github.com/ianpartridge/lundy/commit/dc3315cfb2cc56b2b8a114448fbb735d0abc7880",
+    "date": "2026-12-22T11:33:20Z",
+    "pinned_url": "https://github.com/ianpartridge/lundy/blob/dc3315cfb2cc56b2b8a114448fbb735d0abc7880/README.md",
+    "matched": true
+  },
+  {
+    "key": "graphics4",
+    "repo": "99phx/documentary-collage-motion",
+    "revision": "c2c32f4f26680fad736008cfea066403c24473c7",
+    "sha": "be36a1b3fba58d957e635f4475f3b878cd92ffe9",
+    "commit": "https://github.com/99phx/documentary-collage-motion/commit/c2c32f4f26680fad736008cfea066403c24473c7",
+    "date": "2026-12-07T23:28:00Z",
+    "pinned_url": "https://github.com/99phx/documentary-collage-motion/blob/c2c32f4f26680fad736008cfea066403c24473c7/README.md",
+    "matched": true
+  },
+  {
+    "key": "godot0",
+    "repo": "cayden970207/pixel-water-and-25d-layers",
+    "revision": "d6106a27308fcb06f6b93765408a9f91769f115f",
+    "sha": "322a04427a516cd0bac19dcaed768190f25bd58f",
+    "commit": "https://github.com/cayden970207/pixel-water-and-25d-layers/commit/d6106a27308fcb06f6b93765408a9f91769f115f",
+    "date": "2026-12-17T16:58:00Z",
+    "pinned_url": "https://github.com/cayden970207/pixel-water-and-25d-layers/blob/d6106a27308fcb06f6b93765408a9f91769f115f/README.md",
+    "matched": true
+  },
+  {
+    "key": "video4",
+    "repo": "programmersd21/lazyframe",
+    "revision": "dc2e58f873fcf508cf99589d8dce029af42739aa",
+    "sha": "0bd5f34abec2397f3035cc8a1d0c1bb8638f027d",
+    "commit": "https://github.com/programmersd21/lazyframe/commit/dc2e58f873fcf508cf99589d8dce029af42739aa",
+    "date": "2026-12-23T09:47:16Z",
+    "pinned_url": "https://github.com/programmersd21/lazyframe/blob/dc2e58f873fcf508cf99589d8dce029af42739aa/README.md",
+    "matched": true
+  },
+  {
+    "key": "caption6",
+    "repo": "manish77633/captionsroom",
+    "revision": "a6e2b0a57f0c72269c5639b7b7f41bb91c9a5ddb",
+    "sha": "c2ccfc3a09647e2534648ba8f3aee343cfc0c071",
+    "commit": "https://github.com/manish77633/captionsroom/commit/a6e2b0a57f0c72269c5639b7b7f41bb91c9a5ddb",
+    "date": "2026-12-26T12:29:08Z",
+    "pinned_url": "https://github.com/manish77633/captionsroom/blob/a6e2b0a57f0c72269c5639b7b7f41bb91c9a5ddb/README.md",
+    "matched": true
+  },
+  {
+    "key": "godot16",
+    "repo": "kumi0708/pixel-art-beach-waves-lab",
+    "revision": "16b74dd03fd515421c2b1aee5e674b5ab2aaab3d",
+    "sha": "1d3045a2d7b0cdbd25c106dc7694bf374c75b873",
+    "commit": "https://github.com/kumi0708/pixel-art-beach-waves-lab/commit/16b74dd03fd515421c2b1aee5e674b5ab2aaab3d",
+    "date": "2026-12-10T14:53:27Z",
+    "pinned_url": "https://github.com/kumi0708/pixel-art-beach-waves-lab/blob/16b74dd03fd515421c2b1aee5e674b5ab2aaab3d/README.md",
+    "matched": true
+  },
+  {
+    "key": "caption10",
+    "repo": "zzgtylor/WordCut",
+    "revision": "7f9b9855cbafa8c59b91cf670fbf5b51f239eddd",
+    "sha": "7c83f189eb18d760ebe6e19b3405d5733362037b",
+    "commit": "https://github.com/zzgtylor/WordCut/commit/7f9b9855cbafa8c59b91cf670fbf5b51f239eddd",
+    "date": "2026-12-26T13:14:32Z",
+    "pinned_url": "https://github.com/zzgtylor/WordCut/blob/7f9b9855cbafa8c59b91cf670fbf5b51f239eddd/README.md",
+    "matched": true
+  },
+  {
+    "key": "caption7",
+    "repo": "aniruddhaadak80/OpenCaptions",
+    "revision": "6848a7109ce75ff94538a1d18bef3cd35d3b6294",
+    "sha": "2562dc0ed843123fcc98e6e9ec12ac99aa1076c3",
+    "commit": "https://github.com/aniruddhaadak80/OpenCaptions/commit/6848a7109ce75ff94538a1d18bef3cd35d3b6294",
+    "date": "2026-12-05T21:17:33Z",
+    "pinned_url": "https://github.com/aniruddhaadak80/OpenCaptions/blob/6848a7109ce75ff94538a1d18bef3cd35d3b6294/README.md",
+    "matched": true
+  },
+  {
+    "key": "map1",
+    "repo": "osfv/basalt",
+    "revision": "9c9b10488444e269e0d3538262fcc3e140b180a2",
+    "sha": "945ae3430ae6460ccfeb440b15235e9aeceb4be9",
+    "commit": "https://github.com/osfv/basalt/commit/9c9b10488444e269e0d3538262fcc3e140b180a2",
+    "date": "2026-12-26T13:48:48Z",
+    "pinned_url": "https://github.com/osfv/basalt/blob/9c9b10488444e269e0d3538262fcc3e140b180a2/README.md",
+    "matched": true
+  },
+  {
+    "key": "graphics3",
+    "repo": "aydinyanik/vecto",
+    "revision": "970836311f9cbff970822976abf4697958366cd4",
+    "sha": "c9fc126147aeb37cc9ab561a900349334d4d9a86",
+    "commit": "https://github.com/aydinyanik/vecto/commit/970836311f9cbff970822976abf4697958366cd4",
+    "date": "2026-12-15T13:43:02Z",
+    "pinned_url": "https://github.com/aydinyanik/vecto/blob/970836311f9cbff970822976abf4697958366cd4/README.md",
+    "matched": true
+  }
+]

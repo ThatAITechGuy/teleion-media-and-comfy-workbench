@@ -1,0 +1,86 @@
+{
+  "id": "Comfy-Org/Pixal3D",
+  "sha": "18e1dedea2294d98e81a74897e6e760fb268ac07",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusion-single-file",
+  "pipeline_tag": null,
+  "author": "Comfy-Org",
+  "createdAt": "2026-06-30T21:55:58.000Z",
+  "lastModified": "2026-11-29T22:49:10.000Z",
+  "checked": "2026-12-27T16:27:42.364880+00:00",
+  "metadata": {
+    "base_model": [
+      "TencentARC/Pixal3D"
+    ],
+    "license": "mit",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "comfyui",
+      "diffusion-single-file"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 2902,
+      "object": "2e271c125ded29ad94dbcfe004e6f18f4b4b64bf",
+      "sha256": null
+    },
+    {
+      "path": "clip_vision/dino_v3_L_naf_fp32.safetensors",
+      "size": 1215214176,
+      "object": "10e23ab5744c376e1d6468a8d334470df68b5bed",
+      "sha256": "4ad2ec4e0879a5b5b04cd97325cc37da954a7b6edca5170b86510f17f2b2290f"
+    },
+    {
+      "path": "diffusion_models/pixal3d_bf16.safetensors",
+      "size": 10999317704,
+      "object": "7af26d0bf23150d2b66ae202c6c5a96148655a24",
+      "sha256": "5f3cd67b7ff9104d810754bcd89e47a6c2393e41f8c0a808d0dead37802d85fe"
+    },
+    {
+      "path": "diffusion_models/pixal3d_int8_convrot.safetensors",
+      "size": 5584555824,
+      "object": "576499b692a4d7062556afef2b7f35bc0b76b92c",
+      "sha256": "4621eac3b715484f79303c7152af641fe0b2b14f4d0e3d394fd6922d00f955ec"
+    },
+    {
+      "path": "diffusion_models/pixal3d_multiview_bf16.safetensors",
+      "size": 10999317704,
+      "object": "a0fe3b61ca513ca818019e79229fec534b9551ab",
+      "sha256": "302d00adb453f089c87ea083ebde2c9087bc259170d17910136ad1d8231f49a3"
+    },
+    {
+      "path": "diffusion_models/pixal3d_multiview_int8_convrot.safetensors",
+      "size": 5584555824,
+      "object": "4d204e2efe7f73d57e04816d0017b0200985571e",
+      "sha256": "6b1eb3328930d921d3b57508d9c46cceec1c174dcedeebc14f176ab67d49f477"
+    },
+    {
+      "path": "pixal3d_test_jester.json",
+      "size": 75212,
+      "object": "310750f6277afe2dc0f6482009a847480ca8eeea",
+      "sha256": null
+    },
+    {
+      "path": "vae/trellis_2_shape_vae_bf16.safetensors",
+      "size": 1095844024,
+      "object": "8b1f399d90ad9cee3d8157066b0266f6b2abf09c",
+      "sha256": "de0cb4949a76c59ee5c091a995a69bcc8c51d5aeda939f0c641a50d2a72341f4"
+    },
+    {
+      "path": "vae/trellis_2_texture_vae_bf16.safetensors",
+      "size": 948461364,
+      "object": "2f373c4d40e0a4b3011e96442ca0df8241ab90b9",
+      "sha256": "714e5ebf094a610e12a8e3b5175c18a62f37f6ea4218acb6073644456b73ab0e"
+    }
+  ]
+}

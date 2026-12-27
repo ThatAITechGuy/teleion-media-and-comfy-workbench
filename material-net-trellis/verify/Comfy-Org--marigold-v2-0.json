@@ -1,0 +1,98 @@
+{
+  "id": "Comfy-Org/marigold-v2-0",
+  "sha": "c72066eab6d5d3b8d862a29a67b6d8cdc4d63941",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusion-single-file",
+  "pipeline_tag": null,
+  "author": "Comfy-Org",
+  "createdAt": "2026-09-10T16:33:35.000Z",
+  "lastModified": "2026-11-22T23:26:01.000Z",
+  "checked": "2026-12-27T14:43:28.816534+00:00",
+  "metadata": {
+    "base_model": [
+      "huawei-bayerlab/marigold-v2-0"
+    ],
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "comfyui",
+      "diffusion-single-file"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 4753,
+      "object": "5d44cad219cb2a4bcf9e4f59bc3d3bef4ab0a67a",
+      "sha256": null
+    },
+    {
+      "path": "diffusion_models/qwen_image_edit_2509_int8_convrot.safetensors",
+      "size": 20499083752,
+      "object": "599bf2a2f06d370fa764c229286d4cb094e3e494",
+      "sha256": "638402843782296122f42f2ff557a63a9535c4fbc3f6978308042c8d0f4012b4"
+    },
+    {
+      "path": "embeddings/marigold_v2_albedo_conditioning.safetensors",
+      "size": 2573432,
+      "object": "909fb2db135e65f36786cf7a95aa7f639e1fa38c",
+      "sha256": "f3d70cc7d4d37743e3f4da197b97a2d2847a8a172a50f86112642ecfa99834fd"
+    },
+    {
+      "path": "embeddings/marigold_v2_depth_conditioning.safetensors",
+      "size": 2422904,
+      "object": "48c9f9b6756c43cd5eef8ddefa5eeb84e6458c40",
+      "sha256": "9f5c00a2df993136c541cdbc37bcfb81ab1ba81adaec25bfb9cbfff81edd7c9c"
+    },
+    {
+      "path": "embeddings/marigold_v2_normals_conditioning.safetensors",
+      "size": 2537592,
+      "object": "10ce7a3b63f42f321858de562a1805223614c34c",
+      "sha256": "a0f82526b471482dfb2c2403aa63582f7732241d706f1f5b0daeda88762eeb5f"
+    },
+    {
+      "path": "loras/marigold_v2_albedo.safetensors",
+      "size": 1703764632,
+      "object": "d6e088a5e854e526510c9f72abd8ad254cea8184",
+      "sha256": "263ec11bb29625c5ec7b145ea2fbc9e8e7854ad4a229031e020e55d614e8e919"
+    },
+    {
+      "path": "loras/marigold_v2_depth_log_stage2.safetensors",
+      "size": 1703764632,
+      "object": "1c0f0993f635324fba5cdeb5a29304cdcb54a5cd",
+      "sha256": "ec1f5649eef5ddb487b4de2222f6b62837f094c02d652843bd4fceb481037ca0"
+    },
+    {
+      "path": "loras/marigold_v2_normals.safetensors",
+      "size": 1703764632,
+      "object": "aacff7e4fe37afb9e20e7871e1c65da42bb980e5",
+      "sha256": "94a96e203f47797b23a21c6fe0bf169db178342698871f6a95d944537a680135"
+    },
+    {
+      "path": "vae/marigold_v2_albedo_vae.safetensors",
+      "size": 253806278,
+      "object": "7793d574a252a8994a9c1e8b40a3ff86063cddee",
+      "sha256": "91524d3ecafcbb25ceea3d7a76b09581eb27664fb1ba09996db3da2b1f91563f"
+    },
+    {
+      "path": "vae/marigold_v2_depth_log_stage2_vae.safetensors",
+      "size": 253806278,
+      "object": "5ae48e5fba2e3a379bc023eb2024df3c11a02716",
+      "sha256": "0c1a95f7410678a93b59ba42b3a069f50b54ff9f6e35525699eb8fcd63ce332c"
+    },
+    {
+      "path": "vae/marigold_v2_normals_vae.safetensors",
+      "size": 253806278,
+      "object": "76fcb379087fea4bf6a842910e23d27b6c9b32dd",
+      "sha256": "66db6213a47b53e8835df48c9977f06cd74c9a973c6f0ac4d65a725de03add71"
+    }
+  ]
+}

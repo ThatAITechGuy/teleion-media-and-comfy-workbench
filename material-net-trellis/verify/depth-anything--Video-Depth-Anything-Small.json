@@ -1,0 +1,39 @@
+{
+  "id": "depth-anything/Video-Depth-Anything-Small",
+  "sha": "256875362cff76724b920335dfb4b29dd611f66e",
+  "gated": false,
+  "private": false,
+  "library_name": "pytorch",
+  "pipeline_tag": "depth-estimation",
+  "author": "depth-anything",
+  "createdAt": "2025-01-21T15:44:32.000Z",
+  "lastModified": "2025-01-23T12:45:36.000Z",
+  "checked": "2026-12-27T14:34:20.103000+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null,
+    "tags": null
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 1111,
+      "object": "42265cbd9ecfea5bfe6cafa74ed263bac74a12b7",
+      "sha256": null
+    },
+    {
+      "path": "video_depth_anything_vits.pth",
+      "size": 116440756,
+      "object": "0f13a2efa30b2afa4e6dcf37b696c5998e42a62f",
+      "sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609"
+    }
+  ]
+}

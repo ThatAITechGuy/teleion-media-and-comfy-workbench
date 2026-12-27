@@ -1,0 +1,189 @@
+{
+  "id": "TencentARC/Pixal3D",
+  "sha": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": "image-to-3d",
+  "author": "TencentARC",
+  "createdAt": "2026-04-30T10:18:49.000Z",
+  "lastModified": "2026-08-31T20:25:45.000Z",
+  "checked": "2026-12-27T16:27:38.199496+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "mit",
+    "license_name": null,
+    "license_link": "LICENSE",
+    "tags": null
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 1064,
+      "object": "bf34fea1ee662b1ecb649f91b3d44bd91472f61d",
+      "sha256": null
+    },
+    {
+      "path": "NOTICE",
+      "size": 12527,
+      "object": "1661a15f81d5defa6367b4b66abdb5fa241ca232",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 13251,
+      "object": "97fa7072c652755c4637c87da737ab74a7a7fa6d",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/shape_dec_next_dc_f16c32_fp16.json",
+      "size": 678,
+      "object": "e46164e905de0e68328f5f4b1f128b8dac608d97",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/shape_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948490494,
+      "object": "02d838181e97a353f87119459cb80bdffb5f7d50",
+      "sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581"
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16.json",
+      "size": 535,
+      "object": "3628c8f5d6014a2f06d2b66162040fe84a94cbd9",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16.safetensors",
+      "size": 5546764048,
+      "object": "4202bf811a1336361ba8489a67aa71a38963fca9",
+      "sha256": "3e6d1df0e62bc5bc863320d1d63d6b996235eef4abb8b851e878c88f316369f1"
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16_mv.json",
+      "size": 535,
+      "object": "3628c8f5d6014a2f06d2b66162040fe84a94cbd9",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16_mv.safetensors",
+      "size": 5546764048,
+      "object": "4da1f01186cbd6f16d6b3e9b810f37e6b27394f1",
+      "sha256": "37b75c8f0f089a7e3e825dec035ac83b9c989efd14d0c8ada6a620d2be561c71"
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16.json",
+      "size": 535,
+      "object": "464b1fce1a9b03b3621d31660d93ece908b55a8f",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16.safetensors",
+      "size": 5546764048,
+      "object": "4f842225fe13f45192df1d2518fdd02457d6ab90",
+      "sha256": "63569838c1da93f010e2fa805b202ecf802cc758830230abac202a81b70e5b45"
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16_mv.json",
+      "size": 535,
+      "object": "464b1fce1a9b03b3621d31660d93ece908b55a8f",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16_mv.safetensors",
+      "size": 5546764048,
+      "object": "524b139ecf204581767c558733dcec67e2f3003b",
+      "sha256": "043a0d7fc7ee81792fcb22f836c91f5aaf69f4fda15e25c38488db13dd7b77ec"
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.json",
+      "size": 535,
+      "object": "c751d7b73cecd548aa2df78a0b019205e730dda4",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.safetensors",
+      "size": 5546960656,
+      "object": "3fe8b270f50d62fbc403082c66361cfb55cb5a18",
+      "sha256": "65df179ad02f9e92bc18335d7861fadd95f268e6249217352468dd83cb79d1d0"
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_mv.json",
+      "size": 535,
+      "object": "c751d7b73cecd548aa2df78a0b019205e730dda4",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_mv.safetensors",
+      "size": 5546960656,
+      "object": "0b5cf73b5e9d68519f0544c3aaceba80bcd9c3f5",
+      "sha256": "887fed6155fea44afbdab7130858984765d04a5b809b0993db0d3f0195060d86"
+    },
+    {
+      "path": "ckpts/ss_dec_conv3d_16l8_fp16.json",
+      "size": 245,
+      "object": "9f3affaf13ab29fe48105229da9fab72ea8de716",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/ss_dec_conv3d_16l8_fp16.safetensors",
+      "size": 147591972,
+      "object": "a4b577752af35caab154c83b72427d9cc92285f6",
+      "sha256": "1c76d4a40519aa2d711cc263a8404105231ac26db31d946bed48b84fee79009a"
+    },
+    {
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.json",
+      "size": 503,
+      "object": "90b55ed8a6febe9b67a0b7f98bfe76f54ae44f46",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.safetensors",
+      "size": 5359822584,
+      "object": "cfe74061bd0f9fa0e328601cb2ee0624fa8f68e4",
+      "sha256": "6d0147bb347eb61fa81c304cc68c7fd69d447e91870357a549b47e1d0fd77242"
+    },
+    {
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16_mv.json",
+      "size": 503,
+      "object": "90b55ed8a6febe9b67a0b7f98bfe76f54ae44f46",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16_mv.safetensors",
+      "size": 5359822584,
+      "object": "d75881579c7378a95f626dafbcdd7488f7d73b45",
+      "sha256": "e7ce63050e317cff70ed2c6dfcc549e668cd948c47347f31985fd4996b4ce5a6"
+    },
+    {
+      "path": "ckpts/tex_dec_next_dc_f16c32_fp16.json",
+      "size": 705,
+      "object": "e17107bef522e2aded7b3bc22ef421b57e16e779",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/tex_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948458812,
+      "object": "726b2552de2b71756fcd6490486c7ec38060b899",
+      "sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c"
+    },
+    {
+      "path": "pipeline.json",
+      "size": 4068,
+      "object": "6fe7f4717ab2bae9c51eeb7f8e3e78e0ae520ac5",
+      "sha256": null
+    },
+    {
+      "path": "pipeline_mv.json",
+      "size": 6036,
+      "object": "da999abd22cf3e8708ab31c283f00b332100b913",
+      "sha256": null
+    }
+  ]
+}

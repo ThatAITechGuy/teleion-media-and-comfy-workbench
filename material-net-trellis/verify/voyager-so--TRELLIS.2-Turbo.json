@@ -1,0 +1,225 @@
+{
+  "id": "voyager-so/TRELLIS.2-Turbo",
+  "sha": "8e7a565b9d7f931e77b329bf21daf916c1763485",
+  "gated": false,
+  "private": false,
+  "library_name": "trellis2",
+  "pipeline_tag": "image-to-3d",
+  "author": "voyager-so",
+  "createdAt": "2026-11-17T23:18:58.000Z",
+  "lastModified": "2026-12-24T23:08:04.000Z",
+  "checked": "2026-12-27T15:35:51.351825+00:00",
+  "metadata": {
+    "base_model": "microsoft/TRELLIS.2-4B",
+    "license": "mit",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "trellis2",
+      "trellis",
+      "image-to-3d",
+      "3d",
+      "mesh",
+      "glb",
+      "distillation",
+      "few-step",
+      "comfyui",
+      "diffusion-single-file",
+      "voyager"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1751,
+      "object": "c5deee1fa43d401cb0a32a2ca0ef96e65444c1c5",
+      "sha256": null
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "size": 925,
+      "object": "9603d43065e4dc65097fc0bd805116354f58a249",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 2409,
+      "object": "e1dcdf7a27982b67ecfa949ced8a8bb6f4f63a54",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 16851,
+      "object": "c2044d6a4f8da548093457fe0551bddd223278c4",
+      "sha256": null
+    },
+    {
+      "path": "assets/gallery_4x4.jpg",
+      "size": 729635,
+      "object": "823cc90a1fd91c806e3098d5596df4e805e6d07d",
+      "sha256": "1ccdc5b67a67aa20e1781717634484fb59cea74f94c60ae4d9bda902178bf24b"
+    },
+    {
+      "path": "assets/gso_gallery.png",
+      "size": 1163322,
+      "object": "f9251551796ce5a2dfa134c1e1384e14ec8e043d",
+      "sha256": "e5f6727d1792562e01046463ab82a3b5aa6a882c2b139d345cc815f73e1c2fb4"
+    },
+    {
+      "path": "ckpts/shape_dec_next_dc_f16c32_fp16.json",
+      "size": 678,
+      "object": "e46164e905de0e68328f5f4b1f128b8dac608d97",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/shape_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948490494,
+      "object": "02d838181e97a353f87119459cb80bdffb5f7d50",
+      "sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581"
+    },
+    {
+      "path": "ckpts/shape_enc_next_dc_f16c32_fp16.json",
+      "size": 653,
+      "object": "4f2aed3c7057a7c7155058c9ccdcbd5fb2445e64",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/shape_enc_next_dc_f16c32_fp16.safetensors",
+      "size": 708797208,
+      "object": "1f1570df590205382cbc8edbd4f3107ee45ae1fa",
+      "sha256": "f37c5ff5b983b68e9946060000f09bc131f3e84318a2c8b7430a81e4b4636c41"
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16.json",
+      "size": 458,
+      "object": "cfd8d761e89aad595e97ec0cfe4b8469c9053583",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16.safetensors",
+      "size": 2584574424,
+      "object": "b6076638f99cdf6d93293b78eb17792e8c682e73",
+      "sha256": "6749eff813d82b566b37cae89cfe5d58d1358b11d57d514e6ff3d0b28ee4e23d"
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16.json",
+      "size": 458,
+      "object": "6e39aacbf7bd43d16d3dad35c95d43c0b17d6a4f",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16.safetensors",
+      "size": 2584574424,
+      "object": "b2e6dda3eff3797327f25733be7f57ad1d53635a",
+      "sha256": "922e0e738ffe4c73f495523a43ba0a790d1427322d98e0b43cae31d6611cc17d"
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.json",
+      "size": 458,
+      "object": "d949ce887c62645f6a927ee66bba2a0df56e383e",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.safetensors",
+      "size": 2584672728,
+      "object": "5bd05fd3e1a30db573c51b0641c6b0ec3c7a8200",
+      "sha256": "580401269059a339b8318ab9ced459a13ba63391721c83a6c383198c29e77686"
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_512_bf16.json",
+      "size": 458,
+      "object": "b260bbc6cce80ccd7b61e32a40474225522b2043",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_512_bf16.safetensors",
+      "size": 2584672728,
+      "object": "049465d4085db91c0268008072230e03a1762374",
+      "sha256": "8371aa1c5d13be79dcd5ddfd2cf3835e902e204dc34427169a1c702828e1a94d"
+    },
+    {
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.json",
+      "size": 467,
+      "object": "f71c87cda44a9a940fa3a2d250a0944d606d2245",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.safetensors",
+      "size": 2584426920,
+      "object": "aed4d491a3803e41689a789fa2a4cd18d6ec64a5",
+      "sha256": "ca01377c485bec418076d38ee80166d32dc776d744f2553b835cba1e97a7abf6"
+    },
+    {
+      "path": "ckpts/tex_dec_next_dc_f16c32_fp16.json",
+      "size": 705,
+      "object": "e17107bef522e2aded7b3bc22ef421b57e16e779",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/tex_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948458812,
+      "object": "726b2552de2b71756fcd6490486c7ec38060b899",
+      "sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c"
+    },
+    {
+      "path": "ckpts/tex_enc_next_dc_f16c32_fp16.json",
+      "size": 676,
+      "object": "8d25691b034a51fc4bbbf8add93acbee46fbff93",
+      "sha256": null
+    },
+    {
+      "path": "ckpts/tex_enc_next_dc_f16c32_fp16.safetensors",
+      "size": 708797208,
+      "object": "2e8afd4167cee583819339824354ec0966fc5226",
+      "sha256": "dd109f75f84b90fa411554ed6b0e4a87f430841163156fc0ebda2ebdc4752493"
+    },
+    {
+      "path": "comfyui/ATTRIBUTION.md",
+      "size": 925,
+      "object": "9603d43065e4dc65097fc0bd805116354f58a249",
+      "sha256": null
+    },
+    {
+      "path": "comfyui/trellis_2_turbo_bf16.safetensors",
+      "size": 10338297744,
+      "object": "9596a725b1660d74d9bb8e6995fe8f8d311bc556",
+      "sha256": "99b455c4ce8a82e618db51b08a2d6d93a71888fe1fc4567b1925bc523a147a4a"
+    },
+    {
+      "path": "comfyui/trellis_2_turbo_int8_convrot.safetensors",
+      "size": 5253048176,
+      "object": "d6045553b29d9a0019021aea7a10d0b484ea8e48",
+      "sha256": "aa33744b0cea824bb9d3bf09e54f43fb4106b01d2308eeb9f0b1aa74dbb2526b"
+    },
+    {
+      "path": "pipeline.json",
+      "size": 4258,
+      "object": "2c0cb727e1f8a8654794770e1a429a68165d3f38",
+      "sha256": null
+    },
+    {
+      "path": "rc2_build_check.json",
+      "size": 2865,
+      "object": "027228434d66f9c5beb59eddd647a4964f611591",
+      "sha256": null
+    },
+    {
+      "path": "workflows/trellis2_turbo_fast_export_api.json",
+      "size": 5256,
+      "object": "b7a1374330894602394e44dad3128055f7f7285c",
+      "sha256": null
+    },
+    {
+      "path": "workflows/trellis2_turbo_stock_nodes_api.json",
+      "size": 6655,
+      "object": "c97fa3c701d501539b3d82abfa650dafee369f77",
+      "sha256": null
+    },
+    {
+      "path": "workflows/voyager_variations_refine_api.json",
+      "size": 2351,
+      "object": "16f2b64df6c148cf20d6374dc24736b9b611243c",
+      "sha256": null
+    }
+  ]
+}

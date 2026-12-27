@@ -1,0 +1,261 @@
+{
+  "b": {
+    "audit": {
+      "stage": "b",
+      "nodes": 10,
+      "links": 9,
+      "known_types": 8,
+      "inputs": 7,
+      "sinks": [
+        "17"
+      ],
+      "issues": [
+        {
+          "node": "17",
+          "code": "review",
+          "reason": "crf is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "17",
+          "code": "review",
+          "reason": "pix_fmt is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "17",
+          "code": "review",
+          "reason": "save_metadata is outside the static input list. Check runtime registration."
+        }
+      ],
+      "types": {
+        "1": "WanVideoModelLoader",
+        "2": "WanVideoVAELoader",
+        "3": "LoadWanVideoT5TextEncoder",
+        "10": "WanVideoBlockSwap",
+        "11": "WanVideoLoraSelect",
+        "12": "WanVideoTextEncode",
+        "14": "WanVideoEmptyEmbeds",
+        "15": "WanVideoSampler",
+        "16": "WanVideoDecode",
+        "17": "VHS_VideoCombine"
+      }
+    },
+    "notes": [
+      "Supplied the missing RIFLEx index at the disabled value of zero."
+    ]
+  },
+  "c": {
+    "audit": {
+      "stage": "c",
+      "nodes": 12,
+      "links": 15,
+      "known_types": 10,
+      "inputs": 5,
+      "sinks": [
+        "10"
+      ],
+      "issues": [
+        {
+          "node": "10",
+          "code": "review",
+          "reason": "crf is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "10",
+          "code": "review",
+          "reason": "pix_fmt is outside the static input list. Check runtime registration."
+        }
+      ],
+      "types": {
+        "1": "LoadImage",
+        "2": "DownloadAndLoadFramePackModel",
+        "3": "DualCLIPLoader",
+        "4": "VAELoader",
+        "5": "CLIPTextEncode",
+        "6": "FramePackFindNearestBucket",
+        "8": "FramePackSampler",
+        "9": "VAEDecodeTiled",
+        "10": "VHS_VideoCombine",
+        "20": "ImageScale",
+        "21": "VAEEncode",
+        "22": "CLIPTextEncode"
+      }
+    },
+    "notes": [
+      "Routed the bucket width and height into an image resize. The VAE takes that image, and the sampler takes its latent. The crop is centered. Added an empty negative prompt and the upstream sampler default. The original loader can fetch weights if executed."
+    ]
+  },
+  "d": {
+    "audit": {
+      "stage": "d",
+      "nodes": 12,
+      "links": 13,
+      "known_types": 11,
+      "inputs": 4,
+      "sinks": [
+        "10"
+      ],
+      "issues": [
+        {
+          "node": "10",
+          "code": "review",
+          "reason": "crf is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "10",
+          "code": "review",
+          "reason": "pix_fmt is outside the static input list. Check runtime registration."
+        }
+      ],
+      "types": {
+        "1": "LoadImage",
+        "2": "VHS_LoadAudioUpload",
+        "3": "DownloadAndLoadWav2VecModel",
+        "4": "WanVideoModelLoader",
+        "5": "WanVideoVAELoader",
+        "6": "WanVideoTextEncode",
+        "7": "MultiTalkWav2VecEmbeds",
+        "8": "WanVideoSampler",
+        "9": "WanVideoDecode",
+        "10": "VHS_VideoCombine",
+        "51": "LoadWanVideoT5TextEncoder",
+        "20": "WanVideoImageToVideoEncode"
+      }
+    },
+    "notes": [
+      "Reused the existing Stage B text encoder reference. Confirm local availability and compatible precision.",
+      "Connected the unused portrait through an image encoder to image_embeds. This short diagnostic uses 81 frames at the original rate and a provisional 512 × 768 canvas. The two frame counts must agree. This leaves the original narration input untouched. Check model compatibility and permissions before use."
+    ]
+  },
+  "e": {
+    "audit": {
+      "stage": "e",
+      "nodes": 13,
+      "links": 16,
+      "known_types": 11,
+      "inputs": 6,
+      "sinks": [
+        "9"
+      ],
+      "issues": [
+        {
+          "node": "9",
+          "code": "review",
+          "reason": "crf is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "9",
+          "code": "review",
+          "reason": "pix_fmt is outside the static input list. Check runtime registration."
+        }
+      ],
+      "types": {
+        "1": "CheckpointLoaderSimple",
+        "2": "CLIPLoader",
+        "3": "CLIPTextEncode",
+        "4": "CLIPTextEncode",
+        "5": "EmptyLTXVLatentVideo",
+        "6": "LTXVConditioning",
+        "7": "SamplerCustomAdvanced",
+        "8": "VAEDecode",
+        "9": "VHS_VideoCombine",
+        "20": "RandomNoise",
+        "21": "CFGGuider",
+        "22": "KSamplerSelect",
+        "23": "LTXVScheduler"
+      }
+    },
+    "notes": [
+      "Restored all five advanced-sampler inputs. Kept the original seed, text encoders, prompts, dimensions and frame rate. Set Euler, 30 steps and guidance 3 from the reference LTXV example. This graph emits pictures only. There is no separate synchronized audio branch."
+    ]
+  },
+  "j": {
+    "audit": {
+      "stage": "j",
+      "nodes": 11,
+      "links": 10,
+      "known_types": 5,
+      "inputs": 5,
+      "sinks": [
+        "10"
+      ],
+      "issues": [
+        {
+          "node": "6",
+          "code": "unresolved",
+          "reason": "No exact class label in the sampled code or Manager mapping."
+        },
+        {
+          "node": "10",
+          "code": "review",
+          "reason": "crf is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "10",
+          "code": "review",
+          "reason": "pix_fmt is outside the static input list. Check runtime registration."
+        }
+      ],
+      "types": {
+        "1": "LoadImage",
+        "2": "LoadImage",
+        "3": "LoadImage",
+        "4": "WanVideoModelLoader",
+        "5": "WanVideoTextEncode",
+        "6": "StoryMemMemoryBank",
+        "7": "WanVideoSampler",
+        "8": "WanVideoVAELoader",
+        "9": "WanVideoDecode",
+        "10": "VHS_VideoCombine",
+        "51": "LoadWanVideoT5TextEncoder"
+      }
+    },
+    "notes": [
+      "Reused the existing Stage B text encoder reference. Confirm local availability and compatible precision.",
+      "Filled the sampler and decode defaults. A memory bank class is still unresolved. Its inputs cannot prove the generated shots share identity."
+    ]
+  },
+  "k": {
+    "audit": {
+      "stage": "k",
+      "nodes": 14,
+      "links": 20,
+      "known_types": 16,
+      "inputs": 5,
+      "sinks": [
+        "11"
+      ],
+      "issues": [
+        {
+          "node": "11",
+          "code": "review",
+          "reason": "crf is outside the static input list. Check runtime registration."
+        },
+        {
+          "node": "11",
+          "code": "review",
+          "reason": "pix_fmt is outside the static input list. Check runtime registration."
+        }
+      ],
+      "types": {
+        "1": "VHS_LoadVideo",
+        "2": "VHS_LoadVideo",
+        "3": "ColorMatch",
+        "4": "WanVideoModelLoader",
+        "5": "WanVideoTextEncode",
+        "6": "WanVideoVACEEncode",
+        "7": "WanVideoSampler",
+        "8": "WanVideoVAELoader",
+        "9": "WanVideoDecode",
+        "10": "RIFE VFI",
+        "11": "VHS_VideoCombine",
+        "51": "LoadWanVideoT5TextEncoder",
+        "20": "TLBridgeStrip",
+        "21": "TLTrimPadding"
+      }
+    },
+    "notes": [
+      "Reused the existing Stage B text encoder reference. Confirm local availability and compatible precision.",
+      "Built the actual overlap strip and gap mask from matched frame sizes. The 16 + 24 + 16 plan gets one tail pad for 57 frames. The extra frame is removed before interpolation. This is a bridge segment only. The source clips still need editing around it. The custom recycling flag is not carried over to the upstream VACE form."
+    ]
+  }
+}

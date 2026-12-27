@@ -1,0 +1,45 @@
+{
+  "id": "InvokeAI/pbr-material-maps",
+  "sha": "b7ca9ebc6e14688a69d41872d2b9c80ea453e8f0",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": null,
+  "author": "InvokeAI",
+  "createdAt": "2025-12-29T00:15:04.000Z",
+  "lastModified": "2025-12-29T00:18:27.000Z",
+  "checked": "2026-12-27T14:34:30.199165+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null,
+    "tags": null
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 258,
+      "object": "d10faf38d0517c34f3497ae9ea3b96c88d33dfbc",
+      "sha256": null
+    },
+    {
+      "path": "franken_map_generator.safetensors",
+      "size": 20047924,
+      "object": "4c34cd263dac1e8d2ab863a3d0832ba24e3dc5b6",
+      "sha256": "822b17707d7ac1af35e85f8f19ac98f11335ef5a09f9a40d2e06aa40d5d8b9e8"
+    },
+    {
+      "path": "normal_map_generator.safetensors",
+      "size": 20047924,
+      "object": "dc0698f5918819d2bfad585a519c7c4e65310ace",
+      "sha256": "c482d2bb15616851cc2afdb628f69d6593556bb03cb500949d7bad2020197840"
+    }
+  ]
+}

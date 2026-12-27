@@ -1,0 +1,59 @@
+{
+  "id": "stabilityai/stable-fast-3d",
+  "sha": "f0c9a8ffd62cb1bbc8a7a53c9f87a0be1b6be778",
+  "gated": "auto",
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": "image-to-3d",
+  "author": "stabilityai",
+  "createdAt": "2024-07-17T08:49:49.000Z",
+  "lastModified": "2025-04-08T16:31:08.000Z",
+  "checked": "2026-12-27T15:36:01.413646+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": "stabilityai-ai-community",
+    "license_link": "LICENSE.md",
+    "tags": [
+      "image-to-3d"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1564,
+      "object": "707007e9288b1ce56b330e5f63621130665426b7",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE.md",
+      "size": 11726,
+      "object": "b07f871a39b333819b9a986ac2dbb7f6fcb7a95e",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 5430,
+      "object": "95005aada2bb323518c3c64ee3d78d4f4f339dfb",
+      "sha256": null
+    },
+    {
+      "path": "config.yaml",
+      "size": 2405,
+      "object": "4a44aec5e6af76975afcaedae7e888b96412c832",
+      "sha256": null
+    },
+    {
+      "path": "model.safetensors",
+      "size": 4024289892,
+      "object": "d4d83a9c711ace2e5adccf27c7c5e386725acfe2",
+      "sha256": "a3416e1cf654e7d4f5e75f116cec2c3f0a14501a77d30c2f6068bbda178de388"
+    },
+    {
+      "path": "sf3d.gif",
+      "size": 2809667,
+      "object": "b4ff1ee65d392b420c9a30dbc6450ca241131673",
+      "sha256": "1d5dcb4fbe710e94c0fa70cc2c783d66e327222cb5e74839cfd003e619bc2e1d"
+    }
+  ]
+}

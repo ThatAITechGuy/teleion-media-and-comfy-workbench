@@ -1,0 +1,182 @@
+{
+  "schema_id": "comfyui_workflow_template.stage_b_wan_temporal_synthesis.v1",
+  "stage": "B_WAN_TEMPORAL_VIDEO_SYNTHESIS",
+  "description": "Headless ComfyUI API graph using Kijai ComfyUI-WanVideoWrapper + WanVideoBlockSwap + ComfyUI-VideoHelperSuite for Apache-2.0 Wan 2.1 / Wan 2.2 MoE FP8 vertical 9:16 cinema generation with optional motion/style LoRA.",
+  "vram_min_gb": 16,
+  "recommended_targets": [
+    "colab_a100_40gb",
+    "colab_g4_blackwell_96gb",
+    "aws_g5_xlarge_spot",
+    "aws_g6_2xlarge_spot"
+  ],
+  "required_custom_nodes": [
+    "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+    "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
+  ],
+  "injectable_parameters": {
+    "positive_prompt": [
+      "12",
+      "inputs",
+      "positive_prompt"
+    ],
+    "negative_prompt": [
+      "12",
+      "inputs",
+      "negative_prompt"
+    ],
+    "width": [
+      "14",
+      "inputs",
+      "width"
+    ],
+    "height": [
+      "14",
+      "inputs",
+      "height"
+    ],
+    "num_frames": [
+      "14",
+      "inputs",
+      "num_frames"
+    ],
+    "seed": [
+      "15",
+      "inputs",
+      "seed"
+    ],
+    "lora_name": [
+      "11",
+      "inputs",
+      "lora"
+    ]
+  },
+  "prompt": {
+    "1": {
+      "class_type": "WanVideoModelLoader",
+      "inputs": {
+        "model": "Wan2_1-T2V-1_3B_bf16.safetensors",
+        "base_precision": "bf16",
+        "quantization": "fp8_e4m3fn",
+        "load_device": "offload_device",
+        "attention_mode": "sdpa",
+        "block_swap_args": [
+          "10",
+          0
+        ],
+        "lora": [
+          "11",
+          0
+        ]
+      }
+    },
+    "2": {
+      "class_type": "WanVideoVAELoader",
+      "inputs": {
+        "model_name": "Wan2_1_VAE_bf16.safetensors",
+        "precision": "bf16"
+      }
+    },
+    "3": {
+      "class_type": "LoadWanVideoT5TextEncoder",
+      "inputs": {
+        "model_name": "umt5-xxl-enc-bf16.safetensors",
+        "precision": "bf16",
+        "load_device": "offload_device"
+      }
+    },
+    "10": {
+      "class_type": "WanVideoBlockSwap",
+      "inputs": {
+        "blocks_to_swap": 20,
+        "offload_img_emb": false,
+        "offload_txt_emb": false
+      }
+    },
+    "11": {
+      "class_type": "WanVideoLoraSelect",
+      "inputs": {
+        "lora": "none",
+        "strength": 0.8
+      }
+    },
+    "12": {
+      "class_type": "WanVideoTextEncode",
+      "inputs": {
+        "t5": [
+          "3",
+          0
+        ],
+        "positive_prompt": "Cinematic vertical 9:16 smooth slow-motion camera move through glowing midnight neon reflections, shallow depth of field, rich film grain",
+        "negative_prompt": "static, blurred, overexposed, watermark, subtitles, deformed, worst quality"
+      }
+    },
+    "14": {
+      "class_type": "WanVideoEmptyEmbeds",
+      "inputs": {
+        "width": 480,
+        "height": 832,
+        "num_frames": 81
+      }
+    },
+    "15": {
+      "class_type": "WanVideoSampler",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "image_embeds": [
+          "14",
+          0
+        ],
+        "text_embeds": [
+          "12",
+          0
+        ],
+        "steps": 30,
+        "cfg": 5.5,
+        "shift": 5,
+        "seed": 9101,
+        "force_offload": true,
+        "scheduler": "unipc",
+        "riflex_freq_index": 0
+      }
+    },
+    "16": {
+      "class_type": "WanVideoDecode",
+      "inputs": {
+        "vae": [
+          "2",
+          0
+        ],
+        "samples": [
+          "15",
+          0
+        ],
+        "enable_vae_tiling": true,
+        "tile_x": 272,
+        "tile_y": 272,
+        "tile_stride_x": 144,
+        "tile_stride_y": 128
+      }
+    },
+    "17": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "16",
+          0
+        ],
+        "frame_rate": 16,
+        "loop_count": 0,
+        "filename_prefix": "stage_b_wan_cinema",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "save_metadata": true,
+        "pingpong": false,
+        "save_output": true
+      }
+    }
+  }
+}

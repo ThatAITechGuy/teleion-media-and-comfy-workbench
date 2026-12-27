@@ -1,0 +1,227 @@
+{
+  "id": "huawei-bayerlab/marigold-v2-0",
+  "sha": "cdf9810fb690886391a63aec012b5f501064fb0d",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": "depth-estimation",
+  "author": "huawei-bayerlab",
+  "createdAt": "2026-08-27T22:54:40.000Z",
+  "lastModified": "2026-09-13T17:02:10.000Z",
+  "checked": "2026-12-27T14:43:25.789107+00:00",
+  "metadata": {
+    "base_model": "Qwen/Qwen-Image-Edit-2509",
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "monocular-depth-estimation",
+      "surface-normal-estimation",
+      "albedo-estimation",
+      "dense-prediction",
+      "diffusion-transformer",
+      "qwen-image-edit",
+      "lora"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1688,
+      "object": "b8d08a1d4a4b22daded95e8d754843a217b45a7a",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 11357,
+      "object": "f0208a06fc4029c6dd94422d148d5e1438f3ac56",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 7753,
+      "object": "7179bab0f9175bce63382fdb769b28456ade56f2",
+      "sha256": null
+    },
+    {
+      "path": "albedo/trainables.safetensors",
+      "size": 1853909694,
+      "object": "602d22065085bd8583f3ea00147697a12eb95073",
+      "sha256": "dd955f940becbadb0cf854f51608ed8febec0636891467c05060bc44129d2503"
+    },
+    {
+      "path": "assets/images/teaser.webp",
+      "size": 1891770,
+      "object": "44c7aa0a7db3aa02c4b48c8202123fcd23b5a7d6",
+      "sha256": "da03c6bfa6096b007543cd81385d9fe32bf018cb249d04b0928d3a36335b804b"
+    },
+    {
+      "path": "assets/paper/Marigold V2.pdf",
+      "size": 47823485,
+      "object": "ea81cc6f15882286f01dc1e58c91bdc7ab0fb778",
+      "sha256": "d5f2683d8e345d412d88a30430be3c9775617865319d79186ef4a7850592713a"
+    },
+    {
+      "path": "assets/shields/code.svg",
+      "size": 4731,
+      "object": "f71648fcba462937775237756e153f4922e20bd6",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/demo.svg",
+      "size": 7671,
+      "object": "ff0420c96d97352f8ecbefac2cdbbc909a4526ca",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/follow.svg",
+      "size": 4041,
+      "object": "5b6de11cdde7ee3a45764417934647c1ade1749a",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/modelscope-demo.svg",
+      "size": 1965,
+      "object": "6c5f64539a5242c324d7b86f1fc65371f2e9e5f7",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/modelscope-model.svg",
+      "size": 1970,
+      "object": "7596401f774aee4cb32a10b03644f31eaf54dcc4",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/modelscope-website.svg",
+      "size": 1980,
+      "object": "fff11c3c49f5d09a2b9cbf2f1cc62ec320d38897",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/paper.svg",
+      "size": 3771,
+      "object": "3dfc0677f7c5d1139201e6fcc4b24ce24807d759",
+      "sha256": null
+    },
+    {
+      "path": "assets/shields/website.svg",
+      "size": 3790,
+      "object": "a40ce44fc4da196705e1c6199cb5b011717c681d",
+      "sha256": null
+    },
+    {
+      "path": "depth/Disparity-base/trainables.safetensors",
+      "size": 1853909694,
+      "object": "c3b64713a92e525f1edcd3c8e6f4f19469942f6c",
+      "sha256": "00f2b06aeda7de20a2d3c4c51c353daceb7951dead91c49b84afb69ddc83794b"
+    },
+    {
+      "path": "depth/Disparity-layered/trainables.safetensors",
+      "size": 1853909694,
+      "object": "e0efb8f833563f8eb05d209030d5d75ef9d853d9",
+      "sha256": "6961313f5f1dd2a95bba2dbe1349f8565a32a36cafda2d0d90fd2d1eec3079f6"
+    },
+    {
+      "path": "depth/Log-layered/trainables.safetensors",
+      "size": 1853909694,
+      "object": "281d021ba12fc1597a0677036a76a41802f81403",
+      "sha256": "a2d9d01046efbd370bc176eea76241a646b471677acddb3e603e5aa91fb266a9"
+    },
+    {
+      "path": "depth/Log-stage1/trainables.safetensors",
+      "size": 1707305280,
+      "object": "3598142dd11c55603f3d7cae7acb8bb9b1c75b47",
+      "sha256": "f81ed1427ded526b393d7953ca8da43645499746240c2c96bd4178dd5c67881b"
+    },
+    {
+      "path": "depth/Log-stage2/trainables.safetensors",
+      "size": 1853909694,
+      "object": "0d30241ef1f19051351348355a3c69cc0e9323c7",
+      "sha256": "3edec69490ba8e8fdc8d63e130f93cb93f514360d415a22701250b2535056892"
+    },
+    {
+      "path": "depth/Uniform-base/trainables.safetensors",
+      "size": 1707305280,
+      "object": "7cf51163d615d78adf1f64b249e3aa1eceaddc70",
+      "sha256": "aa99ba7a0a6eeb7a0ab6f6784d3d9d3f9034540370f7726a20e3207a482d7fe7"
+    },
+    {
+      "path": "depth/Uniform-layered/trainables.safetensors",
+      "size": 1707305280,
+      "object": "ebc702b29529dcba0db1dc7c524b6380cd6d483b",
+      "sha256": "d94ab503811d51cca232acdb5636a8b2733675e2a2d992e63efc6e4ccba29be9"
+    },
+    {
+      "path": "manifest.json",
+      "size": 5579,
+      "object": "cfdfde9ae8b76721785b74ec5ad59ae63f44802e",
+      "sha256": null
+    },
+    {
+      "path": "normals/trainables.safetensors",
+      "size": 1853909694,
+      "object": "7d39aa1c2c5fa862040568692722c94c854ce7e9",
+      "sha256": "b98dfcafa8cf86cf042d8a8e615b8b1a7d7f17c939f1716954c1b57b1b4af15a"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_albedo_rgb_dummy512_prompt_embeds.pt",
+      "size": 2575339,
+      "object": "d46f0ed13abc3bed231406bb6b280bdd098b456e",
+      "sha256": "4a3aafb282ffff7f3b6f20aaa2b58d57f836bbcb5eb58e8ec55904bb45564863"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_albedo_rgb_dummy512_prompt_mask.pt",
+      "size": 4893,
+      "object": "fb9d2f7078d17804e079cf4714d6341d4b82ebb6",
+      "sha256": "f03b39976cd4d2a60e4262401c84c9fc324368dec3704d0cd00e9d471aa48df0"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_depth_prompt_embeds.pt",
+      "size": 2424713,
+      "object": "e65b0f9cae956f4e1befa880bd2fd7cb7f46b893",
+      "sha256": "538ed17d94a147e6a6367f4e63808eb51a75862ae42c464d5c7be48f9351e65a"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_depth_prompt_mask.pt",
+      "size": 4603,
+      "object": "28007ba63d87e83222989a4569b1128eac998eff",
+      "sha256": "14f2b5bc8d7ff44b20f9422a4c9117b831bd6dc8cc30679c19ac6cba7abf1aa0"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_depth_realimg512_prompt_embeds.pt",
+      "size": 19384278,
+      "object": "4d3b8eb8e2effeb6e6995ac16bc930592f9633c7",
+      "sha256": "ba752b582571d990c75ad6aac2a2eeb0cf04c2fe01b233b1675028eabf342a6d"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_depth_realimg512_prompt_mask.pt",
+      "size": 23624,
+      "object": "3def6617053b09cf63ce1125c5f4ee2838ee5415",
+      "sha256": "80973a6521f21a5a6faf6402cae185dafef840d91e654efbeb1097914e634798"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_depth_realimg_prompt_embeds.pt",
+      "size": 931153857,
+      "object": "1deb196e126f4228b11d8750b3af65846054e6d7",
+      "sha256": "99d48447682cda53872ea2c7d166a35eef9b7a7639e55670471b09adfffc0764"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_depth_realimg_prompt_mask.pt",
+      "size": 1041203,
+      "object": "e6c7c3cc3b1cf8cc758d4187f304409224981eba",
+      "sha256": "45c8724539609c7eeba61f1196c0de38599a0dc83c540c7193112a3808eeffe1"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_normals_dummy512_prompt_embeds.pt",
+      "size": 2538995,
+      "object": "8c016b3dc1709f15703bc7d1651b640a18d18306",
+      "sha256": "411c502723f2aded4265bd9f3f7032bd9f861a317922628d2aaa82424f436217"
+    },
+    {
+      "path": "qwen_text_embeddings/qwen_edit_2509_qwen_normals_dummy512_prompt_mask.pt",
+      "size": 4329,
+      "object": "4b4211474a35aa5e35e27eafc00bd12400e333d6",
+      "sha256": "202dcf62ae9963730237226d8df893b0678338ece99a69ef0c9afa894524cd57"
+    }
+  ]
+}

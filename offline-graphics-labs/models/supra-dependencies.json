@@ -1,0 +1,68 @@
+[
+  {
+    "group": "qwen-base",
+    "model": "Qwen/Qwen-Image-2.1",
+    "revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+    "matched_paths": 24,
+    "matched_bytes": 33131614199,
+    "access": "No gate listed",
+    "card_terms": "qwen-research",
+    "link": "https://huggingface.co/Qwen/Qwen-Image-2.1/tree/d26bb61231c349cf6b7896fa83353113880e1ba3",
+    "checked": "2026-12-27"
+  },
+  {
+    "group": "geometry",
+    "model": "TencentARC/Pixal3D",
+    "revision": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+    "matched_paths": 10,
+    "matched_bytes": 17549435642,
+    "access": "No gate listed",
+    "card_terms": "mit",
+    "link": "https://huggingface.co/TencentARC/Pixal3D/tree/b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+    "checked": "2026-12-27"
+  },
+  {
+    "group": "moge2",
+    "model": "Ruicheng/moge-2-vitl-normal",
+    "revision": "cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+    "matched_paths": 2,
+    "matched_bytes": 1323815991,
+    "access": "No gate listed",
+    "card_terms": "mit",
+    "link": "https://huggingface.co/Ruicheng/moge-2-vitl-normal/tree/cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+    "checked": "2026-12-27"
+  },
+  {
+    "group": "dino",
+    "model": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+    "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+    "matched_paths": 5,
+    "matched_bytes": 1212583161,
+    "access": "manual",
+    "card_terms": "dinov3-license",
+    "link": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m/tree/ea8dc2863c51be0a264bab82070e3e8836b02d51",
+    "checked": "2026-12-27"
+  },
+  {
+    "group": "rmbg2",
+    "model": "briaai/RMBG-2.0",
+    "revision": "5df4c9c76d8170882c34f6986e848ee07fd0ba43",
+    "matched_paths": 6,
+    "matched_bytes": 884980745,
+    "access": "auto",
+    "card_terms": "bria-rmbg-2.0",
+    "link": "https://huggingface.co/briaai/RMBG-2.0/tree/5df4c9c76d8170882c34f6986e848ee07fd0ba43",
+    "checked": "2026-12-27"
+  },
+  {
+    "group": "vae",
+    "model": "microsoft/TRELLIS.2-4B",
+    "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+    "matched_paths": 8,
+    "matched_bytes": 3314546434,
+    "access": "No gate listed",
+    "card_terms": "mit",
+    "link": "https://huggingface.co/microsoft/TRELLIS.2-4B/tree/af44b45f2e35a493886929c6d786e563ec68364d",
+    "checked": "2026-12-27"
+  }
+]

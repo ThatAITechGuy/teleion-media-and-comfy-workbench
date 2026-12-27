@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "layout": "mirrored",
+      "mode": "regenerated",
+      "pairs": 100,
+      "over_two_deg": 0,
+      "maximum_degrees": 1e-06,
+      "largest_light_difference": 0.0
+    },
+    {
+      "layout": "mirrored",
+      "mode": "sign_lost",
+      "pairs": 100,
+      "over_two_deg": 98,
+      "maximum_degrees": 47.768199,
+      "largest_light_difference": 0.66332942
+    },
+    {
+      "layout": "control",
+      "mode": "regenerated",
+      "pairs": 100,
+      "over_two_deg": 0,
+      "maximum_degrees": 1e-06,
+      "largest_light_difference": 0.0
+    },
+    {
+      "layout": "control",
+      "mode": "sign_lost",
+      "pairs": 100,
+      "over_two_deg": 0,
+      "maximum_degrees": 1e-06,
+      "largest_light_difference": 0.0
+    }
+  ],
+  "files": {
+    "mirrored-authored.gltf": "8ce40288bb49b1d6e68db6a107b015052da9c83d3fda80e186edccaaeb6ee6c7",
+    "mirrored-derive.gltf": "c1035480a92eefda01f11b16a6700dd921097bb281279d751a85e917380aeab6",
+    "control-authored.gltf": "0ea732d5cd36a1fdfa66b94a3df96a1347ff81a07d68270a76a20972d17efbcd",
+    "control-derive.gltf": "60ed44bfb7b1f609a3d95ca90af54d582a247c43138ed02c18232fb36c43a038",
+    "errors.csv": "634311e61fd694058990fc386d7ac15b779fb0a63a574e5a3f7514c0f2b0955e",
+    "Normal.png": "f9e38e965035e8bafff1bdc4a68bb50647a0c24f2c32b488d32bf41f4949888d"
+  }
+}

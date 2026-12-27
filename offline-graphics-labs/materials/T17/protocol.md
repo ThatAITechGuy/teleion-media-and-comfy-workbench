@@ -1,0 +1,7 @@
+# T17 · What disappears when leaves shrink?
+
+Generate ten independent, deterministic synthetic masks from leaf-shaped distance functions with narrow stems, using four subpixels in each dimension. Each 256 × 256 source alpha field is quantized to 8 bits. Build six lower levels from 128 × 128 through 4 × 4 by unweighted 2 × 2 box averaging from the prior uncorrected floating-point level. Each output is rounded to the nearest 8-bit alpha with ties upward. A pixel passes if alpha is at least half, i.e. 128 or higher after quantization.
+
+Compare a unit scale with a single per-level multiplier on the same uncorrected input. Choose the attainable threshold count closest to the source passing fraction, preserving equal-valued texels as a group. Include 1 as a candidate and prefer it for equal error. Exclude the full-size source when computing the mean absolute difference in percentage points. Reject improvement if the corrected mean is not strictly lower on the 60 comparisons. Include fully opaque, fully transparent, thin isolated and checkerboard controls outside that mean. Verify each written mask at the fixed cutoff after decoding and repeat locally.
+
+This is an implementation of a coverage objective, not a test of any engine’s filter implementation. Pixel-center coverage neither establishes that a thin stem remains connected nor models the sampling footprint of all viewing angles. After the primary comparison, check a separate connectivity proxy using the number of surviving rows in the lower stem band. Keep a worsening counterexample where present.

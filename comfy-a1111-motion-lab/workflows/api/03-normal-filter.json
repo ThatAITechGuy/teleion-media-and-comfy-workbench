@@ -1,0 +1,70 @@
+{
+  "1": {
+    "class_type": "TLCalibration",
+    "inputs": {
+      "frames": 12,
+      "width": 320,
+      "height": 192
+    }
+  },
+  "2": {
+    "class_type": "TLMicroSurface",
+    "inputs": {
+      "normal": [
+        "1",
+        3
+      ],
+      "roughness": [
+        "1",
+        4
+      ],
+      "footprint": 4,
+      "compensation": 0.3
+    }
+  },
+  "3": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "TLMaskView",
+    "inputs": {
+      "plane": [
+        "2",
+        1
+      ]
+    }
+  },
+  "5": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "TLMaskView",
+    "inputs": {
+      "plane": [
+        "2",
+        2
+      ]
+    }
+  },
+  "7": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "6",
+        0
+      ]
+    }
+  }
+}

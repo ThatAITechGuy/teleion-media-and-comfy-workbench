@@ -1,0 +1,30 @@
+{
+  "video4": {
+    "url": "https://github.com/programmersd21/lazyframe/blob/dc2e58f873fcf508cf99589d8dce029af42739aa/LICENSE",
+    "sha": "17d4fabc378ec5373e74ddb3304d501c72de94da"
+  },
+  "caption12": {
+    "url": "https://github.com/ryanktomegah/cinecap/blob/747a2a5da1c94c84ca1a99fb0592cc973c56b6ca/LICENSE",
+    "sha": "b005e79503535a785417c771aca56ff85bc12529"
+  },
+  "caption10": {
+    "url": "https://github.com/zzgtylor/WordCut/blob/7f9b9855cbafa8c59b91cf670fbf5b51f239eddd/LICENSE",
+    "sha": "2cace48ab98ffd0c5217749c52e1466884ce3277"
+  },
+  "godot3": {
+    "url": "https://github.com/javimosch/opengrass/blob/b68e4cc9bc8465e8f5e96a14c892b2fa7aeeb094/LICENSE",
+    "sha": "d2e80a5e9e74981485972358eb995457837f25ae"
+  },
+  "godot12": {
+    "url": "https://github.com/rk042/godot-gpu-crowd-lab/blob/347cab23e48a7c3359c4230c0ac71aa54b20f35f/LICENSE",
+    "sha": "d13e149c6257c2873a57d49ab02052160b5fe6e7"
+  },
+  "graphics10": {
+    "url": "https://github.com/MaksZeD/motion-remix/blob/dea6de98b55d43e8f8a7d1185218c09515a3d387/LICENSE",
+    "sha": "33f3d7214653e16a1b14b7da99a8e4abdda57f25"
+  },
+  "rattle18": {
+    "url": "https://github.com/ay27/ratshade/blob/457524a3e6b6b1166ed4160fe4dcb8365a612b32/LICENSE",
+    "sha": "e965f251542e7b9c4e2cb8c36c3f604aa9516cbe"
+  }
+}

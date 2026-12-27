@@ -1,0 +1,111 @@
+{
+  "id": "supra3d/supra-tex",
+  "sha": "05aa7c6d794872059f7eeee22af8013f3f12f2eb",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": "image-to-3d",
+  "author": "supra3d",
+  "createdAt": "2026-10-15T07:02:42.000Z",
+  "lastModified": "2026-12-26T09:55:25.000Z",
+  "checked": "2026-12-27T14:34:32.326439+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": null,
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "3d",
+      "pbr",
+      "texture-generation",
+      "supra-tex",
+      "safetensors"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 50,
+      "object": "580d310c2d211aca166288a207e972ced9bb0100",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 2817,
+      "object": "2d51d095eaf9036e95d91fc60bf1a3d295fd9f1f",
+      "sha256": null
+    },
+    {
+      "path": "completion/LICENSE",
+      "size": 1075,
+      "object": "feee28f9d271ddfe8a581b5009f8353d43e80f96",
+      "sha256": null
+    },
+    {
+      "path": "completion/config.json",
+      "size": 7397,
+      "object": "7d6d3cdb7d5d9a43620a760a7f0c81cc67eaf7b6",
+      "sha256": null
+    },
+    {
+      "path": "completion/denoiser_step0030000.safetensors",
+      "size": 8379854048,
+      "object": "dbc271dbb09f59b16a042fedb47b546a16ffb6f2",
+      "sha256": "655cafd911e32c8e5fd6dae4bb453a381c232d87804208c746320d1671b998e5"
+    },
+    {
+      "path": "completion/model-00001-of-00002.safetensors",
+      "size": 4954334768,
+      "object": "e74ed8ecd4f139ae7b5a0e342dcd2aeac6bdc435",
+      "sha256": "124a85bc525be6501c3d0fb0a9c1706068d41c9fd3a89ba55736dc4a07181137"
+    },
+    {
+      "path": "completion/model-00002-of-00002.safetensors",
+      "size": 3425519056,
+      "object": "f386cc2d8fd8e1e12edeabb9aed699dabd425cf3",
+      "sha256": "79b3abf477ef97fd926411744c1869786cc1e1c27f302b2e6310f69ea77761ae"
+    },
+    {
+      "path": "completion/model.safetensors.index.json",
+      "size": 49259,
+      "object": "4ed35ebd049295f9364c90024bb47bc840dea81f",
+      "sha256": null
+    },
+    {
+      "path": "completion/partial_normalization.json",
+      "size": 1568,
+      "object": "3838f9a5fa9806c9d9e7096416d9b2b90c99128c",
+      "sha256": null
+    },
+    {
+      "path": "material/LICENSE",
+      "size": 7831,
+      "object": "13ae08d5a5828f508cf0e852b1b316c0c0bbb9b3",
+      "sha256": null
+    },
+    {
+      "path": "material/Notice",
+      "size": 486,
+      "object": "2544ed05f4835679c17e62f37a2fba7e0bce3938",
+      "sha256": null
+    },
+    {
+      "path": "material/adapter_config.json",
+      "size": 38207,
+      "object": "e3d37ff1bbb93ede59970d58f888d20efb1fd6b8",
+      "sha256": null
+    },
+    {
+      "path": "material/adapter_model.safetensors",
+      "size": 134251728,
+      "object": "5cde23b69090432257caf08ca410e576f761d9df",
+      "sha256": "0c72bdf761df27b6d9f260218c0e78bfefe7e70e71f797a3421a49beaec8ee8e"
+    },
+    {
+      "path": "pipeline.json",
+      "size": 2986,
+      "object": "6a1b9163c00413e037f684f4a866f5765824161d",
+      "sha256": null
+    }
+  ]
+}

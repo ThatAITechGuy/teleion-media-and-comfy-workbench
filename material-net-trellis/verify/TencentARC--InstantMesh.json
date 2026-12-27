@@ -1,0 +1,65 @@
+{
+  "id": "TencentARC/InstantMesh",
+  "sha": "b785b4ecfb6636ef34a08c748f96f6a5686244d0",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusers",
+  "pipeline_tag": "image-to-3d",
+  "author": "TencentARC",
+  "createdAt": "2024-04-10T13:16:45.000Z",
+  "lastModified": "2024-04-11T02:56:23.000Z",
+  "checked": "2026-12-27T15:36:07.609283+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "image-to-3d"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 1288,
+      "object": "de38061666e242bd240aaa3b4bc8e83eba4d9e0e",
+      "sha256": null
+    },
+    {
+      "path": "diffusion_pytorch_model.bin",
+      "size": 1732056502,
+      "object": "97e2160cc653d4a7663abbda96b9abe49f36679b",
+      "sha256": "9d78d78421d1feb6871d13e13e86ed8099628648d7d9c51ffca9015b7d5fa3c4"
+    },
+    {
+      "path": "instant_mesh_base.ckpt",
+      "size": 1253574354,
+      "object": "aea8090bedf908bbc1834132bc46f00eee769b7f",
+      "sha256": "22701cd25201d624ebb1568b93cf91b43a2c32006835c08fe73e1f3c9f6c44b5"
+    },
+    {
+      "path": "instant_mesh_large.ckpt",
+      "size": 1514818077,
+      "object": "ab38aebf588781e26ab92eb0e887cf93ecda649c",
+      "sha256": "329f7aae9b583fd7c1b27d0221463db7b808a03c48a1f7aa26649af6a03b91a1"
+    },
+    {
+      "path": "instant_nerf_base.ckpt",
+      "size": 1253151890,
+      "object": "7351b2f788e1508514656f49e692f2c6a0726979",
+      "sha256": "bcbfff8be8545f8206110f432afddedfb4311abc1146b843ab2bdb6678f8d9c9"
+    },
+    {
+      "path": "instant_nerf_large.ckpt",
+      "size": 1514088389,
+      "object": "26fa7d326022b2b7e896c3dd98290e0fe74af7b6",
+      "sha256": "530a344ea9b856e012492b9644ab73532ddf7c06d548f60c489e49a528322fb9"
+    }
+  ]
+}

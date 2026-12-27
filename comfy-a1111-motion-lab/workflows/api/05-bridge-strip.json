@@ -1,0 +1,84 @@
+{
+  "1": {
+    "class_type": "TLCalibration",
+    "inputs": {
+      "frames": 16,
+      "width": 320,
+      "height": 192
+    }
+  },
+  "2": {
+    "class_type": "TLAtmosphere",
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "distance": [
+        "1",
+        2
+      ],
+      "distance_scale": 110.0,
+      "extinction": 0.009,
+      "red": 0.73,
+      "green": 0.89,
+      "blue": 1.0,
+      "convention": "white far"
+    }
+  },
+  "3": {
+    "class_type": "TLBridgeStrip",
+    "inputs": {
+      "before": [
+        "1",
+        0
+      ],
+      "after": [
+        "2",
+        0
+      ],
+      "context_frames": 16,
+      "gap_frames": 24
+    }
+  },
+  "4": {
+    "class_type": "TLTrimPadding",
+    "inputs": {
+      "images": [
+        "3",
+        0
+      ],
+      "length": [
+        "3",
+        5
+      ]
+    }
+  },
+  "5": {
+    "class_type": "TLMaskView",
+    "inputs": {
+      "plane": [
+        "3",
+        1
+      ]
+    }
+  },
+  "6": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "4",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "5",
+        0
+      ]
+    }
+  }
+}

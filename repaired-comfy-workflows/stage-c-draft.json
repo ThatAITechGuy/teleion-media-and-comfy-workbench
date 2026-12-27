@@ -1,0 +1,201 @@
+{
+  "schema_id": "comfyui_workflow_template.stage_c_framepack_long_horizon_chain.v1",
+  "stage": "C_FRAMEPACK_O1_VRAM_LONG_HORIZON",
+  "description": "Headless ComfyUI API graph using Kijai ComfyUI-FramePackWrapper to animate a Stage-A keyframe portrait into 30s-120s continuous motion with O(1) constant VRAM footprint (~12-16 GB).",
+  "vram_min_gb": 12,
+  "recommended_targets": [
+    "colab_t4_16gb",
+    "colab_l4_24gb",
+    "aws_g5_xlarge_spot"
+  ],
+  "required_custom_nodes": [
+    "https://github.com/kijai/ComfyUI-FramePackWrapper",
+    "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
+  ],
+  "injectable_parameters": {
+    "keyframe_image": [
+      "1",
+      "inputs",
+      "image"
+    ],
+    "positive_prompt": [
+      "5",
+      "inputs",
+      "text"
+    ],
+    "total_second_length": [
+      "8",
+      "inputs",
+      "total_second_length"
+    ],
+    "seed": [
+      "8",
+      "inputs",
+      "seed"
+    ],
+    "negative_prompt": [
+      "22",
+      "inputs",
+      "text"
+    ]
+  },
+  "prompt": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "stage_a_keyframe_00001_.png"
+      }
+    },
+    "2": {
+      "class_type": "DownloadAndLoadFramePackModel",
+      "inputs": {
+        "model": "lllyasviel/FramePackI2V_HY",
+        "base_precision": "bf16",
+        "quantization": "fp8_e4m3fn",
+        "attention_mode": "sdpa"
+      }
+    },
+    "3": {
+      "class_type": "DualCLIPLoader",
+      "inputs": {
+        "clip_name1": "clip_l.safetensors",
+        "clip_name2": "llava_llama3_fp8_scaled.safetensors",
+        "type": "hunyuan_video"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "hunyuan_video_vae_bf16.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Subtle natural breathing motion, warm cinematic bokeh lights softly pulsing in background, gentle camera push-in, photorealistic cinema"
+      }
+    },
+    "6": {
+      "class_type": "FramePackFindNearestBucket",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "base_resolution": 640
+      }
+    },
+    "8": {
+      "class_type": "FramePackSampler",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "positive": [
+          "5",
+          0
+        ],
+        "start_latent": [
+          "21",
+          0
+        ],
+        "steps": 25,
+        "use_teacache": true,
+        "teacache_rel_l1_thresh": 0.15,
+        "cfg": 1,
+        "guidance_scale": 10,
+        "shift": 0,
+        "seed": 9201,
+        "latent_window_size": 9,
+        "total_second_length": 15,
+        "gpu_memory_preservation": 6,
+        "negative": [
+          "22",
+          0
+        ],
+        "sampler": "unipc_bh1"
+      }
+    },
+    "9": {
+      "class_type": "VAEDecodeTiled",
+      "inputs": {
+        "samples": [
+          "8",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ],
+        "tile_size": 256,
+        "overlap": 64,
+        "temporal_size": 64,
+        "temporal_overlap": 8
+      }
+    },
+    "10": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "frame_rate": 30,
+        "loop_count": 0,
+        "filename_prefix": "stage_c_framepack_long",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "save_output": true,
+        "pingpong": false
+      }
+    },
+    "20": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "1",
+          0
+        ],
+        "width": [
+          "6",
+          0
+        ],
+        "height": [
+          "6",
+          1
+        ],
+        "upscale_method": "lanczos",
+        "crop": "center"
+      }
+    },
+    "21": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "20",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "22": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": ""
+      }
+    }
+  }
+}

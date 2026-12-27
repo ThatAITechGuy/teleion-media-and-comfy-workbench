@@ -1,0 +1,86 @@
+{
+  "id": "apple/DepthPro2",
+  "sha": "b1c7c989d82feb6be85a1d09521e47de424afbfc",
+  "gated": false,
+  "private": false,
+  "library_name": "depth-pro-2",
+  "pipeline_tag": "depth-estimation",
+  "author": "apple",
+  "createdAt": "2026-11-03T16:55:03.000Z",
+  "lastModified": "2026-11-20T11:28:24.000Z",
+  "checked": "2026-12-27T14:34:14.172928+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": "apple-amlr",
+    "license_link": "https://github.com/apple-aiml-research/ml-depth-pro-2/blob/main/LICENSE_MODEL",
+    "tags": [
+      "depth-estimation",
+      "metric-depth",
+      "monocular-depth",
+      "video-depth"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 2036,
+      "object": "8d3c1b3a7bbcbed65d53e135a909d02705f13095",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 5815,
+      "object": "813ad18ca906a92d013a9c8fe332e5321e23d9e6",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 6877,
+      "object": "393a3c2fb86810691f94e7fbfb7f8f20f59ea62d",
+      "sha256": null
+    },
+    {
+      "path": "assets/hero-poster.jpg",
+      "size": 258786,
+      "object": "a6eb1888991dab72cf69dbf4e0eda0ef12b9639f",
+      "sha256": "a84b478e458997f7edca179eb73ae6179fd93d4613fb17ef51552791ad57e683"
+    },
+    {
+      "path": "assets/hero.mp4",
+      "size": 19092201,
+      "object": "14df84edd778ba564f856cf61fda70f3674a9235",
+      "sha256": "de9b022998c774145f15d9c1a307f092ea89178e274241144dbbd6b06cf38003"
+    },
+    {
+      "path": "assets/method-dark.png",
+      "size": 1406458,
+      "object": "36d628f202d480b69a788890ba9e8a8bcd307f8b",
+      "sha256": "e90bc63b52226c731ac4e30998c6bd801a90404cea87d4b19b1d635d4ac1f05d"
+    },
+    {
+      "path": "assets/method-light.png",
+      "size": 1406454,
+      "object": "bee8851f46cb708c6cfb2a553f592983d54d3bb0",
+      "sha256": "b14f1172ea43f7d1472a1ea3f66d5ca35213f3edbbc6f226da21d4042d0163df"
+    },
+    {
+      "path": "assets/teaser.jpg",
+      "size": 2590384,
+      "object": "d9ee7581333f2b527a41d110f5f911de6059053c",
+      "sha256": "5749bd76be8ab26451142fbb70d2bb09fbf45132bee132d6b28e65074b20ad50"
+    },
+    {
+      "path": "assets/tradeoff-dark.png",
+      "size": 144887,
+      "object": "6551b14ec042bf1179b1ccb38e65c3c8ba7fcb9d",
+      "sha256": "23c7e2ddc00e9e9ce414e230dad8a48661a770efa9443ba3f0e03be5bdf93754"
+    },
+    {
+      "path": "assets/tradeoff-light.png",
+      "size": 144737,
+      "object": "3d32e09a80a9f7c36874126a7ac706fc0165b83a",
+      "sha256": "c7ab808cfc784d61aa45b3e532b2f107e2609cc8e723cd15d035f9b6bc1a769c"
+    }
+  ]
+}

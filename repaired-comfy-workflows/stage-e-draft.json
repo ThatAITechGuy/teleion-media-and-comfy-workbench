@@ -1,0 +1,204 @@
+{
+  "schema_id": "comfyui_workflow_template.stage_e_ltx_audiovisual_cinema.v1",
+  "stage": "E_LTX_NATIVE_AUDIOVISUAL_CINEMA",
+  "description": "Headless ComfyUI API graph for Lightricks LTX-Video / LTX-2 fast single-pass cinema + synchronized audio/ambient synthesis.",
+  "vram_min_gb": 16,
+  "recommended_targets": [
+    "colab_l4_24gb",
+    "colab_a100_40gb",
+    "aws_g5_xlarge_spot"
+  ],
+  "required_custom_nodes": [
+    "https://github.com/Lightricks/ComfyUI-LTXVideo",
+    "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
+  ],
+  "injectable_parameters": {
+    "positive_prompt": [
+      "3",
+      "inputs",
+      "text"
+    ],
+    "negative_prompt": [
+      "4",
+      "inputs",
+      "text"
+    ],
+    "width": [
+      "5",
+      "inputs",
+      "width"
+    ],
+    "height": [
+      "5",
+      "inputs",
+      "height"
+    ],
+    "length": [
+      "5",
+      "inputs",
+      "length"
+    ],
+    "seed": [
+      "20",
+      "inputs",
+      "noise_seed"
+    ]
+  },
+  "prompt": {
+    "1": {
+      "class_type": "CheckpointLoaderSimple",
+      "inputs": {
+        "ckpt_name": "ltx-video-2b-v0.9.5.safetensors"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "t5xxl_fp8_e4m3fn.safetensors",
+        "type": "ltxv"
+      }
+    },
+    "3": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "text": "Smooth cinematic dolly shot moving forward through an atmospheric rain-lit urban canyon at midnight, shimmering neon puddles and drifting steam, 24fps film"
+      }
+    },
+    "4": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "text": "low quality, worst quality, deformed, jittery, flickering, watermark, subtitles"
+      }
+    },
+    "5": {
+      "class_type": "EmptyLTXVLatentVideo",
+      "inputs": {
+        "width": 512,
+        "height": 768,
+        "length": 97,
+        "batch_size": 1
+      }
+    },
+    "6": {
+      "class_type": "LTXVConditioning",
+      "inputs": {
+        "positive": [
+          "3",
+          0
+        ],
+        "negative": [
+          "4",
+          0
+        ],
+        "frame_rate": 24
+      }
+    },
+    "7": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "20",
+          0
+        ],
+        "guider": [
+          "21",
+          0
+        ],
+        "sampler": [
+          "22",
+          0
+        ],
+        "sigmas": [
+          "23",
+          0
+        ],
+        "latent_image": [
+          "5",
+          0
+        ]
+      }
+    },
+    "8": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "7",
+          0
+        ],
+        "vae": [
+          "1",
+          2
+        ]
+      }
+    },
+    "9": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "8",
+          0
+        ],
+        "frame_rate": 24,
+        "filename_prefix": "stage_e_ltx_cinema",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 18,
+        "save_output": true,
+        "loop_count": 0,
+        "pingpong": false
+      }
+    },
+    "20": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 9401
+      }
+    },
+    "21": {
+      "class_type": "CFGGuider",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "6",
+          1
+        ],
+        "cfg": 3.0
+      }
+    },
+    "22": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "euler"
+      }
+    },
+    "23": {
+      "class_type": "LTXVScheduler",
+      "inputs": {
+        "steps": 30,
+        "max_shift": 2.05,
+        "base_shift": 0.95,
+        "stretch": true,
+        "terminal": 0.1,
+        "latent": [
+          "5",
+          0
+        ]
+      }
+    }
+  }
+}

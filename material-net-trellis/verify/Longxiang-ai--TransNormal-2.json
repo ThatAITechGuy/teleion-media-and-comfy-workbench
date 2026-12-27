@@ -1,0 +1,90 @@
+{
+  "id": "Longxiang-ai/TransNormal-2",
+  "sha": "1f5db10959351a78719d285c0eb1b8f11b8a4df7",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": "image-to-image",
+  "author": "Longxiang-ai",
+  "createdAt": "2026-09-09T04:57:52.000Z",
+  "lastModified": "2026-09-09T13:47:45.000Z",
+  "checked": "2026-12-27T14:34:10.174848+00:00",
+  "metadata": {
+    "base_model": "black-forest-labs/FLUX.2-klein-base-9B",
+    "license": "other",
+    "license_name": "cc-by-nc-4.0-and-flux-non-commercial-2.1",
+    "license_link": "LICENSE",
+    "tags": [
+      "computer-vision",
+      "surface-normal-estimation",
+      "monocular-geometry-estimation",
+      "transparent-objects",
+      "rectified-flow",
+      "flux",
+      "lora",
+      "safetensors"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 50,
+      "object": "580d310c2d211aca166288a207e972ced9bb0100",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 1315,
+      "object": "9f6ce1ed26b9f8ad3dd75616dd7381cc249933e0",
+      "sha256": null
+    },
+    {
+      "path": "NOTICE",
+      "size": 986,
+      "object": "05c18e9d8d2c437ffac4ae029dbdc9023b867497",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 4218,
+      "object": "d803710e62cbbffe96d19c076e68529a8fec65a8",
+      "sha256": null
+    },
+    {
+      "path": "config.json",
+      "size": 546,
+      "object": "67675a9cc52f3bc4c95db6430ae08a8a1e864687",
+      "sha256": null
+    },
+    {
+      "path": "grm.safetensors",
+      "size": 793304,
+      "object": "628e12f39bd07340dfd7a4a65db737ffdb8dd27f",
+      "sha256": "e162acb0a68bf000f687fd1dcee96712d3ef8935021e5f8a4100d1e647b5596f"
+    },
+    {
+      "path": "lcm_normal.safetensors",
+      "size": 74280,
+      "object": "683b6d7bc109f5cf25d2735df0908d0033972580",
+      "sha256": "24f8f0da1ecf8628e8aee9742dc63f85a045afedf4985f9637b3f3ec4d6fa6d2"
+    },
+    {
+      "path": "licenses/CC-BY-NC-4.0.txt",
+      "size": 19347,
+      "object": "fe463e0f7888bbf8b82e42d55f5743508ddafb7e",
+      "sha256": null
+    },
+    {
+      "path": "licenses/FLUX-NON-COMMERCIAL.md",
+      "size": 18158,
+      "object": "f6eb422412c4d98986fa3671bb46363894f099bb",
+      "sha256": null
+    },
+    {
+      "path": "lora_core_predictor.safetensors",
+      "size": 1400934888,
+      "object": "2ba7117241fe91116c2ae08dbc78632a2241ece1",
+      "sha256": "90b17ed08b35269ecb81feb65546aad3892ab5d2c6b6e2dcb847154bedad181c"
+    }
+  ]
+}

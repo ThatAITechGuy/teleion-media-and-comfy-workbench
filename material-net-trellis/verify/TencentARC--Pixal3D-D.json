@@ -1,0 +1,153 @@
+{
+  "id": "TencentARC/Pixal3D-D",
+  "sha": "2317299ac1c39847c883584a2d479f4380f96258",
+  "gated": false,
+  "private": false,
+  "library_name": null,
+  "pipeline_tag": null,
+  "author": "TencentARC",
+  "createdAt": "2026-05-01T08:27:55.000Z",
+  "lastModified": "2026-05-01T09:01:12.000Z",
+  "checked": "2026-12-27T16:27:40.357059+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "mit",
+    "license_name": null,
+    "license_link": null,
+    "tags": null
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 24,
+      "object": "7be5fc7f47d5db027d120b8024982df93db95b74",
+      "sha256": null
+    },
+    {
+      "path": "dense/conditioner/config.json",
+      "size": 236,
+      "object": "a39b33a428d8104f33ffdf25b63085967bfe3211",
+      "sha256": null
+    },
+    {
+      "path": "dense/dit/config.json",
+      "size": 468,
+      "object": "4cd3e7c99a465d7bb618d422f41186a47e140eda",
+      "sha256": null
+    },
+    {
+      "path": "dense/dit/model.safetensors",
+      "size": 2239009440,
+      "object": "6fb820107443c96066f9094da7ea9cd5eb96f5a4",
+      "sha256": "f9a4a6c34d6caa6272d63554f4d109e405c541c28efe49799590bf170eff47a2"
+    },
+    {
+      "path": "dense/scale_init/config.json",
+      "size": 468,
+      "object": "4cd3e7c99a465d7bb618d422f41186a47e140eda",
+      "sha256": null
+    },
+    {
+      "path": "dense/scale_init/model.safetensors",
+      "size": 2239009440,
+      "object": "39c5a2859685bedc479b0c8891a71effbba7a486",
+      "sha256": "44eb629776b719fed975ba3e3bc11ce152b74359fd33d54834a322e7d90b445a"
+    },
+    {
+      "path": "dense/scheduler/config.json",
+      "size": 158,
+      "object": "8e020d117bd4bd02ab35f9740a3077af0cef9ca5",
+      "sha256": null
+    },
+    {
+      "path": "dense/vae/config.json",
+      "size": 508,
+      "object": "0e8d4be65a4d48d19135ef2723663f16c6c78ca8",
+      "sha256": null
+    },
+    {
+      "path": "dense/vae/model.safetensors",
+      "size": 386095442,
+      "object": "610893572d1f3666cfebe66e8fcedd5c6f216394",
+      "sha256": "b021bed4b53558e059f6bcd0b09be974a88715cf59975900ca5bd072c7e198ca"
+    },
+    {
+      "path": "sparse1024/conditioner/config.json",
+      "size": 290,
+      "object": "0cda02d876e78328e8a2dbd357a90f7bee2e48a9",
+      "sha256": null
+    },
+    {
+      "path": "sparse1024/dit/config.json",
+      "size": 638,
+      "object": "b3d06b421b4999469bcfabd7ac6cf28a3141c2bf",
+      "sha256": null
+    },
+    {
+      "path": "sparse1024/dit/model.safetensors",
+      "size": 2080445392,
+      "object": "2df7edffcdfadfb1443ad0fcae8667818c5ff53d",
+      "sha256": "a6fdd929d99b69292fbd958da46a5269073e758cdeceb637e8b992b779c25ad9"
+    },
+    {
+      "path": "sparse1024/scheduler/config.json",
+      "size": 158,
+      "object": "f9aea9790cc9f438d65d96216b4dd481ac1191e2",
+      "sha256": null
+    },
+    {
+      "path": "sparse1024/vae/config.json",
+      "size": 509,
+      "object": "7cf580ee421d2ac8fdcb7edc8253e13b1f22d674",
+      "sha256": null
+    },
+    {
+      "path": "sparse1024/vae/model.safetensors",
+      "size": 151508788,
+      "object": "ed006740ef6e2d629db7e6fd3b2bbb0c483e325f",
+      "sha256": "a107525c430b4a72bc8ff70092a8b33b9e60925f0dddda445f4176731bbecee2"
+    },
+    {
+      "path": "sparse512/conditioner/config.json",
+      "size": 289,
+      "object": "e3c0e421ca06511c178320aa1fb6bda8b325bb22",
+      "sha256": null
+    },
+    {
+      "path": "sparse512/dit/config.json",
+      "size": 636,
+      "object": "ee3da31b51b86b99eb96ac4cc488c53b1118950a",
+      "sha256": null
+    },
+    {
+      "path": "sparse512/dit/model.safetensors",
+      "size": 2080445392,
+      "object": "28122bfb0734d611c6df0cfe48732c4f130d468a",
+      "sha256": "0290082d7b3d4acd788f51e78279ec98448d2dfd45fcde68dc173874f9ef13b3"
+    },
+    {
+      "path": "sparse512/scheduler/config.json",
+      "size": 158,
+      "object": "8e020d117bd4bd02ab35f9740a3077af0cef9ca5",
+      "sha256": null
+    },
+    {
+      "path": "sparse512/vae/config.json",
+      "size": 489,
+      "object": "e717142dc06bc28d074996dee6f6c0c9c56293b6",
+      "sha256": null
+    },
+    {
+      "path": "sparse512/vae/model.safetensors",
+      "size": 151508788,
+      "object": "6def7d21e60fd3e5a10c1aa0c9b545b8ba6b6506",
+      "sha256": "cfae966e1485e4ffbec80c9bbfa1eb0c04f8f8ad8f6e8f74aaff5193a88d6d85"
+    }
+  ]
+}

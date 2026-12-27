@@ -1,0 +1,141 @@
+{
+  "id": "apple/DepthPro2-coreml",
+  "sha": "4e607a682f993bbf95035054fc78ba9ffc81faf2",
+  "gated": false,
+  "private": false,
+  "library_name": "coreml",
+  "pipeline_tag": "depth-estimation",
+  "author": "apple",
+  "createdAt": "2026-11-09T23:49:42.000Z",
+  "lastModified": "2026-11-20T12:27:16.000Z",
+  "checked": "2026-12-27T16:27:34.181565+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": "apple-amlr",
+    "license_link": "https://github.com/apple-aiml-research/ml-depth-pro-2/blob/main/LICENSE_MODEL",
+    "tags": [
+      "depth-estimation",
+      "metric-depth",
+      "monocular-depth",
+      "video-depth",
+      "coreml"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 5815,
+      "object": "813ad18ca906a92d013a9c8fe332e5321e23d9e6",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 5597,
+      "object": "7728d05ab43e7c65495b764502dacf3cc4289821",
+      "sha256": null
+    },
+    {
+      "path": "depthpro2-b_w4.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 1516748,
+      "object": "c304ae1e65dd5c7e26094d767d053e6d8030ce7a",
+      "sha256": "b322cf6d7773bc3e7b79c56072d09a4ac8ad0ffc38262f34a27b1dace4e064a6"
+    },
+    {
+      "path": "depthpro2-b_w4.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 195845120,
+      "object": "3d55aa064dd0be80cd3180b3fc52d4f8a5d33372",
+      "sha256": "6f47f78fcc7054239bd1f9653b82179e622b0adff0c30877b495f62bf56c37bc"
+    },
+    {
+      "path": "depthpro2-b_w4.mlpackage/Manifest.json",
+      "size": 617,
+      "object": "e4a9f113801200578a292a6dee5f22056b0d810c",
+      "sha256": null
+    },
+    {
+      "path": "depthpro2-fov_512x896.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 195323,
+      "object": "2bfa0419b38f5d2f78cd76d021a8f400ecd8f9cd",
+      "sha256": "24599846e18fb7593dc5034fae811e56f79bb6310eb57ed63a96bae768b9e862"
+    },
+    {
+      "path": "depthpro2-fov_512x896.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 95201984,
+      "object": "c01945c88a4b7aa8202672a6cfdcb33200058840",
+      "sha256": "1d95a062127b46b7d81d393aac28d58b9dec03f5535409267ee32a14ccf984f5"
+    },
+    {
+      "path": "depthpro2-fov_512x896.mlpackage/Manifest.json",
+      "size": 617,
+      "object": "18fdae28ec5193fca2e26f280a28112418c50b55",
+      "sha256": null
+    },
+    {
+      "path": "depthpro2-fov_512x896.mlpackage/executorch_debug_handle_mapping.json",
+      "size": 204688,
+      "object": "67d3b9988b93a25e8338ff26a7dd3c686ff7338f",
+      "sha256": null
+    },
+    {
+      "path": "depthpro2-h_w4.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 3578548,
+      "object": "dcd315fcec3d499fc605a3f552d4fd6e7ddce071",
+      "sha256": "5c841cde5136756603844f1dff3499bc0cd0735c358eecad87d8986de0e8893d"
+    },
+    {
+      "path": "depthpro2-h_w4.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 1747059840,
+      "object": "8ca0a43e44257d1bac7925376f4ee9be3247de1f",
+      "sha256": "7041d5a065be71dda759f7867f9b6e9df9237c85a5528ea9c5ca0da314271761"
+    },
+    {
+      "path": "depthpro2-h_w4.mlpackage/Manifest.json",
+      "size": 617,
+      "object": "abb0aeb63c21ab898bf9184ef0daff557e3cd297",
+      "sha256": null
+    },
+    {
+      "path": "depthpro2-l_w4.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 2660607,
+      "object": "4f111a8ed0e7b827c6740b1a6f6013053802ea6d",
+      "sha256": "cb084089632aac4f2bada9f11a7360983b1c44f8ff6d29308a16ac276d44e2d6"
+    },
+    {
+      "path": "depthpro2-l_w4.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 929862208,
+      "object": "7aa366e2ac8f856ff17952a2fed7cae66ff7664e",
+      "sha256": "04d9c145465a3a712cdfa5a4b2b92a15b1380eb63f3cc2c7e2fecdc5272a8fc6"
+    },
+    {
+      "path": "depthpro2-l_w4.mlpackage/Manifest.json",
+      "size": 617,
+      "object": "851bf404ffce5d59e0227c9a9785b50dcf1f58f3",
+      "sha256": null
+    },
+    {
+      "path": "depthpro2-s_w4.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 1515717,
+      "object": "66cfe83c3d4b2a830364d7a771213fd1b8ab6173",
+      "sha256": "ebd01de2bc689c93fd51c6d7f3495eb65f1d31e2de8a6c0435eedc5ceee1ea8f"
+    },
+    {
+      "path": "depthpro2-s_w4.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 51437056,
+      "object": "4bd4749798a7fb064bb919a2960c5c216b599a62",
+      "sha256": "24b741e5608cbdd99bc2b26d4925c410b2d415637c36b1c0b51050af9c9be1db"
+    },
+    {
+      "path": "depthpro2-s_w4.mlpackage/Manifest.json",
+      "size": 617,
+      "object": "27ba0911a129054e9804ae104869034d6817360f",
+      "sha256": null
+    }
+  ]
+}

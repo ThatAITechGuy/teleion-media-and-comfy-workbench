@@ -1,0 +1,82 @@
+{
+  "1": {
+    "class_type": "TLCalibration",
+    "inputs": {
+      "frames": 12,
+      "width": 320,
+      "height": 192
+    }
+  },
+  "2": {
+    "class_type": "TLEdgeBand",
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "mask": [
+        "1",
+        1
+      ],
+      "distance": [
+        "1",
+        2
+      ],
+      "width": 5,
+      "strength": 0.94
+    }
+  },
+  "3": {
+    "class_type": "TLAtmosphere",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "distance": [
+        "1",
+        2
+      ],
+      "distance_scale": 70.0,
+      "extinction": 0.017,
+      "red": 0.8,
+      "green": 0.87,
+      "blue": 0.97,
+      "convention": "white far"
+    }
+  },
+  "4": {
+    "class_type": "TLEditHistory",
+    "inputs": {
+      "source": [
+        "1",
+        0
+      ],
+      "edited": [
+        "3",
+        0
+      ],
+      "history": 0.28,
+      "cuts": "6"
+    }
+  },
+  "5": {
+    "class_type": "TLContactSheet",
+    "inputs": {
+      "images": [
+        "4",
+        0
+      ],
+      "columns": 4
+    }
+  },
+  "6": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "5",
+        0
+      ]
+    }
+  }
+}

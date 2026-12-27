@@ -1,0 +1,56 @@
+{
+  "1": {
+    "class_type": "TLCalibration",
+    "inputs": {
+      "frames": 12,
+      "width": 320,
+      "height": 192
+    }
+  },
+  "2": {
+    "class_type": "TLShotNoise",
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ],
+      "mode": "transport",
+      "noise_key": 37061,
+      "correlation": 0.95,
+      "cuts": "6"
+    }
+  },
+  "3": {
+    "class_type": "TLNoisePreview",
+    "inputs": {
+      "noise": [
+        "2",
+        0
+      ],
+      "guides": [
+        "1",
+        0
+      ],
+      "downsample": 8
+    }
+  },
+  "4": {
+    "class_type": "TLContactSheet",
+    "inputs": {
+      "images": [
+        "3",
+        0
+      ],
+      "columns": 4
+    }
+  },
+  "5": {
+    "class_type": "PreviewImage",
+    "inputs": {
+      "images": [
+        "4",
+        0
+      ]
+    }
+  }
+}

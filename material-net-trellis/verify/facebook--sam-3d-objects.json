@@ -1,0 +1,209 @@
+{
+  "id": "facebook/sam-3d-objects",
+  "sha": "2e73555018d2741ccd486e56c24fac41155a1dc6",
+  "gated": "manual",
+  "private": false,
+  "library_name": "sam-3d-objects",
+  "pipeline_tag": null,
+  "author": "facebook",
+  "createdAt": "2025-10-06T19:56:56.000Z",
+  "lastModified": "2026-06-12T07:06:03.000Z",
+  "checked": "2026-12-27T15:36:03.421195+00:00",
+  "metadata": {
+    "base_model": null,
+    "license": "other",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "3d-generation"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1839,
+      "object": "afd53ab6f7ddc3c0d4232c8113f7e7b176fb8a96",
+      "sha256": null
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size": 3536,
+      "object": "cf9dc244896688c330dba81d06f2cfc5568d7aea",
+      "sha256": null
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 1447,
+      "object": "f853448d128c8e64ab1446451f92c014e5a4ba3d",
+      "sha256": null
+    },
+    {
+      "path": "LICENSE",
+      "size": 8204,
+      "object": "e58d758cc3d92e6d1a57b52f7e4d203d02a67e98",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 7708,
+      "object": "b3278b36146d96331f98cb8b2a1ed30e89f76aab",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/pipeline.yaml",
+      "size": 3548,
+      "object": "0703a2eb4045418f1d6e38053712105d03f90d88",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/slat_decoder_gs.ckpt",
+      "size": 171476155,
+      "object": "5a36371eaa8b504f6d3210fdf00ac8e8d72683bc",
+      "sha256": "f8077c36a06eaf890dd93cda1937411f793dea1eb80b3dd9329f2038ba84a111"
+    },
+    {
+      "path": "checkpoints/slat_decoder_gs.yaml",
+      "size": 576,
+      "object": "10683b1bd592e1db70eb7070a3365b536ad0ba9e",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/slat_decoder_gs_4.ckpt",
+      "size": 170269801,
+      "object": "f59fba1a23cf9a1ad7835b0f622e71fe01e4a2f6",
+      "sha256": "731a0eceaa47945b52aa27f650d695b2aea9cc70945751e5609e5cb5b49f0186"
+    },
+    {
+      "path": "checkpoints/slat_decoder_gs_4.yaml",
+      "size": 575,
+      "object": "ef89609e6f0cf5a12398a5d5f000687bf6693916",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/slat_decoder_mesh.ckpt",
+      "size": 363726862,
+      "object": "49b72a3de8080e4980438f492dd941eca96ccf67",
+      "sha256": "85907b37b67d8ce5b099a96629bdcfbd873eb407dee6b3aa9a75deb15038db33"
+    },
+    {
+      "path": "checkpoints/slat_decoder_mesh.pt",
+      "size": 363728714,
+      "object": "4767af85b40f027dcd1f6059522f1be1e4cbe3fa",
+      "sha256": "93333fcd57a3e36ded0b3bca6969e05ce2b35142029dadab514f41df46d2f985"
+    },
+    {
+      "path": "checkpoints/slat_decoder_mesh.yaml",
+      "size": 300,
+      "object": "74735a4b9ba1fbd76b8d1a56f27b6ebe63aeafc9",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/slat_encoder.ckpt",
+      "size": 173263986,
+      "object": "461b1c82487670b9e16080774460f55db27dd592",
+      "sha256": "6485623145535f42c8afa4cbb68ab9953e54e2f0c1cb1eaf95dcb41051e10181"
+    },
+    {
+      "path": "checkpoints/slat_encoder.yaml",
+      "size": 268,
+      "object": "595fe5c60af4398e7b5ebbcec7b954364b51ae56",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/slat_generator.ckpt",
+      "size": 4906537684,
+      "object": "105cb187b9ec704ac254e17a5190c16e2be84317",
+      "sha256": "91529bde8e7daa12d09618a66c319e3a5a6398db6b23b958cedcb1c3f28faabb"
+    },
+    {
+      "path": "checkpoints/slat_generator.yaml",
+      "size": 1986,
+      "object": "859964b5e87666122a7137f6dc9934444d6182ca",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/ss_decoder.ckpt",
+      "size": 147609242,
+      "object": "e9a1a9fc9e881163b78b4033dc4d7ca3d7b4014d",
+      "sha256": "6dac1cd7b7fda5a38e0614fadae441f1794f80e39ea2981f1ac8aff0a7e99340"
+    },
+    {
+      "path": "checkpoints/ss_decoder.yaml",
+      "size": 244,
+      "object": "7982f7ff6cdb4bebcad49404ba03476fa69f4c6b",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/ss_encoder.ckpt",
+      "size": 119085402,
+      "object": "67a98d185878ea83fa256401d407d7a4d66dcb42",
+      "sha256": "dcc47810ac568b11fe6e4821ea1c8d6b960dfbda3e5f68e94c19f44b3bf9e83b"
+    },
+    {
+      "path": "checkpoints/ss_encoder.safetensors",
+      "size": 0,
+      "object": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/ss_encoder.yaml",
+      "size": 231,
+      "object": "2a882b6ecbc1ba38853303eef3b79f8151303361",
+      "sha256": null
+    },
+    {
+      "path": "checkpoints/ss_generator.ckpt",
+      "size": 6690136964,
+      "object": "22fb7b40c378df44e3736a763c9a764fde8fe1ed",
+      "sha256": "225f40479e4cff4f39d6fa14c55be3abad1475bf55b61af3bec1e19ed2f6c146"
+    },
+    {
+      "path": "checkpoints/ss_generator.yaml",
+      "size": 5076,
+      "object": "35df0ea780c4c6f6eaf490c1a828ad054d4f9f0b",
+      "sha256": null
+    },
+    {
+      "path": "doc/arch.png",
+      "size": 276423,
+      "object": "33fe32eab3fbc3c2888e84b3c1e83cc3a005a6fa",
+      "sha256": "59468933f3e24dfe37d286db290d8af1c5d027cd3f105f9f05049ec83a42152f"
+    },
+    {
+      "path": "doc/arrow.png",
+      "size": 10468,
+      "object": "a13f5a041a64268e1aed6d13f6670b8a3d3d428a",
+      "sha256": null
+    },
+    {
+      "path": "doc/intro.png",
+      "size": 782621,
+      "object": "2ec8da8d17cf5b656266031c0ed4619da02ee3c2",
+      "sha256": "f0dc7f15c24357a15a988623ed22b366393af7205b1ca6b5d3e15a84f7bfbfa3"
+    },
+    {
+      "path": "doc/kidsroom.png",
+      "size": 24154851,
+      "object": "104bfa0da684a877883d0d61da1f555d48e23d7f",
+      "sha256": "72785412200dcb9f5c6bc4eaa3018172293f67836627708e6bce78150109af15"
+    },
+    {
+      "path": "doc/kidsroom_transparent.gif",
+      "size": 7769835,
+      "object": "31dcce66e5400929a450aadcf6d7ea4d665f8f65",
+      "sha256": "9b40aa1bf732c91c87dc68ebbe29be67117822dba29f74896bacfbf5e453a678"
+    },
+    {
+      "path": "doc/teddy-3d.gif",
+      "size": 28323562,
+      "object": "539481ead8dbc8870a9dcc34a8773059c404f461",
+      "sha256": "09ef5d3f5c4eff3954653a9d36cbbd1f3ffb46e22b3f87f32251649903d95f83"
+    },
+    {
+      "path": "doc/teddy.png",
+      "size": 243400,
+      "object": "80ddef6769aa1f9cb21f0f4b36644ea6089cbb25",
+      "sha256": "8ef6ae920908be815f168ec9fd68bdc501f3c00d62d1744075386b4a2a86df00"
+    }
+  ]
+}

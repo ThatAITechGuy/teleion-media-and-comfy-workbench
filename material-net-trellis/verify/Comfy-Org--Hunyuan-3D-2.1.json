@@ -1,0 +1,44 @@
+{
+  "id": "Comfy-Org/Hunyuan-3D-2.1",
+  "sha": "d28dcff0eb85a3740955e24cb1d53def66591278",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusion-single-file",
+  "pipeline_tag": "image-to-3d",
+  "author": "Comfy-Org",
+  "createdAt": "2025-09-05T02:20:34.000Z",
+  "lastModified": "2026-10-28T02:50:17.000Z",
+  "checked": "2026-12-27T15:35:57.373804+00:00",
+  "metadata": {
+    "base_model": [
+      "tencent/Hunyuan3D-2.1"
+    ],
+    "license": "other",
+    "license_name": "tencent-hunyuan-community",
+    "license_link": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE",
+    "tags": [
+      "comfyui",
+      "diffusion-single-file"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 1399,
+      "object": "e60f0449f9a5fd7662047e97b5c7a3193c2cbf77",
+      "sha256": null
+    },
+    {
+      "path": "hunyuan_3d_v2.1.safetensors",
+      "size": 7365943290,
+      "object": "2743b479f95e51df0989ddcc90d9da3c5c67061c",
+      "sha256": "5f21e98a6cb99b13b5e224abaee33929570fff7af2b6a0060001559a04ba9d72"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# T09 · One building across 180 degrees
+
+The test targets the antimeridian at 180° longitude. The international date line can depart from this meridian. All footprints are invented. No addresses, imagery, surveys or occupied buildings are used.
+
+Use five small synthetic footprints with known unwrapped coordinates. A rectangular storehouse, an oblique shed, a courtyard, a concave C and a high-latitude angled building with an off-centre void must all cross 180°. Controls include an ordinary building and two footprints that touch the line without crossing. The fixtures assume neighboring longitude differences below 180 degrees after unwrapping. No pole crossing or intentionally long arc is supported.
+
+Compare directly wrapped vertices with polygons cut in geographic coordinates before projection. Use a spherical Web Mercator plane with radius 6,378,137 m. A source ring's intended unwrapped projection is the reference. Measure the maximum longitude jump, the longest projected edge, projected area difference in percent, number of output components and number of visible enclosed holes. Reject the cut if any edge exceeds a 180-degree jump, area differs by more than 1%, rings have inconsistent winding or a source footprint cannot be reassembled. Repeat with both winding directions and every cyclic starting vertex. Verify the three controls separately. Check that a single identity is kept at feature level even when the number of components changes.
+
+For the 3D follow-up, count vertical side faces introduced by taking every edge of every output part around the meridian as a wall. Only opposite, matching pairs introduced at the cut can be omitted when the parts are displayed together in one local frame. A real boundary along the meridian must survive. The test assumes a common base and roof height for all parts. A boundary with different roof heights would require testing overlaps in elevation as well.

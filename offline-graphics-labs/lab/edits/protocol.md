@@ -1,0 +1,7 @@
+# The edit that can start too early
+
+Reproduce the observation from the Teleion terrain film without the original footage. Use FFmpeg-generated test patterns at 24, 30 and 24000/1001 frames per second with zero or two maximum B frames and a fixed keyframe interval of 48 or 60 pictures. Aim for 48 or 60 decoded frames per cut (two seconds at integer rates and 2.002 seconds at the fractional rate). Test once on the second keyframe and once at a non-keyframe within the first group.
+
+Per source, compare the same window three ways. Copy video packets into a standard MP4 with default handling. Change only the option that shifts negative timestamps to zero. Decode the same source and use a zero-based end-exclusive frame trim, resetting timestamps and encoding lossless FFV1. Confirm which source frames are visible via FFmpeg-decoded SHA-256 frame hashes. Count output packets, negative presentation times and discard flags. Use a unique-frame sample so matching is unambiguous. Hold the video content, input and intent fixed within each trial. Infer no general outcome for a different container or player.
+
+Quality rule. A cut matches only if every visible frame matches the reference, the count is right and both endpoints are correct. A matching presentation is not enough to claim omitted data is absent. If the side effect occurs only in a subset of cases, present that scope explicitly. No user media, sound, network requests or original project files are needed. Record FFmpeg and FFprobe versions.

@@ -1,0 +1,34 @@
+# 3D and world model file audit · December 27, 2026
+
+This is a documentation and file-inventory audit. It records 14 model or stage listings and six dependency or comparison listings. They do not represent 20 independent model families. The separate WorldAtlas record describes a benchmark dataset. No model was run or recommended for production. No checkpoint was downloaded. No gated terms, forms, applications, paid plans or licenses were accepted.
+
+## How to use the inventory
+
+Checkpoints.csv records a workload, the model ID, a full Hugging Face revision, publisher release evidence or the limit of what could be established, a sample file, the project revision and source links. Weights.csv lists 192 file entries at the pinned revisions. These are candidate weight files identified by suffix. Parent and child packages may contain the same payload. An index, data file or application code can still be necessary.
+
+A fresh public web and Hugging Face search included Apple SHARP, HY-World, LingBot, WorldCrafter, AlayaWorld, L3G-World and related references. The primary release and runtime records are in runtimes.json. Each of the 20 public registry descriptions was checked again by the full revision. The filenames, file sizes, blob identifiers and advertised large-file digests matched across 936 listed entries. These are metadata comparisons, not downloaded-byte checks. If a digest is absent the field is blank. The Wan revision and the Cosmos revision follow the L3G project’s own dependency pins.
+
+The dashboard uses decimal GB. The listed total includes entries ending in .pt, .pth, .bin, .ckpt, .safetensors, .onnx, .gguf, .pkl or .tflite. File groups show the exact set in each calculation. A directory may include multiple variants or alternatives. Storage, VRAM, download compression and host memory are not interchangeable. The named-file subtotals exclude tokenizer data and do not guarantee that an environment is complete.
+
+## Findings that change a setup
+
+- **LingBot.** The 1.3B listing has six transformer shards. Its [upstream README](https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md) also identifies a text encoder, VAE and tokenizer from the 14B bundle. With just the two additional named model files the subtotal reaches 18,707,655,358 bytes. The pinned [launcher](https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/run_fast.sh) selects two processes for a small variant directory. The README example specifies four. Test the precise launcher and configuration before estimating resources.
+- **AlayaWorld.** Stage 3 is a student adapter with a separate teacher. The configuration uses one LTX-2.3 file for two roles. Its exact filename was present in the [2.3 file inventory](https://huggingface.co/Lightricks/LTX-2.3/tree/c1521179de480464f366a98a9d9b2acc4cc097b9) and absent from the checked LTX-2 listing. The Gemma text encoder is gated. Its model card describes an unquantized checkpoint despite the q4 target in its name.
+- **L3G-World.** Generation needs an external base model in addition to the memory updater and generator adapter. The pinned script names a Wan VAE and the Cosmos pretraining checkpoint. Code terms, L3G-Mem terms and generator terms differ.
+- **WorldCrafter.** The publisher says the Base runtime reuses components from Fast. A small repository name or inference-speed label cannot establish the total set of files. Its [license](https://github.com/TencentARC/WorldCrafter/blob/01b36b305bd69269dc3c4c9b77b0339c26cc52e5/LICENSE.txt) specifies academic use.
+- **HY-World.** The upstream table links to WorldStereo outside the main model repository. The public 2.1 product announcement alone did not identify weights for a new version in the checked 2.0 inventory.
+- **WorldAtlas.** A [December split notice](https://huggingface.co/datasets/OpenEnvisionLab/WorldAtlas) distinguishes public evaluation and private verification. Public results cannot establish performance on the reserved split.
+
+## December 26 notebook release
+
+[SUPRA-Tex](https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/README.md) describes two notebook paths. An existing mesh can be textured in the T4 example. A one-photo reconstruction uses the L4 or A100 example. The December release was a notebook update. The publisher dates the original inference release to October 19. We inspected the two [notebooks](https://github.com/chensjtu/SUPRA-Tex-Colab/tree/964ce86df52423006defcf0015fd82b267983bf0/notebooks) as text only. Both name the moving main branch at the time of this audit, so pin and inspect the actual source before reproducing the setup.
+
+The [weight guide](https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/docs/weights.md) distinguishes the default completion model from the older indexed shards. The 8,379,854,048-byte default and the 134,251,728-byte adapter total 8,514,105,776 bytes. The two older shards are alternative storage. Their presence doubles the apparent completion weight inventory without establishing how much a single run uses. Code and completion terms differ from the Qwen research terms for the adapter.
+
+The pinned [source manifest](https://github.com/Supra-3D/SUPRA-Tex/blob/9aa9b3589fd33dfb6ef34230321d4f33ddaa2ab7/configs/pipeline.json) matched the [model manifest](https://huggingface.co/supra3d/supra-tex/blob/05aa7c6d794872059f7eeee22af8013f3f12f2eb/pipeline.json) when parsed. It lists six external model revisions plus one non-Hub asset. We checked only public metadata for those references. Across the six manifests, 55 paths match their file-selection patterns, totaling 57,416,976,172 bytes. The dependency table separates these from the main model count. This is neither a minimum disk requirement nor a memory benchmark. No third-party notebook, installer or model was run. No gated rights were accepted.
+
+## A repeatable next experiment
+
+Use an original scene with one distinctive feature visible from two approaches. Record a calibration view, move left, turn around and return to the initial camera pose. For a predicted 3D artifact, check orientation, depth and disocclusion on the return view. For interactive video, track consistency of the feature, drift in static regions and frame-to-frame latency separately. Keep a first-view failure, a revisited-view failure and an unsupported input as different outcomes. Compare only systems that accept compatible inputs. No values in this catalog are empirical performance scores.
+
+The terms notes flag explicit source language at the time of inspection. They are not license clearances. Check each component, version, territory and intended use directly. A general research repository and its weights can have different conditions. A public card with gated access does not confer authorization.

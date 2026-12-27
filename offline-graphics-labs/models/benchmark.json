@@ -1,0 +1,14 @@
+{
+  "id": "OpenEnvisionLab/WorldAtlas",
+  "sha": "0acbbf289d9b11cf6313dd54166247513b339cc5",
+  "gated": "manual",
+  "checked": "2026-12-27T12:15:42.174759+00:00",
+  "createdAt": "2026-07-15T14:51:45.000Z",
+  "lastModified": "2026-12-08T08:17:04.000Z",
+  "source": "https://huggingface.co/datasets/OpenEnvisionLab/WorldAtlas/tree/0acbbf289d9b11cf6313dd54166247513b339cc5",
+  "project": "https://github.com/OpenEnvision/WorldAtlas/blob/4369cc0c39f9e3a2eb318d3248c9392c5688947f/README.md",
+  "checkpoint_date": "2026-12-08",
+  "reference_split": "35% public evaluation, 65% private verification",
+  "public_still_images": 1750,
+  "public_closed_loop_cases": 336
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "workflow": "01-timing",
+    "node_count": 4,
+    "link_count": 3,
+    "status": "tensor run",
+    "outputs": [
+      [
+        1,
+        576,
+        1280,
+        3
+      ]
+    ],
+    "identical_replay": true
+  },
+  {
+    "workflow": "02-shot-noise",
+    "node_count": 5,
+    "link_count": 5,
+    "status": "tensor run",
+    "outputs": [
+      [
+        1,
+        576,
+        1280,
+        3
+      ]
+    ],
+    "identical_replay": true
+  },
+  {
+    "workflow": "03-normal-filter",
+    "node_count": 7,
+    "link_count": 7,
+    "status": "tensor run",
+    "outputs": [
+      [
+        12,
+        48,
+        80,
+        3
+      ],
+      [
+        12,
+        48,
+        80,
+        3
+      ],
+      [
+        12,
+        48,
+        80,
+        3
+      ]
+    ],
+    "identical_replay": true
+  },
+  {
+    "workflow": "04-atmosphere",
+    "node_count": 6,
+    "link_count": 9,
+    "status": "tensor run",
+    "outputs": [
+      [
+        1,
+        576,
+        1280,
+        3
+      ]
+    ],
+    "identical_replay": true
+  },
+  {
+    "workflow": "05-bridge-strip",
+    "node_count": 7,
+    "link_count": 8,
+    "status": "tensor run",
+    "outputs": [
+      [
+        56,
+        192,
+        320,
+        3
+      ],
+      [
+        57,
+        192,
+        320,
+        3
+      ]
+    ],
+    "identical_replay": true
+  },
+  {
+    "workflow": "06-img2img-sampler",
+    "node_count": 15,
+    "link_count": 21,
+    "status": "static check only"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "id": "Comfy-Org/TRELLIS.2",
+  "sha": "430a9d09b2416687018c8fe8edced2ad4858a439",
+  "gated": false,
+  "private": false,
+  "library_name": "diffusion-single-file",
+  "pipeline_tag": null,
+  "author": "Comfy-Org",
+  "createdAt": "2026-05-15T00:59:09.000Z",
+  "lastModified": "2026-09-23T08:04:52.000Z",
+  "checked": "2026-12-27T16:27:44.366634+00:00",
+  "metadata": {
+    "base_model": [
+      "microsoft/TRELLIS.2-4B"
+    ],
+    "license": "mit",
+    "license_name": null,
+    "license_link": null,
+    "tags": [
+      "comfyui",
+      "diffusion-single-file"
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "object": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "size": 1636,
+      "object": "3962bb559aae06171d1098e136fb86e14bce974e",
+      "sha256": null
+    },
+    {
+      "path": "clip_vision/dino_v3_vit_l.safetensors",
+      "size": 1212559776,
+      "object": "48e57ea0f21dc467f6e6e07a6be7197e10db5e39",
+      "sha256": "5cb785e458de7c460579082418af81f5c62380c181599344bdc60898c63468ee"
+    },
+    {
+      "path": "diffusion_models/trellis_2_bf16.safetensors",
+      "size": 10338297616,
+      "object": "914a34adeb413fa9c96f899bf97e0be2ab5d9ca9",
+      "sha256": "bf8ebe29f2d73722ca8a17b7aa65ef07650eb26d04799ae600482058f96921b5"
+    },
+    {
+      "path": "diffusion_models/trellis_2_int8_convrot.safetensors",
+      "size": 5253048192,
+      "object": "bfa8e3ab9f0458cbae7a92e51caf8b3206bb8052",
+      "sha256": "d01952ad137213f6a868f86b6b877026276f84af5eec23069217475a0bad3a31"
+    },
+    {
+      "path": "vae/trellis_2_shape_vae_bf16.safetensors",
+      "size": 1095844024,
+      "object": "8b1f399d90ad9cee3d8157066b0266f6b2abf09c",
+      "sha256": "de0cb4949a76c59ee5c091a995a69bcc8c51d5aeda939f0c641a50d2a72341f4"
+    },
+    {
+      "path": "vae/trellis_2_texture_vae_bf16.safetensors",
+      "size": 948461364,
+      "object": "2f373c4d40e0a4b3011e96442ca0df8241ab90b9",
+      "sha256": "714e5ebf094a610e12a8e3b5175c18a62f37f6ea4218acb6073644456b73ab0e"
+    }
+  ]
+}
