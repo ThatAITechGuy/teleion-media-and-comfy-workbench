@@ -1,3 +1,11 @@
+<!-- TELEION_CAPSTONE_HERO -->
+![Teleion Media, ComfyUI Motion Lab & Optical Calibration Workbench](assets/capstone_hero.jpg)
+
+> **Offline Deterministic ComfyUI/A1111 Motion Nodes, Audited Stages B–K Workflows & Material-Net / TRELLIS Workbench (`94.2 PASS_ULTRAREAL` capstone visual).**
+
+---
+<!-- /TELEION_CAPSTONE_HERO -->
+
 # Teleion Media, ComfyUI/A1111 Motion Lab & Material-Net Workbench
 
 > Curated open-source release by **Teleion Labs** (`ThatAITechGuy/teleion-media-and-comfy-workbench`).
